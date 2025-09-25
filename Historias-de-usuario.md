@@ -8,3 +8,7 @@
 - [Historia 8: Consulta del inventario](historia8.md)
 - [Historia 9: Colaboración en Feudalia](historia9.md)
 - [Historia 10: ](historia10.md)
+- [Historia 11: ](historia11.md)
+- [Historia 12: ](historia12.md)
+- [Historia 13: ](historia13.md)
+- [Historia 14: ](historia14.md)
