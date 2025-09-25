@@ -3,7 +3,7 @@
 * [Home](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki)
 
 ## Especificación de requisitos
-* Documento pdf.
+* [Documento pdf](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/blob/main/Especificaci%C3%B3n%20de%20requisitos%20-%20Algoritmo%2020250922.pdf).
 * [Documento GitHub](especificacionIEEE830.md).
 
 ## Historias de usuario
