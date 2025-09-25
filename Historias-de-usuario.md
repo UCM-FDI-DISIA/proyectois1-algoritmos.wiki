@@ -6,5 +6,5 @@
 - [Historia 6: Interacción con ciudadanos controlados por IA](historia6.md)
 - [Historia 7: Árbol de investigaciones en la capital](historia7.md)
 - [Historia 8: Consulta del inventario](historia8.md)
-- [Historia 9: Exploración del mapa](historia9.md)
+- [Historia 9: Colaboración en Feudalia](historia9.md)
 - [Historia 10: ](historia10.md)
