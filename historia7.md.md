@@ -10,6 +10,8 @@
     * Recolección.
 * Cada mejora muestra requisitos (recursos) y efecto.
 
+---
+
 **Notas:**
 * Si no alcanza algún recurso, no se puede realizar la mejora.
 * Al completar una mejora, su efecto se aplica inmediatamente.
