@@ -1,6 +1,5 @@
-#7. Consulta del inventario
-##Visualización de los recursos propios
-### Como jugador, quiero saber cuántos recursos tengo en cada momento del juego para administrar y gestionar su uso.
+# 7. Consulta del inventario
+## Como jugador, quiero saber cuántos recursos tengo en cada momento del juego para administrar y gestionar su uso.
 **Criterios de aceptación**
 * Desde la pantalla principal, el jugador puede ver cuántos recursos materiales y aldeanos tiene en cada momento.
     * Cada ítem se ve como un icono con la cantidad.
