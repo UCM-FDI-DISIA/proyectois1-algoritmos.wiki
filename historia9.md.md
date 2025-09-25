@@ -1,6 +1,6 @@
 # 9. Colaboración en Feudalia
 
-## Como colaborador en el desarrollo externo al equipo, quiero acceder al código fuente del proyecto, para aportar mejoras y nuevas características al juego.
+## Como colaborador externo al equipo, quiero acceder al código fuente del proyecto, para aportar mejoras y nuevas características al juego.
 
 **Criterios de Aceptación**
 * El colaborador puede acceder al repositorio y wiki de GitHub.
