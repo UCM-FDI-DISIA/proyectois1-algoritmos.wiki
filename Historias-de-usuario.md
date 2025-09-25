@@ -4,7 +4,7 @@
 - [Historia 4: Ordenar una expansión territorial](historia4.md)
 - [Historia 5: Comunicación con otros jugadores](historia5.md)
 - [Historia 6: Interacción con ciudadanos controlados por IA](historia6.md)
-- [Historia 7: ](historia7.md)
+- [Historia 7: Mejoras y eficiencia de las acciones](historia7.md)
 - [Historia 8: Consulta del inventario](historia8.md)
 - [Historia 9: ](historia9.md)
 - [Historia 10: ](historia10.md)
