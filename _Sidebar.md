@@ -11,3 +11,5 @@
 * [Lista de historias de usuario](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario)
 * [Planificación de los Sprints](sprints.md)
 * [Reuniones del equipo](reuniones.md)
+
+---
