@@ -7,5 +7,7 @@
 * [Documento GitHub](especificacionIEEE830.md).
 * [Documento Técnico](documentotecnico.md).
 
-## Historias de usuario
-* [Índice de historias de usuario](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario)
+## Objetivos y planificación
+* [Lista de historias de usuario](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario)
+* [Planificación de los Sprints](sprints.md)
+* [Reuniones del equipo](reuniones.md)
