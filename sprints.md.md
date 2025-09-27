@@ -19,6 +19,8 @@ Objetivos detallados:
 * Historias de usuario sprint 1 (crear 5 como mínimo).
 * Historias de usuario sprint 2 (modificar las que ya existen).
 
+
+##Objetivo secundario: probar Godot.
 ---
 
 # Sprint 2
@@ -40,4 +42,3 @@ Objetivos detallados:
 
 
 
-##**Objetivo secundario: probar Godot.**
