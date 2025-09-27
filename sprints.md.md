@@ -2,7 +2,7 @@
 
 ## Documentación e historias de usuario.
 
-**Objetivo secundario: probar Godot.**
+
 
 Objetivos detallados:
 
@@ -37,3 +37,7 @@ Objetivos detallados:
 |--------------|--------------|--------------|-------------|
 | TAREA 1      |      |     |             |
 | TAREA 2      |     |       | |
+
+
+
+##**Objetivo secundario: probar Godot.**
