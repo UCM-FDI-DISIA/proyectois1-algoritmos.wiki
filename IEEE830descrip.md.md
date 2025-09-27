@@ -1,0 +1,34 @@
+# 2. Descripción General
+
+## 2.1. Perspectiva del producto
+
+Feudalia se plantea como un videojuego de desarrollo independiente con todo su código de acceso libre publicado en GitHub. Se pretende que, siendo de código abierto, llegue a un público amplio interesado en probar, modificar, compartir y mejorar el proyecto.
+
+**Juego, Género y Público Objetivo**
+
+- **Propósito del juego:** Entrar al mercado con una idea original y rompedora que mezcla las mejores mecánicas y características de los juegos RTS, de gestión y de estrategia.
+- **Género:** Estrategia en tiempo real (RTS) con gestión de recursos y rol.
+- **Público:** Jugadores interesados en estrategia, simulación y construcción.
+
+## 2.2. Funciones del producto (descripción General del Juego)
+
+- **Vista de ciudad (primera persona):** El jugador puede construir y mejorar su aldea, asignar recursos, gestionar directamente su asentamiento o mecanizar el mantenimiento de este.
+- **Vista global (mapa estratégico):** Permite ver y gestionar el mundo y los territorios, interactuar con otros jugadores o comerciar mediante peticiones.
+- **Juego multijugador persistente:** Los jugadores pueden conectarse y actuar en cualquier momento. El mundo sigue activo con o sin su presencia, guardando su progreso para cuando vuelvan a conectarse.
+
+## 2.3. Características de los usuarios
+
+El usuario no necesitará de una gran experiencia previa en juegos RTS gracias a la simplicidad e intuitividad del producto. Dependerá únicamente de la experiencia técnica con conexión a juegos online y nociones básicas sobre gestión de recursos.
+
+## 2.4. Restricciones
+
+- **Restricciones técnicas:**  motor gráfico de Unity Engine y lenguaje C# o Java. 
+- **Restricciones de Diseño:** mantenemos un PEGI 12.
+- **Restricciones de desarrollo:** disponemos de 4 meses para el desarrollo. La fecha de lanzamiento del juego se sitúa el 12 de diciembre de 2025.
+- **Otras restricciones:** fair-use de la IA como herramienta de apoyo en el desarrollo.
+
+## 2.5. Suposiciones y dependencias
+
+Para que la experiencia de Feudalia sea la esperada, supondremos que los jugadores tendrán una conexión a internet estable. También se supone que habrá disponibilidad de servidores dedicados al juego multijugador.
+
+Además, dependemos de la continuidad y buen funcionamiento de los servicios y plataformas de desarrollo utilizados (GitHub, Unity…).
