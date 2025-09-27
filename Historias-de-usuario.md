@@ -1,3 +1,16 @@
+# Sprint 1
+
+- **Historia 1:** 
+> Como desarrollador del proyecto, quiero tener una idea clara del propósito, los límites y el alcance de las mecánicas de _Feudalia_ para poder gestionar cómo implementarlas. 
+- **Historia 2:**
+> .
+- **Historia 3:**
+> .
+- **Historia 4:**
+> .
+
+# Sprint 2
+
 - [Historia 1: Construcción de edificios básicos](historia1.md)
 - [Historia 2: Asignación de trabajadores a tareas](historia2.md)
 - [Historia 3: Visualización del mapa global](historia3.md)
