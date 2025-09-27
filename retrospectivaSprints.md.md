@@ -2,7 +2,7 @@
 
 Nos basamos en el Método Estrella:
 
-1. Stant doing.
+1. Start doing.
 2. Keep doing.
 3. Stop doing.
 4. More of.
