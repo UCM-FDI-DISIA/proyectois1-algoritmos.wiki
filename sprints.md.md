@@ -5,7 +5,7 @@
 *Objetivos detallados:*
 
 * Valoración de la idea inicial y discusión de mejores opciones de planes de proyecto.
-* Documentación inicial ([especificación](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad)). 
+* Documentación inicial ([especificación](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad)). (pendiente citar un anexo en vez del docs)
 * Investigación de recursos y herramientas complementarias (assets gráficos).
 * Cambios en la idea inicial, reflejados en nueva documentación de especificación. (hipervínculo)
 * Trabajo en GitHub
