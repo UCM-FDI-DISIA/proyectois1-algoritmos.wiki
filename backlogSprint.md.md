@@ -1,5 +1,3 @@
-En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación.
-
 # KANBAN: Sprint 1
 
 - **Tareas referentes a solventar historias de usuario:** tenemos tareas referentes a 3 bloques principales - toma de decisiones del proyecto, documentación de GitHub y creación de historias de usuario.
@@ -22,4 +20,7 @@ En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar hist
 
 
 
+---
+_Última actualización: 27/09/2025._
+_En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación._
 
