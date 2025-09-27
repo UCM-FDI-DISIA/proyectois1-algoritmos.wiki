@@ -1,3 +1,7 @@
+# Elementos ordenados por prioridad
+
+
+
 # KANBAN: Sprint 1
 
 - **Tareas referentes a solventar historias de usuario:** tenemos tareas referentes a 3 bloques principales - toma de decisiones del proyecto, documentación de GitHub y creación de historias de usuario.
