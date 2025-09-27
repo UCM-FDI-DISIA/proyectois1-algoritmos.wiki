@@ -16,7 +16,7 @@ El presente documento de Especificación de Requisitos Software (ERS) servirá c
 
 **Lo que el sistema hará (Juego al estilo Elevator Pitch):**
 
-Un juego de estrategia con gestión de ciudades en primera persona + visión estratégica global en mapa (vista superior, 2D).
+Un juego de estrategia con gestión de ciudades en primera persona con visión estratégica global en un mapa global (vista superior, 2D).
 
 Juego multijugador de estrategia en tiempo real, en el que cada jugador lidera un territorio variable dentro de un mundo persistente. Los jugadores se pueden conectar cuando quieran, jugando en línea con otros si están conectados también, o solos si no hay nadie más.
 
