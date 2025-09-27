@@ -24,29 +24,7 @@
 
 
 ### Historias de usuario planificadas para sprint 2 (modificar las que ya existen).
-#### Diseño grafico del mapa
 
-* Terreno
-    * Castillo
-* Personaje principal y movimientos (diseño)
-    * Diseño del personaje
-    * Movimiento de avance
-    * Animación de recoger recursos
-* Prueba personaje + mapa
-* Recursos básicos
-    * Madera
-        * Diseño del objeto
-        * Creación del Sprite
-        * Recolección
-* Pruebas generales
-* Deuda técnica
-* Feedback/documentación/planificación del siguiente sprint
-    * Documentación de avances
-    * Planificación de las siguientes tareas
-* Opc: primera construcción
-    * Ver si hay recursos suficientes o no
-    * Diseñar la construcción
-    * Aparición en el mapa
 
 ## Probar Godot.
 * Prueba de la herramienta para el trabajo con los diseños gráficos y movimientos animados de personajes
