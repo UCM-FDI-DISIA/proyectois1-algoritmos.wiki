@@ -44,10 +44,13 @@
 
 
 # KANBAN
-| TO - DO      | DOING        | REVIEW       | DONE        |
-|--------------|--------------|--------------|-------------|
-| TAREA 1      |      |     |             |
-| TAREA 2      |     |       | |
+| TO - DO                   | DOING        | REVIEW       | DONE        |
+|--------------             |--------------|--------------|-------------|
+| Prototipo en Godot      | Claudia Andrés     |     |             |
+| Retocar puntos 1 y 2 según nuevas ideas     |     |       | |
+| Cambiar 3.2.1 a 3.2.3 | Claudia Andrés | |
+| Cambiar 3.2.4 a 3.2.6 | | |
+| Organizar historias de usuario | | |
 
 
 
