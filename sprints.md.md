@@ -47,8 +47,8 @@
 | TO - DO                   | DOING        | REVIEW       | DONE        |
 |--------------             |--------------|--------------|-------------|
 |   Historias de usuario del prototipo    | Prototipo en Godot     |   Cambiar 3.1  |             |
-| Retocar puntos 1 y 2 según nuevas ideas | Cambiar 3.2.4 a 3.2.6 |Cambiar 3.2.1 a 3.2.3 |
-|   Organizar historias de usuario   |     |       | |
+| Retocar puntos 1 y 2 según nuevas ideas |  |Cambiar 3.2.1 a 3.2.3 |
+|   Organizar historias de usuario   |     |   Cambiar 3.2.4 a 3.2.6    | |
 |  |  |  | |
 |  |  |  | |
 |  | | |
