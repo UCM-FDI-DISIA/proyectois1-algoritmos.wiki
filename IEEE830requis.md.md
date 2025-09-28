@@ -134,7 +134,8 @@ La partida termina cuando se da uno de los siguientes casos:
 La estructura de una partida multijugador cuenta con las siguientes características: 
 * Las partidas serán dinámicas, en las que cada jugador avanza a su ritmo. 
 * Participan 4 jugadores, cada uno comenzando en una de las 4 regiones delimitadas del mapa global.
-* Cada jugador solo puede expandirse dentro de su cuadrante, o bien a través de batallas.
+* Cada jugador solo puede expandirse: 
+     * Libremente dentro de su cuadrante
+     * A través de batallas.
 * Los 4 jugadores estarán conectados de manera simultánea.
-* Es un multijugador basado en red con conexión estable requerida.
 
