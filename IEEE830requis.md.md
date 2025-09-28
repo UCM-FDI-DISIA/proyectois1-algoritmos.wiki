@@ -109,3 +109,32 @@ La victoria en batalla dependerá únicamente de dos factores: O bien que el ban
 
 El jugador también tendrá la opción de mejorar las defensas de su zona en el campo de batalla, siendo estas mejoras de nivel y ubicación predefinidas (por simplicidad, no habrá modo construcción en el campo de batalla, solo ciertas construcciones predefinidas) que podrá ir comprando.
 - Ejemplo 1: Más arqueros en la muralla. Ejemplo 2: Pared adicional. Ejemplo 3: Torres de arqueros.
+
+### 3.2.4. Recursos y Tecnología
+
+* Recursos: madera, piedra, oro (para construir edificios) y población (para edificios de especialización, mejoras y reclutamiento de tropas). La población se genera automáticamente mediante las casas y crece con el tiempo. 
+* Árbol tecnológico (en el edificio capital). Contará de cuatro ramas de investigación independientes (no hay restricciones entre ramas, permitiendo total libertad al jugador para personalizar su progreso), costando materiales cualquiera de las mejoras:
+     * Mejoras en ataque, defensa, velocidad y rango del ejército: Se podrá seleccionar qué tropa y característica mejorar sin restricciones, donde cualquier mejora subirá en uno el nivel de la tropa.
+     * Edificios: Mejora de vida, salud y defensa (en aquellos de la zona de combate). Además, se podrá mejorar la cantidad de impuestos, población máxima y ratio de crecimiento de las casas.
+     * Mejoras en el personaje: Velocidad de recolección,  aumento de vida.
+     * Recolección: Se podrán mejorar los edificios de especialización para que den recursos más rápidamente.
+* Los recursos puedes recolectarlos tú mismo personalmente al interactuar con los árboles, las minas, etc.,  o de manera automatizada asignando aldeanos a hacerlo desde los edificios actualizados.
+* Construcción de edificios con materiales ya recolectados previamente, cada edificio tendrá sus propios requisitos y número de personas requerido. La construcción sólo puede realizarse dentro del territorio propio, siguiendo una cuadrícula preestablecida.
+
+### 3.2.5. Fin de la Partida
+La partida termina cuando se da uno de los siguientes casos: 
+* El jugador pierde el control de sus territorios (torres y capital) durante una batalla, en cuyo caso queda eliminado de la partida. 
+     * En este caso, los terrenos ahora estarán al alcance del vencedor de dicha batalla. 
+     * El personaje principal (rey) no muere de manera definitiva. Es decir, no hay eliminación directa por ese motivo. 
+* El jugador ha finalizado de manera exitosa el proceso de conquista de los territorios circundantes
+     * La toma de territorios vecinos se da solo en el caso de vencer a las tropas de dicho territorio en una batalla en la arena central del mapa. 
+     * El último jugador con territorio activo en el mapa es declarado ganador.
+
+### 3.2.6. Multijugador 
+La estructura de una partida multijugador cuenta con las siguientes características: 
+* Las partidas serán dinámicas, en las que cada jugador avanza a su ritmo. 
+* Participan 4 jugadores, cada uno comenzando en una de las 4 regiones delimitadas del mapa global.
+* Cada jugador solo puede expandirse dentro de su cuadrante, o bien a través de batallas.
+* Los 4 jugadores estarán conectados de manera simultánea.
+* Es un multijugador basado en red con conexión estable requerida.
+
