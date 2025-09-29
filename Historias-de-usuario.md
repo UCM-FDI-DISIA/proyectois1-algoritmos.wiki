@@ -10,8 +10,8 @@
 # Sprint 2
 
 - [Historia 1: Diseño del mapa](historia2_1.md)
-- [Historia 2: Visualización de los recursos](historia2_2.md)
-- [Historia 3: Visualización del personaje principal](historia2_3.md)
+- [Historia 2: Visualización y ubicación de las fuentes de recursos](historia2_2.md)
+- [Historia 3: Visualización y movilidad del personaje principal](historia2_3.md)
 - [Historia 4: Mecánica de recolección manual de recursos](historia2_4.md)
 - [Historia 5: Interfaz (Consulta del inventario)](historia2_5.md)
 
