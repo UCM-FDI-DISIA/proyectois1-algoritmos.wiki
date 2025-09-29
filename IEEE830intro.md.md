@@ -14,17 +14,16 @@ El presente documento de Especificación de Requisitos Software (ERS) servirá c
 
 **Nombre del videojuego:** Feudalia, un nombre corto e impactante que refleja su ambientación medieval y la dinámica del feudalismo.
 
-**Lo que el sistema hará (Juego al estilo Elevator Pitch):**
+**Lo que el sistema hará (Explicación breve al estilo Elevator Pitch):**
 
 Un juego de estrategia con gestión de ciudades en primera persona con visión estratégica global en un mapa global (vista superior, 2D).
 
-Juego multijugador de estrategia en tiempo real, en el que cada jugador lidera un territorio variable dentro de un mundo persistente. Los jugadores se pueden conectar cuando quieran, jugando en línea con otros si están conectados también, o solos si no hay nadie más.
+Juego multijugador de estrategia con gestión de recursos en tiempo real, en el que cada jugador lidera un territorio variable dentro de un mundo dividido. 
 
-La originalidad del proyecto reside en la combinación de las siguientes opciones a las que se puede acceder en todo momento:
+La originalidad del proyecto reside en la combinación de las siguientes opciones a las que se puede acceder:
 
 - Entrar a la ciudad para construir, recolectar y gestionar los recursos propios.
-- Salir a un mapa global para realizar acciones estratégicas: expandirte, atacar o aliarse con otros jugadores.
-- Comunicarse con otros jugadores para planear estrategias conjuntas, o llegar a acuerdos.
+- Plantear batallas en el campo central contra el resto de territorios del mapa.
 
 **Lo que el sistema no hará:**
 
