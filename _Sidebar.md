@@ -26,6 +26,7 @@
 
 ### Anexo
 
-* 
+* [Documento IEEE830](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad) (previo al Sprint 1).
+* [Referencias - diseño](referencias_diseno.md).
 
 ---
