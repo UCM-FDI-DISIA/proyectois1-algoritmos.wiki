@@ -123,7 +123,7 @@ El jugador también tendrá la opción de mejorar las defensas de su zona en el 
 
 ### 3.2.5. Fin de la Partida
 La partida termina cuando se da uno de los siguientes casos: 
-* El jugador pierde el control de sus territorios (torres y capital) durante una batalla, en cuyo caso queda eliminado de la partida. 
+* El jugador pierde el control de sus territorios durante una batalla, en cuyo caso queda eliminado de la partida. 
      * En este caso, los terrenos ahora estarán al alcance del vencedor de dicha batalla. 
      * El personaje principal (rey) no muere de manera definitiva. Es decir, no hay eliminación directa por ese motivo. 
 * El jugador ha finalizado de manera exitosa el proceso de conquista de los territorios circundantes
