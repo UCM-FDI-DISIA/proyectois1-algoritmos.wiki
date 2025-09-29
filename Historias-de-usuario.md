@@ -1,5 +1,12 @@
 # Sprint 1
 
+- [Historia 1: Organización del proyecto](historia1_1.md)
+- [Historia 2: Objetivos e historias de usuario](historia1_2.md)
+- [Historia 3: Descripción para jugador](historia1_3.md)
+- [Historia 4: Especificación](historia1_4.md)
+- [Historia 5: Boceto inicial](historia1_5.md)
+- [Historia 6: Elección de medios](historia1_6.md)
+
 - **Historia 1:** 
 > Como desarrollador del proyecto, quiero tener una idea clara del propósito, los límites y el alcance de las mecánicas de _Feudalia_ para poder gestionar cómo implementarlas. 
 - **Historia 2:**
