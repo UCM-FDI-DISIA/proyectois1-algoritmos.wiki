@@ -7,10 +7,10 @@
 * El mapa debe tener las zonas esperadas:
     * Cuatro cuadrantes de terreno.
     * Zona central de combate.
-* El mapa debe disponer de fuentes de recursos.
+* El jugador debe poder verse centrado en el mapa en todo momento.
 
 ---
 
 **Nota:**
 
-* No es necesario que las fuentes de recursos sean funcionales en esta historia de usuario.
+* No es necesario que las fuentes de recursos sean visibles en esta historia de usuario.
