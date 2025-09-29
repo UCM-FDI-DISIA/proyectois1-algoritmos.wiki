@@ -3,11 +3,15 @@
 - **Historia 1:** 
 > Como desarrollador del proyecto, quiero tener una idea clara del propósito, los límites y el alcance de las mecánicas de _Feudalia_ para poder gestionar cómo implementarlas. 
 - **Historia 2:**
-> .
+> Como equipo, queremos establecer los objetivos a cumplir en el siguiente sprint, con prioridades, para poder cumplirlos de manera más óptima.
 - **Historia 3:**
-> .
+> Como jugador, quiero tener una descripción general del juego, o especificación para ver de qué tratará.
 - **Historia 4:**
-> .
+> Como miembro del equipo, quiero que se establezca como se va a desarrollar el juego (lenguajes, motor, etc.) para trabajar alineados y organizar acorde a ello.
+- **Historia 5:**
+> Como desarrollador, quiero que quede organizado un repositorio de trabajo compartido para que podamos colaborar dentro del equipo.
+- **Historia 6:**
+> Como diseñador, quiero contar con un boceto o idea visual del juego, para poder orientar mi trabajo a ello.
 
 # Sprint 2
 
