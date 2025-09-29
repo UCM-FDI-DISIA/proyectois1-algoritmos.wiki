@@ -12,9 +12,9 @@
 
 ## Diseño gráfico
 
-* Interfaz
-* Diseño de personajes.
-* Diseño de recursos.
+* [Interfaz](diseno_interfaz.md).
+* [Diseño de personajes](diseno_personajes.md).
+* [Diseño de recursos](diseno_recursos.md).
 
 ## Objetivos y planificación
 * [Lista de historias de usuario](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario)
