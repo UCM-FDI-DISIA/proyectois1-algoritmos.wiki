@@ -49,10 +49,7 @@
 |   Historias de usuario del prototipo    | Prototipo en Godot     |   Cambiar 3.1  |             |
 | Retocar puntos 1 y 2 según nuevas ideas |  |Cambiar 3.2.1 a 3.2.3 |
 |   Organizar historias de usuario   |     |   Cambiar 3.2.4 a 3.2.6    | |
-|  |  |  | |
-|  |  |  | |
-|  | | |
-|  | | |
+
 
 https://trello.com/invite/b/68da4f0b7cd58b01e819c607/ATTI086ec6cdfc5afd3c08384b078f2164edAB060372/feudalia
 
