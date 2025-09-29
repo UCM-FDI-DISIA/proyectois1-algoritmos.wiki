@@ -1,14 +1,12 @@
-# 1. Construcción de edificios básicos
-## Como jugador, quiero construir edificios en mi ciudad para fortalecer mi imperio y poder expandir mi territorio, asegurando los recursos necesarios para la defensa y la conquista.
+# 1. Especificación
+## Como desarrollador del proyecto, quiero tener una idea clara del propósito, los límites y el alcance de las mecánicas de _Feudalia_ para poder gestionar cómo implementarlas.
 **Criterios de aceptación:**
 
-* Desde la vista de la ciudad, el jugador tiene la opción de abrir un menú de construcción.
-* El jugador tiene la opción de elegir, como mínimo, tres variedades de construcciones iniciales: un taller (para recolectar recursos), murallas (para proteger la ciudad) y casa (para incrementar la población).
-* Cuando se ubica un edificio, el precio de los recursos disponibles (como oro, piedra y madera) se descuenta.
-* Si los recursos disponibles para el edificio elegido no son suficientes, el sistema evita la construcción.
+* Existe un documento en el cual hemos definido las mecánicas principales del juego, así como su papel en el juego, su funcionalidad y su propósito.
+* Cada mecánica está definida, especialmente sus límites. Se sabe qué hace y qué no hace, cómo actúa.
+* Los miembros del equipo confirman entender dichas mecánicas y se sienten capaces de formar parte de su gestión.
+* Toda la información especificada se encuentra en un documento común accesible por todos los desarrolladores.
 ***
 
 **Notas:**
-* El menú de construcción tiene que ser accesible en cualquier momento y debe mostrar los edificios disponibles.
-* Los edificios tienen que ocupar espacio en el terreno y deben ser ubicados dentro de los límites del territorio del jugador.
-* En caso de que no existan recursos suficientes, el sistema tiene que avisar al jugador por medio de un mensaje.
+* La información de dichos métodos debe ser de fácil acceso y modificable para que esté en consonancia con las intenciones del equipo.
