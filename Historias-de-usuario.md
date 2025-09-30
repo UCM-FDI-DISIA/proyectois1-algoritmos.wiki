@@ -1,10 +1,16 @@
 # Usuarios concretos de _Feudalia_
 
 ## Persona 1: Jugador Intensivo.
+Laura es una joven de 25 años, que está haciendo un máster en bioética, estando de intercambio en la República Checa. Le apasionan los videojuegos indie desde una edad temprana. Siente especial predilección por juegos de batalla, y de terror. Es además, la jugadora más experimentada de su familia, especialmente hábil con juegos de mesa de estrategia de conquista y expansión clásicos. 
 
-Manuel es una persona de 19 años que está cursando su segundo año de universidad. Es una persona aficionada a los videojuegos, con experiencia previa en juegos de estrategia de distintas índoles y está perfectamente habituado a mecánicas de recolección de recursos y ataques.
+Su amor por los videojuegos indie viene de su primo mayor, que es desarrollador de videojuegos y le dejaba probarlos, por lo que ha desarrollado una visión crítica hacia ellos. Valora el aspecto social que ofrecen los juegos y descubrir la historia y el mundo detrás de ellos. Aprovecha los ratos libres que sus estudios le permiten para jugar contra sus compañeros de clase. 
 
-Manuel es un jugador muy competitivo en sus juegos favoritos. Él juega a juegos de estrategia diariamente y luego comenta con sus compañeros de clase qué progresos ha hecho y debate sobre posibles estrategias de juego.
+<img width="200" height="400" alt="image" src="https://us.123rf.com/450wm/valeriimishanov/valeriimishanov2302/valeriimishanov230200008/201851739-boina-de-dibujos-animados-de-mujer-joven.jpg?ver=6" />
+
+
+Manuel es una persona de 19 años que está cursando su segundo año de universidad en ingeniería informática. Es aficionado a los videojuegos, con experiencia previa en juegos de estrategia de distintas índoles y está perfectamente habituado a mecánicas de recolección de recursos y ataques. Cuando se le presenta la ocasión, atiende a convenciones de cómics donde establece amistades con personas que comparten sus aficiones. Además, le apasiona el desarrollo libre de videojuegos y la colaboración que ello implica. 
+
+Manuel es un jugador muy competitivo en sus juegos favoritos. Él juega a juegos de estrategia diariamente y luego comenta con sus compañeros de clase qué progresos ha hecho y debate sobre posibles estrategias de juego. 
 
 <img width="338" height="450" alt="image" src="https://github.com/user-attachments/assets/69a55a07-0350-43e1-91b5-154fb8728ca8" />
 
