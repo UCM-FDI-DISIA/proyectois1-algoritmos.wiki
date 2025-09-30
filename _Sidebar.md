@@ -3,14 +3,12 @@
 * [Home](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki)
 
 ## Documentación
+
 * [Documento de Especificación de Requisitos](especificacionIEEE830.md).
     * [Sección 1: Introducción](IEEE830intro.md).
     * [Sección 2: Descripción general](IEEE830descrip.md).
     * [Sección 3: Requisitos específicos](IEEE830requis.md).
 * [Documento Técnico](documentotecnico.md).
-* [Product Backlog](productBacklog.md).
-    * [Usuarios de _Feudalia_](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario).
-    * [Historias de usuario](historiasusuario.md).
 
 
 ## Diseño gráfico
@@ -20,6 +18,9 @@
 * [Diseño de recursos](diseno_recursos.md).
 
 ## Objetivos y planificación
+
+* [Usuarios de _Feudalia_](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario).
+    * [Historias de usuario](historiasusuario.md).
 * [Planificación de los Sprints](sprints.md)
     * [Backlog de los Sprints](backlogSprint.md).
     * [Revisión de los Sprints](revisionSprints.md)
@@ -30,5 +31,6 @@
 
 * [Documento IEEE830](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad) (previo al Sprint 1).
 * [Referencias - diseño](referencias_diseno.md).
+* [Product Backlog](productBacklog.md).
 
 ---
