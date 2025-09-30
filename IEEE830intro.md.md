@@ -14,9 +14,9 @@ El presente documento de Especificación de Requisitos Software (ERS) servirá c
 
 **Nombre del videojuego:** Feudalia, un nombre corto e impactante que refleja su ambientación medieval y la dinámica del feudalismo.
 
-**Lo que el sistema hará (Explicación breve al estilo Elevator Pitch):**
+**Lo que el sistema hará:**
 
-Un juego de estrategia con gestión de ciudades en primera persona con visión estratégica global en un mapa global (vista superior, 2D).
+Un juego de estrategia con gestión de ciudades en un mapa global (vista superior, 2D).
 
 Juego multijugador de estrategia con gestión de recursos en tiempo real, en el que cada jugador lidera un territorio variable dentro de un mundo dividido. 
 
@@ -28,6 +28,7 @@ La originalidad del proyecto reside en la combinación de las siguientes opcione
 **Lo que el sistema no hará:**
 
 En cambio, no se incluirán micropagos, elementos pay-to-win, ni ningún otro tipo de transacciones en el propio juego.
+
 Beneficios y objetivos: 
 Este proyecto pretende generar una experiencia de estrategia bélica inmersiva y fomentar la creación de una comunidad competitiva de jugadores en línea de Feudalia.
 
