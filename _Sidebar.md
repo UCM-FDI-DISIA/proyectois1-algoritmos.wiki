@@ -16,6 +16,7 @@
 * [Interfaz](diseno_interfaz.md).
 * [Diseño de personajes](diseno_personajes.md).
 * [Diseño de recursos](diseno_recursos.md).
+* [Enlazado de recursos](Enlazado-de-recursos.md).
 
 ## Objetivos y planificación
 
