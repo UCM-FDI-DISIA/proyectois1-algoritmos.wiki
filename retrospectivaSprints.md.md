@@ -9,7 +9,12 @@ Nos basamos en el Método Estrella:
 5. Less of.
 
 ## Sprint 1
-### Objetivo:
+### Objetivo: Confeccionar una especificación de proyecto acorde a nuestra idea.
+* 1: Vamos a empezar a especificar e implementar historias de usuario.
+* 2: Vamos a seguir dividiendo el trabajo en tareas pequeñas e independientes, y repartiendo estas últimas organizadamente. También continuaremos reuniéndonos frecuentemente (daily) para ir comentando el estado de trabajo de cada uno, y hablar sobre los posibles conflictos que hayamos tenido.
+* 3: Debemos parar de utilizar herramientas externas a Github (como Trello o Drive) para que toda la información esté centralizada en un mismo sitio, en el que todos podamos tener un seguimiento continuo de los avances que cada uno hemos hecho.
+* 4: El uso de tablas de reparto de tareas como los kanban que hemos creado en el apartado de proyectos (el del sprint y el del backlog), que nos ayudan a tener una perspectiva general de lo que se está desarrollando en cada momento, y el trabajo que queda por hacer.
+* 5: Tendríamos que adelantar menos trabajo que luego pueda resultar inútil, y centrarnos en llegar bien a los objetivos principales que se hayan fijado.
 
 
 ## Sprint 2
