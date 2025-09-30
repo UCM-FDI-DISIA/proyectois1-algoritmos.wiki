@@ -17,23 +17,3 @@ Interfaz + Aspecto general del juego:
 
 
 ---
-
-
-### Asset packs
-
-Recursos prediseñados:
-
-- https://itch.io/game-assets/free/tag-pixel-art (Librerías de assets de uso libre)
-    - Tiny Swords - Pack general de edificios y personajes + UI + terreno
-    - Pixel Crawler - Extras de estaciones y edificios customizables + props
-    - Hana Caraka Bundle - Un poco de todo con otro estilo.
-    - Cute Fantasy Free - Animales y terreno.
-    - UI asset pack - UI.
-    - Forest nature pack - Vegetación.
-    - 16x16-mini-world-sprites - Mapa.
-
-Asset packs generales:
-
-- https://opengameart.org/ (Librerías de uso libre de todo tipo)
-    - Librerías de sonidos
-    - Librería de música
