@@ -9,6 +9,9 @@
     * [Sección 3: Requisitos específicos](IEEE830requis.md).
 * [Documento Técnico](documentotecnico.md).
 * [Product Backlog](productBacklog.md).
+    * [Usuarios de _Feudalia_](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario).
+    * [Historias de usuario](historiasusuario.md).
+
 
 ## Diseño gráfico
 
@@ -17,7 +20,6 @@
 * [Diseño de recursos](diseno_recursos.md).
 
 ## Objetivos y planificación
-* [Lista de historias de usuario](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario)
 * [Planificación de los Sprints](sprints.md)
     * [Backlog de los Sprints](backlogSprint.md).
     * [Revisión de los Sprints](revisionSprints.md)
