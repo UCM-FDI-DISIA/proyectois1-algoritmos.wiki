@@ -24,6 +24,11 @@ Juega con gran frecuencia en el ordenador, tardes y noches entre semana al acaba
 
 <img width="338" height="450" alt="image" src="https://framerusercontent.com/images/zxVPhahyCv6jWECwCV4FwOE6qU.png" />
 
+Samira tiene 59 años, acaba de jubilarse como bibliotecaria y busca nuevas formas de entrenamiento mental. Los videojuegos son su nuevo reto personal, además de su nueva forma de desconectar y entretenerse en sus ratos muertos.
+
+Aunque suele preferir juegos narrativos o de simulación para relajarse, últimamente le ha llamado la atención el género de estrategia por el desafío que plantean. Juega desde su ordenador de sobremesa, normalmente por las mañanas después de su paseo diario, y toma notas sobre las mecánicas del juego como si fueran apuntes. Le gusta explorar lentamente y entender cada decisión antes de actuar. 
+
+
 ## Persona 3: Jugador tangencial.
 
 Gabriela es una niña de 12 años que acaba de recibir su primer móvil. Gabriela no habitúa a jugar a videojuegos hasta el momento, pero que ahora que posee un dispositivo está interesada en probar distintos géneros de videojuegos, en busca de encontrar su preferido. 
@@ -31,6 +36,10 @@ Gabriela es una niña de 12 años que acaba de recibir su primer móvil. Gabriel
 De esta manera, dedica su tiempo libre (tardes y fines de semana) a probar distintos juegos recomendados por la gente de su círculo social cercano. En particular, descargó este juego por recomendación de su hermano mayor, un usuario ocasional. Por el momento, se ha visto más interesada por la rama de juegos de expansión de imperios. 
 
 <img width="338" height="450" alt="image" src="https://cdni.iconscout.com/illustration/free/thumb/free-personaje-illustration-svg-download-png-2218224.png" />
+
+Mateo es un hombre de 34 años, que se dedica al diseño gráfico. Nunca fue jugador de videojuegos en su juventud, pero últimamente le ha dado curiosidad experimentar. Lo que más le interesa es el diseño visual y cómo se cuentan historias a través de las mecánicas. 
+
+Suele jugar desde su tablet mientras desayuna o antes de dormir, y busca experiencias  que le estimulen visualmente.
 
 
 ## Persona 4: Jugador inexperimentado.
@@ -41,4 +50,7 @@ Es profesor de inglés en una escuela de idiomas. Su jornada laboral termina a l
 
 <img width="338" height="450" alt="image" src="https://geeme.vercel.app/people/svg/gee_me_062.svg" />
 
+Nico es un estudiante universitario de 22 años multitarea. Estudia Arquitectura en  su penúltimo año de carrera, y su calendario es muy exigente. Busca formas de desconectar entre clases. Aunque solía leer o dibujar, un amigo cercano le recomendó probar algunos videojuegos. 
+
+Desde entonces, le gusta explorar mecánicas y entender cómo funcionan los sistemas internos de los juegos, suele jugar en su portátil durante las noches o fines de semana, y le atrae la posibilidad de colaborar con amigos en partidas multijugador casuales.
 
