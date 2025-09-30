@@ -17,10 +17,5 @@
 
 Usamos el criterio "MoSCoW" para la prioridad de las historias de usuario.
 
-# Refinamiento del Product Backlog 
-
-**Dividir historias de usuario más prioritarias de cara a meter las tareas generadas en el sprint backlog**
-
-🗂️ Ver en Kanban board (parte projects).
 
 
