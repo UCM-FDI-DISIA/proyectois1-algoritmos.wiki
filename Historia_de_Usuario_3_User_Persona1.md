@@ -1,4 +1,4 @@
-# 3. Posicionamiento inicial estratégico (Laura)
+# 3. Posicionamiento inicial (Laura)
 
 ## Como jugadora con experiencia en estrategia, quiero que mi personaje se ubique correctamente al inicio para evaluar mis opciones estratégicas desde el primer momento.
 
