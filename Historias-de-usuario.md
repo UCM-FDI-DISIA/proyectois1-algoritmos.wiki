@@ -1,8 +1,23 @@
 # Usuarios concretos de _Feudalia_
 
-* **Persona 1:** Jugador Intensivo.
-* **Persona 2:** Jugador ocasional.
-* **Persona 3:** Jugador tangencial.
+## Persona 1: Jugador Intensivo.
+
+Manuel es una persona de 19 años que está cursando su segundo año de universidad. Es una persona aficionada a los videojuegos, con experiencia previa en juegos de estrategia de distintas índoles y está perfectamente habituado a mecánicas de recolección de recursos y ataques.
+
+Manuel es un jugador muy competitivo en sus juegos favoritos. Él juega a juegos de estrategia diariamente y luego comenta con sus compañeros de clase qué progresos ha hecho y debate sobre posibles estrategias de juego.
+
+<img width="338" height="450" alt="image" src="https://github.com/user-attachments/assets/69a55a07-0350-43e1-91b5-154fb8728ca8" />
+
+
+
+## Persona 2: Jugador ocasional.
+
+Enrique es un jugador de 15 años que está estudiando en el Instituto. Enrique es un jugador habitual de videojuegos, pero es ocasional en el subgénero de videojuegos de estrategia. 
+
+
+## Persona 3: Jugador tangencial.
+
+## Persona 4: Jugador inexperimentado.
 
 # Sprint 1
 
