@@ -1,8 +1,8 @@
 # Usuarios concretos de _Feudalia_
 
-* **Persona 1:**
-* **Persona 2:**
-* **Persona 3:**
+* **Persona 1:** Jugador Intensivo.
+* **Persona 2:** Jugador ocasional.
+* **Persona 3:** Jugador tangencial.
 
 # Sprint 1
 
