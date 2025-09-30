@@ -14,6 +14,7 @@ Manuel es un jugador muy competitivo en sus juegos favoritos. Él juega a juegos
 
 Enrique es un jugador de 15 años que está estudiando en el Instituto. Enrique es un jugador habitual de videojuegos, pero es ocasional en el subgénero de videojuegos de estrategia. Está habituado a las dinámicas usuales de recolección de recursos y movimientos de personajes, aunque sin el factor de toma de decisiones estratégicas de trasfondo. Juega con gran frecuencia en el ordenador, tardes y noches entre semana al acabar sus tareas del instituto, y de manera más extensa en fines de semana. Se interesa por descubrir el funcionamiento de este tipo de juegos, con el fin de jugar con sus compañeros de clase y amigos, que son jugadores intensivos. 
 
+<img width="338" height="450" alt="image" src="https://framerusercontent.com/images/zxVPhahyCv6jWECwCV4FwOE6qU.png" />
 
 ## Persona 3: Jugador tangencial.
 
