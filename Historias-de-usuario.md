@@ -18,6 +18,13 @@ Enrique es un jugador de 15 años que está estudiando en el Instituto. Enrique 
 
 ## Persona 3: Jugador tangencial.
 
+Gabriela es una niña de 12 años que acaba de recibir su primer móvil. Gabriela no habitúa a jugar a videojuegos hasta el momento, pero que ahora que posee un dispositivo está interesada en probar distintos géneros de videojuegos, en busca de encontrar su preferido. 
+
+De esta manera, dedica su tiempo libre (tardes y fines de semana) a probar distintos juegos recomendados por la gente de su círculo social cercano. En particular, descargó este juego por recomendación de su hermano mayor, un usuario ocasional. Por el momento, se ha visto más interesada por la rama de juegos de expansión de imperios. 
+
+<img width="338" height="450" alt="image" src="https://cdni.iconscout.com/illustration/free/thumb/free-personaje-illustration-svg-download-png-2218224.png" />
+
+
 ## Persona 4: Jugador inexperimentado.
 
 # Ideas principales
