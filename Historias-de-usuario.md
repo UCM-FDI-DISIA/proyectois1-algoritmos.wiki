@@ -33,6 +33,8 @@ Paul es un hombre de 41 años, divorciado y con hijos, procedente originalmente 
 
 Es profesor de inglés en una escuela de idiomas. Su jornada laboral termina a las 15:00, con lo que aprovecha los trayectos en transporte público a la academia, y ciertas tardes para jugar. En ocasiones, cuando sus hijos están disponibles, se conecta con ellos para mostrarles su avance en sus técnicas de juego. 
 
+<img width="338" height="450" alt="image" src="https://geeme.vercel.app/people/svg/gee_me_062.svg" />
+
 # Ideas principales
 **Ordenar las tareas de usuario del proyecto según se tengan que hacer, de ahí elegimos las que vamos a hacer en cada sprint**
 
