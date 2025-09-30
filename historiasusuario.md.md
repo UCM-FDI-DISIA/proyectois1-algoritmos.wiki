@@ -28,10 +28,10 @@
 
 # User Persona 1 (Usuario Intensivo)
 - [Historia 1: Visualización de recursos (Manuel)](Historia_de_Usuario_1_User_Persona1)
-- [Historia 2: Movimiento y control del personaje (Manuel)](Historia_de_Usuario_2_User_Persona1.md)
-- [Historia 3: Posicionamiento inicial (Laura)](Historia_de_Usuario_3_User_Persona1.md)
-- [Historia 4: Zonas diferenciadas en el mapa (Laura)](Historia_de_Usuario_4_User_Persona1.md)
-- [Historia 5: Indicadores de interacción con recursos (Laura)](Historia_de_Usuario_5_User_Persona1.md)
+- [Historia 2: Movimiento y control del personaje (Manuel)](Historia_de_Usuario_2_User_Persona1)
+- [Historia 3: Posicionamiento inicial (Laura)](Historia_de_Usuario_3_User_Persona1)
+- [Historia 4: Zonas diferenciadas en el mapa (Laura)](Historia_de_Usuario_4_User_Persona1)
+- [Historia 5: Indicadores de interacción con recursos (Laura)](Historia_de_Usuario_5_User_Persona1)
 
 # Sprint 1
 
