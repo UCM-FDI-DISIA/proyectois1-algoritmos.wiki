@@ -1,4 +1,4 @@
-# Movimiento y control del personaje (Manuel)
+# 2. Movimiento y control del personaje (Manuel)
 
 ## Como jugador experimentado, quiero un control preciso del personaje para explorar el mapa, alcanzar recursos y evaluar zonas de combate.
 
