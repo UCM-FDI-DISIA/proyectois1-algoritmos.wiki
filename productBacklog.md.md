@@ -15,6 +15,7 @@
 |9|||||
 |10|||||
 
+Usamos el criterio "MoSCoW" para la prioridad de las historias de usuario.
 
 # Refinamiento del Product Backlog 
 
