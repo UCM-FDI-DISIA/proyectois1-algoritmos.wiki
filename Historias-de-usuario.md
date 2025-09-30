@@ -12,7 +12,9 @@ Manuel es un jugador muy competitivo en sus juegos favoritos. Él juega a juegos
 
 ## Persona 2: Jugador ocasional.
 
-Enrique es un jugador de 15 años que está estudiando en el Instituto. Enrique es un jugador habitual de videojuegos, pero es ocasional en el subgénero de videojuegos de estrategia. Está habituado a las dinámicas usuales de recolección de recursos y movimientos de personajes, aunque sin el factor de toma de decisiones estratégicas de trasfondo. Juega con gran frecuencia en el ordenador, tardes y noches entre semana al acabar sus tareas del instituto, y de manera más extensa en fines de semana. Se interesa por descubrir el funcionamiento de este tipo de juegos, con el fin de jugar con sus compañeros de clase y amigos, que son jugadores intensivos. 
+Enrique es un jugador de 15 años que está estudiando en el Instituto. Enrique es un jugador habitual de videojuegos, pero es ocasional en el subgénero de videojuegos de estrategia. Está habituado a las dinámicas usuales de recolección de recursos y movimientos de personajes, aunque sin el factor de toma de decisiones estratégicas de trasfondo. 
+
+Juega con gran frecuencia en el ordenador, tardes y noches entre semana al acabar sus tareas del instituto, y de manera más extensa en fines de semana. Se interesa por descubrir el funcionamiento de este tipo de juegos, con el fin de jugar con sus compañeros de clase y amigos, que son jugadores intensivos. 
 
 <img width="338" height="450" alt="image" src="https://framerusercontent.com/images/zxVPhahyCv6jWECwCV4FwOE6qU.png" />
 
@@ -26,6 +28,10 @@ De esta manera, dedica su tiempo libre (tardes y fines de semana) a probar disti
 
 
 ## Persona 4: Jugador inexperimentado.
+
+Paul es un hombre de 41 años, divorciado y con hijos, procedente originalmente de Inglaterra. Busca conectar con sus hijos, de ahí que se haya instalado los juegos que frecuentan. No tiene previa experiencia con videojuegos, pero está dispuesto a aprender las bases, y por el momento no ha tenido dificultades para ello. 
+
+Es profesor de inglés en una escuela de idiomas. Su jornada laboral termina a las 15:00, con lo que aprovecha los trayectos en transporte público a la academia, y ciertas tardes para jugar. En ocasiones, cuando sus hijos están disponibles, se conecta con ellos para mostrarles su avance en sus técnicas de juego. 
 
 # Ideas principales
 **Ordenar las tareas de usuario del proyecto según se tengan que hacer, de ahí elegimos las que vamos a hacer en cada sprint**
