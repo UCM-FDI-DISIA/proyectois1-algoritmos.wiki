@@ -28,6 +28,7 @@ Samira tiene 59 años, acaba de jubilarse como bibliotecaria y busca nuevas form
 
 Aunque suele preferir juegos narrativos o de simulación para relajarse, últimamente le ha llamado la atención el género de estrategia por el desafío que plantean. Juega desde su ordenador de sobremesa, normalmente por las mañanas después de su paseo diario, y toma notas sobre las mecánicas del juego como si fueran apuntes. Le gusta explorar lentamente y entender cada decisión antes de actuar. 
 
+<img width="338" height="450" alt="image" src="https://cdni.iconscout.com/illustration/free/thumb/free-personaje-illustration-svg-download-png-2218205.png" />
 
 ## Persona 3: Jugador tangencial.
 
@@ -41,6 +42,9 @@ Mateo es un hombre de 34 años, que se dedica al diseño gráfico. Nunca fue jug
 
 Suele jugar desde su tablet mientras desayuna o antes de dormir, y busca experiencias  que le estimulen visualmente.
 
+<img width="338" height="450" alt="image" src="https://cdni.iconscout.com/illustration/free/thumb/free-personaje-2671538-2218177.png
+" />
+
 
 ## Persona 4: Jugador inexperimentado.
 
@@ -53,4 +57,6 @@ Es profesor de inglés en una escuela de idiomas. Su jornada laboral termina a l
 Nico es un estudiante universitario de 22 años multitarea. Estudia Arquitectura en  su penúltimo año de carrera, y su calendario es muy exigente. Busca formas de desconectar entre clases. Aunque solía leer o dibujar, un amigo cercano le recomendó probar algunos videojuegos. 
 
 Desde entonces, le gusta explorar mecánicas y entender cómo funcionan los sistemas internos de los juegos, suele jugar en su portátil durante las noches o fines de semana, y le atrae la posibilidad de colaborar con amigos en partidas multijugador casuales.
+
+<img width="338" height="450" alt="image" src="https://cdni.iconscout.com/illustration/free/thumb/free-personaje-illustration-svg-download-png-2218143.png" />
 
