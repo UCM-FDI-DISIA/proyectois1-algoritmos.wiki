@@ -32,8 +32,11 @@ Investigaciones: Únicamente en la torre central de la capital habrá un árbol 
 ### 3.2.2. Vista Global
 
 El mapa global consistirá de una cuadrícula con 4 esquinas, una para cada jugador. Estas estarán separadas por una muralla invencible menos por la entrada principal de cada jugador.
+
 En el centro habrá un campo de batalla donde se llevarán a cabo las guerras por los territorios. En este centro cada jugador tendrá su entrada por una muralla, que podrá mejorar o alterar para aumentar sus defensas a la hora de la batalla (con los edificios de defensa y su ejército).
+
 Cada esquina, junto al campo de batalla, serán mundos individuales. Tú, como jugador, solo podrás acceder a los territorios que poseas y nunca al de otro usuario. Únicamente accedes al centro del mapa para la batalla a través de tu puerta.
+
 Además, dentro de cada esquina (minimapa del jugador) el mundo estará dividido en mini-territorios que puedes ir desbloqueando. El jugador empezará en una pequeña zona y a medida que vaya consiguiendo recursos y aumentando su ejército podrá desbloquear los nuevos territorios, hasta conquistar todo su "minimundo" dentro del mapa global. Para desbloquear un nuevo territorio en tu esquina, deberás mandar a tu ejército a explorar junto a ciertos recursos, que irán variando según el territorio (es decir, que costará una cantidad de tropas y recursos).
 
 ### 3.2.3. Sistema de Combate
@@ -84,4 +87,5 @@ La estructura de una partida multijugador cuenta con las siguientes característ
      * Libremente dentro de su cuadrante
      * A través de batallas.
 * Los 4 jugadores estarán conectados de manera simultánea.
+* Se mantendrá guardada la cantidad de partidas jugadas, victorias y derrotas de cada jugador.
 
