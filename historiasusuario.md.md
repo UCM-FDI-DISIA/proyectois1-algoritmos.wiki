@@ -33,6 +33,13 @@
 - [Historia 4: Zonas diferenciadas en el mapa (Laura)](Historia_de_Usuario_4_User_Persona1)
 - [Historia 5: Indicadores de interacción con recursos (Laura)](Historia_de_Usuario_5_User_Persona1)
 
+# User Persona 2 (Usuario Ocasional)
+- [Historia 1: Visualización de indicadores de recursos (Samira)](Historia_de_Usuario_1_User_Persona2)
+- [Historia 2: Entrada al juego con login (Samira)](Historia_de_Usuario_2_User_Persona2)
+- [Historia 3: Declaración de combate (Samira)](Historia_de_Usuario_3_User_Persona2)
+- [Historia 4: Obtención de territorio al ganar combate (Enrique)](Historia_de_Usuario_4_User_Persona2)
+- [Historia 5: Ganar partida (Enrique)](Historia_de_Usuario_5_User_Persona2)
+
 # User Persona 4 (Usuario Inexperimentado)
 - [Historia 1: Tutorial inicial (Paul)](Historia_de_Usuario_1_User_Persona4)
 - [Historia 2: Guardado de partida (Paul)](Historia_de_Usuario_2_User_Persona4)
