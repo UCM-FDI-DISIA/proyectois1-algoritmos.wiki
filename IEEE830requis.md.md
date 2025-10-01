@@ -14,7 +14,7 @@
 ### 3.2.1. Vistas de ciudad:
 
 Apareces en tu ciudad como un "señor feudal". En esta, puedes:
-- Construir edificios tú mismo: casas y talleres. El mapa se dividirá en cuadrículas que habrá que seguir a la hora de hacer nuevas construcciones. Tus edificios deberán ser construidos dentro del territorio que poseas, costando materiales que deberás recolectar. En el caso de edificios de especialización, también requerirán del recurso “población”. Los edificios que encontraremos son:
+- Construir edificios tú mismo: casas, talleres, muros, torres. El mapa se dividirá en cuadrículas que habrá que seguir a la hora de hacer nuevas construcciones. Tus edificios deberán ser construidos dentro del territorio que poseas, costando materiales que deberás recolectar. En el caso de edificios de especialización, también requerirán del recurso “población”. Los edificios que encontraremos son:
 - - Casa: Lugar en el que habitan los ciudadanos y con el que podemos hacer crecer nuestra población.
 - - Leñadores: Este edificio se encarga de mandar a los trabajadores a recolectar madera mediante la tala de árboles.
 - - Mineros: Los trabajadores de este edificio recolectarán piedras en las minas.
@@ -33,7 +33,8 @@ Investigaciones: Únicamente en la torre central de la capital habrá un árbol 
 
 El mapa global consistirá de una cuadrícula con 4 esquinas, una para cada jugador. Estas estarán separadas por una muralla invencible menos por la entrada principal de cada jugador.
 En el centro habrá un campo de batalla donde se llevarán a cabo las guerras por los territorios. En este centro cada jugador tendrá su entrada por una muralla, que podrá mejorar o alterar para aumentar sus defensas a la hora de la batalla (con los edificios de defensa y su ejército).
-Cada esquina, junto al campo de batalla, serán mundos individuales. Tú, como jugador, solo podrás acceder a los territorios que poseas y nunca al de otro usuario. Únicamente accedes al centro del mapa para la batalla a través de tu(s) puerta(s).
+Cada esquina, junto al campo de batalla, serán mundos individuales. Tú, como jugador, solo podrás acceder a los territorios que poseas y nunca al de otro usuario. Únicamente accedes al centro del mapa para la batalla a través de tu puerta.
+Además, dentro de cada esquina (minimapa del jugador) el mundo estará dividido en mini-territorios que puedes ir desbloqueando. El jugador empezará en una pequeña zona y a medida que vaya consiguiendo recursos y aumentando su ejército podrá desbloquear los nuevos territorios, hasta conquistar todo su "minimundo" dentro del mapa global. Para desbloquear un nuevo territorio en tu esquina, deberás mandar a tu ejército a explorar junto a ciertos recursos, que irán variando según el territorio (es decir, que costará una cantidad de tropas y recursos).
 
 ### 3.2.3. Sistema de Combate
 
@@ -50,7 +51,7 @@ Monjes (10 vida, 6 ataque, 0,5 a/s rango 5): Ataques lentos a distancia basados 
 Lanceros (12 vida, 4 ataque, 1 a/s, rango 2): Ataques potentes lentos a distancia media.
 	*ataques por segundo
 
-La victoria en batalla dependerá únicamente de dos factores: O bien que el bando defensor pierda su muralla principal, o que el atacante se quede sin tropas. El ganador adquirirá las tierras de tu contrincante y el perdedor sale de la partida al quedarse sin territorios y deberá comenzar en una nueva.
+La victoria en batalla dependerá únicamente de dos factores: O bien que el bando defensor pierda su muralla principal, o que el atacante se quede sin tropas. En caso de que el defensor pierda, el atacante pasará a conquistar sus tierras. Por otro lado, si pierde el atacante solo perderá sus tropas, lo que le dejará indefenso ante otros ataques (exceptuando los edificios de defensa que tenga construidos).
 
 El jugador también tendrá la opción de mejorar las defensas de su zona en el campo de batalla, siendo estas mejoras de nivel y ubicación predefinidas (por simplicidad, no habrá modo construcción en el campo de batalla, solo ciertas construcciones predefinidas) que podrá ir comprando.
 - Ejemplo 1: Más arqueros en la muralla. Ejemplo 2: Pared adicional. Ejemplo 3: Torres de arqueros.
@@ -75,13 +76,12 @@ La partida termina cuando se da uno de los siguientes casos:
      * La toma de territorios vecinos se da solo en el caso de vencer a las tropas de dicho territorio en una batalla en la arena central del mapa. 
      * El último jugador con territorio activo en el mapa es declarado ganador.
 
-El juego guardará para cada usuario su historial de victorias y derrotas, para tenerlo en cuenta de cara a un ranking o incluso a la hora del emparejamiento.
-
 ### 3.2.6. Multijugador 
 La estructura de una partida multijugador cuenta con las siguientes características: 
 * Las partidas serán dinámicas, en las que cada jugador avanza a su ritmo. 
 * Participan 4 jugadores, cada uno comenzando en una de las 4 regiones delimitadas del mapa global.
 * Cada jugador solo puede expandirse: 
+     * Libremente dentro de su cuadrante
      * A través de batallas.
 * Los 4 jugadores estarán conectados de manera simultánea.
 
