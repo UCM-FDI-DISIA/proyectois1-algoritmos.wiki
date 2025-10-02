@@ -54,6 +54,13 @@
 - [Historia 4: Recompensas iniciales (Nico)](Historia_de_Usuario_4_User_Persona4)
 - [Historia 5: Partidas multijugador casuales (Nico)](Historia_de_Usuario_5_User_Persona4)
 
+# Sprint 1 finalizadas (Prototipo inicial básico)
+
+- [Historia 1: Movimiento y control del personaje (Manuel)]()
+- [Historia 2: Posicionamiento inicial (Laura)]()
+- [Historia 3: Entrada al juego con un nemú (Samira)]()
+- [Historia 4: Estímulo visual durante el juego (Mateo)]()
+
 # Sprint 1
 
 - [Historia 1: Organización del proyecto](historia1_1.md)
