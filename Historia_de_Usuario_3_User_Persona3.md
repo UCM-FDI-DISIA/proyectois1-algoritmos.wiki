@@ -4,6 +4,6 @@
 
 **Criterios de aceptación**
 
-* Cuando se navega por los menús y mapas, los elementos visuales tienen una paleta coherente
-* Las animaciones son fluidas
-* Al interactuar con el entorno y cuando se activa una mecánica clave, se activan efectos visuales acordes a la identidad del juego (sin sobrecarga visual).
+* Las decisiones del jugador (como expandirse o declarar combate) producen efectos visuales o cambios en el entorno visibles e inmediatos (nuevas estructuras, efectos de conquista, etc.).
+* Las consecuencias de las decisiones (por ejemplo, alianzas o derrotas) se muestran visualmente, sin necesidad de leer texto explicativo.
+* Las mecánicas están diseñadas para ser comprensibles a través de la interacción: el jugador aprende haciendo.
