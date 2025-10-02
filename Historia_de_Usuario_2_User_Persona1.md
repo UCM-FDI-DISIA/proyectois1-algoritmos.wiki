@@ -6,4 +6,4 @@
 
 * El personaje responde de manera inmediata a los controles básicos de las teclas de dirección (arriba, abajo, izquierda, derecha).
 * La cámara sigue al personaje durante el desplazamiento de manera fluida.
-* No se producen errores visuales ni colisiones con elementos del mapa. (no atraviesa muros, obstáculos u otros elementos)
+* No se producen errores visuales ni colisiones con elementos del mapa (no atraviesa muros, obstáculos u otros elementos).
