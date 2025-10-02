@@ -4,6 +4,8 @@
 
 **Criterios de aceptación**
 
-* El enemigo debe saber que le están atacando.
+* El jugador puede declarar combate seleccionando a un enemigo en el mapa y presionando un botón específico.
+* El enemigo debe saber que le están atacando, mediante una notificación visual.
 * En el momento de declaración, comienza el ataque.
 * No hay conflicto en caso de que dos enemigos se declaren combate a la vez.
+
