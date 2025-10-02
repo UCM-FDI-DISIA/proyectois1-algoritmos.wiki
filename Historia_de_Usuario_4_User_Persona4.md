@@ -8,3 +8,4 @@
 * Las primeras recompensas se obtienen tras recolectar recursos o completar acciones básicas. Estas recompensas no requieren experiencia previa en el juego por parte del jugador. 
 * Incluyen bonificaciones de recursos y desbloqueo de pequeños logros.
 * Las recompensas iniciales sirven como incentivo para continuar explorando el juego. 
+* El jugador puede ver su historial de logros en un panel accesible.
