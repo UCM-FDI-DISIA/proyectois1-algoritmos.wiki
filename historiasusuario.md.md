@@ -58,7 +58,7 @@
 
 - [Historia 1: Movimiento y control del personaje (Manuel)](Movimiento-y-control-del-personaje-(Manuel))
 - [Historia 2: Posicionamiento inicial (Laura)](Posicionamiento-inicial-(Laura))
-- [Historia 3: Entrada al juego con un nemú (Samira)](Entrada-al-juego-con-un-menú-(Samira))
+- [Historia 3: Entrada al juego con un menú (Samira)](Entrada-al-juego-con-un-menú-(Samira))
 - [Historia 4: Estímulo visual durante el juego (Mateo)](Estímulo-visual-durante-el-juego-(Mateo))
 
 # Sprint 1
