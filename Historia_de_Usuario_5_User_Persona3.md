@@ -1,8 +1,10 @@
 # Estímulo visual durante el juego (Mateo)
-## Como jugador, quiero que las acciones del juego tengan retroalimentación estética, para mantenerme estimulado sin necesidad de muchos elementos complejos.
+## Como jugador, quiero recibir estímulo visual especial al completar logros clave o progresar significativamente, para sentirme motivado sin necesidad de textos ni menús extra.
 
 **Criterios de aceptación**
-* Realiza una acción importante (como conquistar o recolectar), hace aparecer una animación o efecto visual breve que refuerza esa acción.
-* Al acceder a su imperio, cuando un usuario visualiza su progreso, ve claramente los cambios estéticos según sus decisiones pasadas.
+* Al desbloquear un logro o alcanzar un hito importante (por ejemplo, conquistar un territorio clave), se muestra una animación destacada.
+* La animación puede incluir efectos visuales (destellos, brillo, zoom), sonidos y/o cambios temporales en la interfaz para destacar el evento.
+
+
 
 
