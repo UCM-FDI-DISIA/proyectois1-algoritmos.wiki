@@ -57,7 +57,7 @@
 # Sprint 1 finalizadas (Prototipo inicial básico)
 
 - [Historia 1: Movimiento y control del personaje (Manuel)](Movimiento-y-control-del-personaje-(Manuel))
-- [Historia 2: Posicionamiento inicial (Laura)]()
+- [Historia 2: Posicionamiento inicial (Laura)](Posicionamiento-inicial-(Laura))
 - [Historia 3: Entrada al juego con un nemú (Samira)]()
 - [Historia 4: Estímulo visual durante el juego (Mateo)]()
 
