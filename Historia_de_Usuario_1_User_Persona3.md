@@ -4,5 +4,6 @@
 
 **Criterios de aceptación**
 
-* Al construir nuevas estructuras, se verá reflejado el crecimiento visual de su imperio.
-* Al mejorar elementos, cuando se complete una mejora, entonces se actualiza el diseño visual de esa estructura en el mapa.
+* Al construir nuevas estructuras, se verá reflejado el crecimiento visual de su imperio, apareciendo inmediatamente en el mapa con su diseño correspondiente. .
+* Al mejorar elementos, cuando se complete una mejora, entonces se actualiza el diseño visual de esa estructura en el mapa visible (forma, color o tamaño).
+* El territorio del jugador crece de manera visible en el mapa con cada expansión significativa.
