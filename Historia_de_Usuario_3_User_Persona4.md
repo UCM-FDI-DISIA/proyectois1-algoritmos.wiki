@@ -4,6 +4,7 @@
 
 **Criterios de aceptación**
 
-* El ranking muestra recursos acumulados (i.e. madera, piedra, oro) y número de victorias en batalla.
-* El jugador ve claramente su posición en la tabla.
+* El ranking muestra el nombre del jugador, recursos acumulados (i.e. madera, piedra, oro) y número de victorias en batalla.
+* El jugador ve claramente su posición en la tabla en relación con otros.
 * El ranking se actualiza automáticamente tras cada partida o acción relevante.
+* El ranking es visible desde el menú principal o una sección dedicada.
