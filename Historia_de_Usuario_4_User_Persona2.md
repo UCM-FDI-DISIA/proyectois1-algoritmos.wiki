@@ -7,3 +7,4 @@
 * El territorio obtenido debe empezar a formar parte de los del ganador.
 * El territorio obtenido debe estar limpio, sin las construcciones del anterior propietario.
 * La distribución de los recursos en el territorio se conserva.
+* Se muestra una animación o mensaje de conquista en pantalla.
