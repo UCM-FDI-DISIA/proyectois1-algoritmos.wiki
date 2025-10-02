@@ -4,5 +4,8 @@
 
 **Criterios de aceptación**
 
-* Las decisiones del jugador (como expandirse o declarar combate) producen efectos visuales o cambios en el entorno visibles e inmediatos (nuevas estructuras, efectos de conquista, etc.).
-* Las consecuencias de las decisiones (por ejemplo, alianzas o derrotas) se muestran visualmente, sin necesidad de leer texto explicativo.
+* Todas las pantallas (menús, mapas) utilizan una paleta de colores coherente definida en la guía de estilo del juego.
+* Las animaciones de transición (al cambiar de menú o abrir secciones) se reproducen con fluidez.
+* Al activar una mecánica importante (como combate, construcción o recolección), aparece un efecto visual distintivo alineado con la estética general del juego (colores, sonidos, formas).
+* El uso de efectos visuales es equilibrado y no sobrecarga al usuario ni afecta el rendimiento.
+
