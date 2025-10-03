@@ -42,7 +42,7 @@
 
 # User Persona 3 (Usuario Tangencial)
 - [Historia 1: Progresión visual atractiva (Gabriela)](Historia_de_Usuario_1_User_Persona3)
-- [Historia 2: (Gabriela)](Historia_de_Usuario_2_User_Persona3)
+- [Historia 2: Juego claro y funcional (Gabriela)](Historia_de_Usuario_2_User_Persona3)
 - [Historia 3: Experiencia visual atractiva (Mateo)](Historia_de_Usuario_3_User_Persona3)
 - [Historia 4: Funcionamiento integrado en la jugabilidad (Mateo)](Historia_de_Usuario_4_User_Persona3)
 - [Historia 5:Estímulo visual durante el juego (Mateo)](Historia_de_Usuario_5_User_Persona3)
