@@ -13,9 +13,10 @@
 
 ## Diseño gráfico
 
-* [Interfaz](diseno_interfaz.md).
-* [Diseño de personajes](diseno_personajes.md).
-* [Diseño de recursos](diseno_recursos.md).
+* [Estética y diseño](estetica_papel.md)
+    * [Interfaz](diseno_interfaz.md).
+    * [Diseño de personajes](diseno_personajes.md).
+    * [Diseño de recursos](diseno_recursos.md).
 * [Enlazado de recursos](Enlazado-de-recursos).
 
 ## Objetivos y planificación
