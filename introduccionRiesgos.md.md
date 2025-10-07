@@ -1,6 +1,6 @@
 # Introducción a los riesgos a tener en cuenta
 
-## Alcance:
+## Alcance
 * Especificación no suficientemente definida
 * Desconocimiento de la dificultad y uso de los lenguajes de programación
 
