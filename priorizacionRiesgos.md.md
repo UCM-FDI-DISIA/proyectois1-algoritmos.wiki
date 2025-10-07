@@ -56,6 +56,3 @@ Leyenda
 | Integración         | No se pueden mejorar componentes                          | Ocasional            | Grave                | M (Medio)         |
 | Comunicación        | Priorización inadecuada de historias de usuario no esenciales | Ocasional          | Menor                | L (Bajo)          |
 | Comunicación        | Dificultad para tomar decisiones consensuadas             | Remota               | Menor                | L (Bajo)          |
-| Comunicación        | Historias de usuario no esenciales priorizadas            | Improbable           | Menor                | T (Tolerable)     |
-| Comunicación        | Dificultad para tomar decisiones consensuadas             | Improbable           | Despreciable         | T (Tolerable)     |
-
