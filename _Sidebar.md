@@ -29,6 +29,14 @@
     * [Retrospectiva de los Sprints](retrospectivaSprints.md)
 * [Reuniones del equipo](reuniones.md)
 
+## Gestión de riesgos
+
+* [Introducción](introduccionRiesgos.md) 
+* [Priorización de riesgos del proyecto](priorizacionRiesgos.md)
+* [Reducción, supervisión y gestión del riesgo](gestionRiesgos.md)
+* [Planificación temporal](planificacionRiesgos.md)
+* [Resumen](resumenRiesgos.md) 
+
 ### Anexo
 
 * [Documento IEEE830](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad) (previo al Sprint 1).
