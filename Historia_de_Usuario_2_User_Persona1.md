@@ -5,5 +5,6 @@
 **Criterios de aceptación**
 
 * El personaje responde de manera inmediata a los controles básicos de las teclas de dirección (arriba, abajo, izquierda, derecha).
-* La cámara sigue al personaje durante el desplazamiento de manera fluida.
-* No se producen errores visuales ni colisiones con elementos del mapa (no atraviesa muros, obstáculos u otros elementos).
+* El personaje responde a los controles de ataque (Click izquierdo)
+* El personaje reproduce animaciones al moverse o interactuar.
+* Las animaciones del personaje principal se diferencian visualmente del resto de NPCs.
