@@ -2,8 +2,6 @@
 
 Este documento presenta la evaluación de riesgos del proyecto, organizada por categorías. Se ha utilizado el método de Boehm, aplicando la matriz de severidad/probabilidad.
 
-Leyenda
-
 - **Niveles de Riesgo**:
   - IN = Intolerable
   - H = Alto
