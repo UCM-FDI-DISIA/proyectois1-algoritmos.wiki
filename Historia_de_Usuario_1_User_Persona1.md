@@ -4,7 +4,7 @@
 
 **Criterios de aceptación**
 
-* La pantalla principal muestra madera, piedra, oro y aldeanos en todo momento.
-* Cada recurso aparece con un icono y cantidad que reflejan el inventario real del jugador.
+* En el mundo nos podemos encontrar árboles, rocas y minerales.
+* Cada objeto tiene colisión.
 * Todas las áreas del mapa contienen los tres recursos, visibles y diferenciados. 
 
