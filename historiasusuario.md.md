@@ -53,7 +53,7 @@
 - [Historia 5: Recolectar recursos manualmente](historia2_5.md)
 - [Historia 6: Asignar trabajadores a tareas de recolección](historia2_6.md)
 - [Historia 7: Reclutamiento de soldados](historia2_7.md)
-- [Historia 8: Construir edificios de recolección}(historia2_8.md)
+- [Historia 8: Construir edificios de recolección](historia2_8.md)
 
 
 **Mecánica de combate (2 sprints)**
