@@ -45,7 +45,7 @@
 - [Historia 5: Boceto inicial](historia1_5.md)
 - [Historia 6: Elección de medios](historia1_6.md)
 
-Historias adicionales:
+# Historias adicionales:
 - [Historia 1: División del mapa (grid)](historia2_1.md)
 - [Historia 2: Menú de entrada (botón de play)](historia2_2.md)
 - [Historia 3: Construcción de casa](historia1.md)
