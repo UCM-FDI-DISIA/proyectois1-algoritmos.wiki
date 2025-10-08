@@ -54,7 +54,7 @@
 
 **Mecánica de construir y recolectar automático**
 
-- [Historia 1: Construcción de edificios básicos](historia1.md)
+- [Historia 1: Construcción de casa](historia1.md)
 - [Historia 2: Asignación de trabajadores a tareas](historia2.md)
 - Historia X: sistema de impuestos dependiente de la población
 
