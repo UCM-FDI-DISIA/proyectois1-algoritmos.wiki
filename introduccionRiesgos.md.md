@@ -7,7 +7,7 @@ Este apartado presenta los principales riesgos potenciales que podrían surgir d
 ## Identificación de riesgos
 ### Alcance
 * Especificación no suficientemente definida.
-* Objetivos no alcanzados o desviaciones por alta complejidad (Desconocimiento de la dificultad y uso de los lenguajes de programación)
+* Objetivos no alcanzados o desviaciones por alta complejidad (Desconocimiento de la dificultad y uso de los lenguajes de programación).
 * Un número elevado de solicitudes de cambio.
 * Cambios frecuentes en calendario y fechas límite.
 * Pérdida de interés o actitudes negativas del equipo.
@@ -26,15 +26,15 @@ Este apartado presenta los principales riesgos potenciales que podrían surgir d
 ## Equipo
 * Contribuciones de baja calidad.
 * Requisitos que consumen mucho tiempo.
-* Necesidad de nuevas habilidades, que suponen una perdida de productividad 
+* Necesidad de nuevas habilidades, que suponen una perdida de productividad. 
 * Falta de experiencia en ciertas áreas técnicas.
 * Falta de autoridad o liderazgo claros.
 * Bajas inesperadas de miembros del equipo.
 
 ## Requisitos
 * Incumplimiento de normativas legales o éticas.
-* Incumplimiento de los requisitos del proyecto
-* Mal uso del marco SCRUM
+* Incumplimiento de los requisitos del proyecto.
+* Mal uso del marco SCRUM.
 * Falta de historias de usuario esenciales.
 
 
@@ -47,5 +47,5 @@ Este apartado presenta los principales riesgos potenciales que podrían surgir d
 * Carga de trabajo en IA, simulación y gestión de recursos.
 
 ## Integración 
-* Retrasos en alguna tarea que impida o dificulte el avance de las demás 
+* Retrasos en alguna tarea que impida o dificulte el avance de las demás. 
 * Incapacidad para mejorar componentes o actualizar componentes existentes.
