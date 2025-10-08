@@ -1,16 +1,8 @@
-# 1. Diseño del mapa
+# 1. División del mapa (grid)
 
-## Como jugador, quiero disponer de un mapa claro y bien definido, para poder ubicarme en él e identificar sus elementos.
+## Como jugador, quiero poder ver el mapa dividido en cuadrados para poder organizar mi ciudad y construcciones.
 
 **Criterios de aceptación:**
 
-* El mapa debe tener las zonas esperadas:
-    * Cuatro cuadrantes de terreno.
-    * Zona central de combate.
-* El jugador debe poder verse centrado en el mapa en todo momento.
-
----
-
-**Nota:**
-
-* No es necesario que las fuentes de recursos sean visibles en esta historia de usuario.
+* El mapa debe estar dividido en cuadrados que deben ser visibles para el jugador.
+* Cada cuadrado debe ser distinguible y seleccionable individualmente.
