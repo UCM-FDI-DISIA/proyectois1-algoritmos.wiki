@@ -55,8 +55,8 @@
 **Mecánica de construir y recolectar automático**
 
 - [Historia 1: Construcción de casa](historia1.md)
-- [Historia 2: Asignación de trabajadores a tareas](historia2.md)
-- Historia X: sistema de impuestos dependiente de la población
+- [Historia 2: Menú de construcción](historia2.md)
+- [Historia 2: Asignación de trabajadores a tareas](historia3.md)
 
 **Mecánica de combate (2 sprints)**
 
