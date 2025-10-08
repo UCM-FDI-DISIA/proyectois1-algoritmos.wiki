@@ -45,18 +45,12 @@
 - [Historia 5: Boceto inicial](historia1_5.md)
 - [Historia 6: Elección de medios](historia1_6.md)
 
-# Sprint 2
-
+Historias adicionales:
 - [Historia 1: División del mapa (grid)](historia2_1.md)
 - [Historia 2: Menú de entrada (botón de play)](historia2_2.md)
+- [Historia 3: Construcción de casa](historia1.md)
+- [Historia 4: Menú de construcción](historia2.md)
 
-# Futuros Sprints (organizado por bloques).
-
-**Mecánica de construir y recolectar automático**
-
-- [Historia 1: Construcción de casa](historia1.md)
-- [Historia 2: Menú de construcción](historia2.md)
-- [Historia 2: Asignación de trabajadores a tareas](historia3.md)
 
 **Mecánica de combate (2 sprints)**
 
