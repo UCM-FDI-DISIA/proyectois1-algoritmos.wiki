@@ -50,6 +50,10 @@
 - [Historia 2: Menú de entrada (botón de play)](historia2_2.md)
 - [Historia 3: Construcción de casa](historia1.md)
 - [Historia 4: Menú de construcción](historia2.md)
+- [Historia 5: Recolectar recursos manualmente](historia2_5.md)
+- [Historia 6: Asignar trabajadores a tareas de recolección](historia2_6.md)
+- [Historia 7: Reclutamiento de soldados](historia2_7.md)
+- [Historia 8: Construir edificios de recolección}(historia2_8.md)
 
 
 **Mecánica de combate (2 sprints)**
