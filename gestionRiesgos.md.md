@@ -64,6 +64,96 @@ El objetivo es prevenir que los riesgos se materialicen, supervisar su evolució
 
 ***
 
+## 3. Requisitos mal definidos o no cumplidos
+
+**Probabilidad:** Frecuente
+
+**Severidad:** Crítica
+
+**Nivel de riesgo:** Intolerable
+
+**Descripción:** Una definición ambigua o incompleta de los requisitos del videojuego, ya sea en las mecánicas, el estilo visual o las funcionalidades, puede causar confusión en el equipo, desarrollo incoherente o pérdida de tiempo en tareas no alineadas con los objetivos, así como inconsistencias entre lo planeado y lo implementado, afectando los plazos del proyecto.
+
+### 3.1 Reducción
+
+* Priorizar las funcionalidades con la metodología MoSCoW (Must, Should, Could, Won’t) para evitar dispersión de esfuerzos. 
+* Usar historias de usuario bien redactadas y criterios de aceptación medibles para cada requisito funcional.
+* Mantener un backlog compartido con descripciones actualizadas y responsables asignados, registrando quién y cuándo realiza cada modificación en el proyecto y/o requisitos del mismo. 
+* Realizar reuniones cortas de retrospectiva al final de cada sprint para discutir qué requisitos fueron poco claros o problemáticos.
+
+### 3.2 Supervisión
+
+* Mantener un historial de decisiones de diseño (por qué se aprobó o modificó un requisito) e irlo comparando con lo implementado para detectar desviaciones funcionales.
+* Evaluar el impacto de cualquier cambio en requisitos sobre el cronograma y actualizar el plan de trabajo.
+* Implementar una trazabilidad de requisitos → tareas → commits, para asegurar que cada entrega se relaciona con un objetivo claro. 
+
+### 3.3 Gestión 
+
+* Si se detecta un requisito mal definido en fase avanzada, activar un proceso de revisión urgente con el equipo. 
+* Implementar versiones temporales o simplificadas del requisito afectado para no detener el desarrollo principal.
+
+***
+
+## 4. Retrasos en tareas clave
+
+**Probabilidad:** Frecuente
+
+**Severidad:** Crítica
+
+**Nivel de riesgo:** Intolerable
+
+**Descripción:** La interdependencia entre tareas críticas, como la programación de la jugabilidad básica, la implementación del modo multijugador o el diseño de los recursos visuales, afecta directamente la planificación del sprint, la integración del proyecto y el cumplimiento de los hitos globales, pues al tratarse de un videojuego, los retrasos en una sola parte pueden paralizar el progreso general. 
+
+### 4.1 Reducción
+
+* Establecer dependencias claras entre tareas desde la planificación inicial (por ejemplo, el mapa antes de la generación aleatoria de recurso al comienzo de la partida).
+* Usar estimaciones realistas de esfuerzo, y dividir las tareas grandes en subtareas pequeñas y manejables. 
+* Identificar desde el inicio las tareas críticas para el progreso del videojuego (motor de colisiones, sistema de guardado, etc) y priorizar la implementación temprana de de éstas componentes base sobre las mejoras estéticas o secundarias.
+* Repartir la carga de trabajo de forma equilibrada, evitando la sobreasignación de tareas a una sola persona.
+
+### 4.2 Supervisión
+
+* Usar herramientas de seguimiento visual de progreso (como tableros Kanban) para detectar bloqueos con rapidez y revisar semanalmente el porcentaje de avance real vs. planificado en tareas. 
+* Analizar los motivos de los retrasos recurrentes (falta de tiempo, complejidad técnica, falta de compromiso por parte del equipo). 
+* Comunicar al equipo con antelación cualquier retraso previsto para reorganizar las tareas restantes.
+
+### 4.3 Gestión 
+
+* Realizar un análisis de impacto en el cronograma global, ajustando futuras entregas.
+* Implementar una versión mínima viable (MVP) del componente afectado por el retraso crítico para mantener la funcionalidad básica del juego. 
+
+***
+
+## 5. Objetivos no alcanzados o desviaciones por alta complejidad
+
+**Probabilidad:** Frecuente
+
+**Severidad:** Catastrófica
+
+**Nivel de riesgo:** Intolerable
+
+**Descripción:** El desarrollo del videojuego implica una alta complejidad, especialmente en la integración de la simulación de recursos y el modo multijugador persistente. Esta complejidad puede derivar en una sobrecarga de tareas, mal dimensionamiento de tiempos, o dificultades técnicas que impidan cumplir con los objetivos iniciales en los plazos previstos o con la calidad deseada.
+
+### 5.1 Reducción
+
+* Priorizar el desarrollo de un prototipo funcional temprano para validar la viabilidad técnica de las mecánicas centrales.
+* Realizar pruebas de comportamiento en versiones tempranas del juego, evitando que los problemas escalen.
+* Establecer un backlog flexible, con margen para ajustes técnicos sin afectar las metas principales.
+* Definir objetivos específicos, medibles, alcanzables, relevantes y con plazo definido para cada sprint.
+
+### 5.2 Supervisión
+
+* Monitorear la evolución del burn-down chart y detectar tendencias de retraso.
+* Revisar las métricas de rendimiento del juego (FPS, uso de memoria) como indicadores indirectos de complejidad no controlada.
+* Supervisar la disponibilidad de recursos externos (por ejemplo, librerías gráficas o IAs) que puedan afectar los plazos.
+
+### 5.3 Gestión 
+
+* Si un objetivo resulta inalcanzable dentro del sprint, redefinir su alcance manteniendo la coherencia con la experiencia de usuario prevista.
+* Aplazar o simplificar temporalmente elementos secundarios (animaciones, efectos visuales, etc.) si amenazan los plazos críticos.
+
+***
+
 ## 6. Complejidad técnica del modo multijugador persistente 
 
 **Probabilidad:** Frecuente
