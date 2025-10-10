@@ -28,6 +28,7 @@
     * [Revisión de los Sprints](revisionSprints.md)
     * [Retrospectiva de los Sprints](retrospectivaSprints.md)
 * [Reuniones del equipo](reuniones.md)
+    * [MVP y terminado](MVP.md)
 
 ## Gestión de riesgos
 
