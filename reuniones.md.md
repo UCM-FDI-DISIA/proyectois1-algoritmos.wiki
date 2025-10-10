@@ -26,3 +26,5 @@
 * Fijamos como objetivos diarios la investigación sobre el MVP, la definición de nuestro concepto de terminado, y la redacción del readme.md del repositorio de GitHub.
 * Priorizamos que el equipo de primeros pasos en la herramienta Godot para el trabajo sobre el personaje y el mapa.
 * Tras considerar las tareas demasiado amplias, decidimos dividirlas en subtareas independientes.
+
+También decidimos reunirnos después de 
