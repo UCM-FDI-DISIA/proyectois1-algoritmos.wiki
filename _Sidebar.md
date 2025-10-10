@@ -19,7 +19,7 @@
     * [Diseño de recursos](diseno_recursos.md).
 * [Enlazado de recursos](Enlazado-de-recursos).
 
-## Objetivos y planificación
+## Proceso Scrum
 
 * [Usuarios de _Feudalia_](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario).
     * [Historias de usuario](historiasusuario.md).
