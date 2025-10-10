@@ -15,5 +15,7 @@ Interfaz + Aspecto general del juego:
 
 <img width="447" height="760" alt="Captura de pantalla 2025-09-27 193342" src="https://github.com/user-attachments/assets/b0d29456-ab4d-4fd5-82c5-24aedaa5b1fd" />
 
+https://www.youtube.com/watch?v=vZdA6WgmLno
+
 
 ---
