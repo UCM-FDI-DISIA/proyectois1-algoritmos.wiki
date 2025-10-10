@@ -1,6 +1,6 @@
 # Wiki
 
-* [Home](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki)
+* [X Home](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki)
 
 ## Documentación
 
@@ -8,7 +8,7 @@
     * [Sección 1: Introducción](IEEE830intro.md).
     * [Sección 2: Descripción general](IEEE830descrip.md).
     * [Sección 3: Requisitos específicos](IEEE830requis.md).
-* [Documento Técnico](documentotecnico.md).
+* [X Documento Técnico](documentotecnico.md).
 
 
 ## Diseño gráfico
@@ -23,13 +23,13 @@
 
 * [Usuarios de _Feudalia_](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario).
     * [Historias de usuario](historiasusuario.md).
-    * [DoD (Definition of Done)](definitionOfDone.md) 
+    * [X DoD (Definition of Done)](definitionOfDone.md) 
 * [Planificación de los Sprints](sprints.md)
     * [Backlog de los Sprints](backlogSprint.md)
     * [Revisión de los Sprints](revisionSprints.md)
     * [Retrospectiva de los Sprints](retrospectivaSprints.md)
 * [Reuniones del equipo](reuniones.md)
-    * [MVP y terminado](MVP.md)
+    * [X MVP y terminado](MVP.md)
 
 ## Gestión de riesgos
 
@@ -43,6 +43,6 @@
 
 * [Documento IEEE830](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad) (previo al Sprint 1).
 * [Referencias - diseño](referencias_diseno.md).
-* [Product Backlog](productBacklog.md).
+* [X Product Backlog](productBacklog.md).
 
 ---
