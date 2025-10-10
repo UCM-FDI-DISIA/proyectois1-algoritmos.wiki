@@ -20,3 +20,9 @@
 * Orientamos el trabajo de cada miembro del equipo de cara al segundo sprint.
 * Definimos los dos principales focos de trabajo: gestión de riesgos (RSGR) y priorización de las historias de usuario del product backlog.
 * Escogemos las historias de usuario en las que nos vamos a enfocar durante la duración del sprint.
+
+## Reunión daily 10/10/2025
+
+* Fijamos como objetivos diarios la investigación sobre el MVP, la definición de nuestro concepto de terminado, y la redacción del readme.md del repositorio de GitHub.
+* Priorizamos que el equipo de primeros pasos en la herramienta Godot para el trabajo sobre el personaje y el mapa.
+* Tras considerar las tareas demasiado amplias, decidimos dividirlas en subtareas independientes.
