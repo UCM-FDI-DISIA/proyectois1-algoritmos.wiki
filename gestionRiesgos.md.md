@@ -1,6 +1,6 @@
 # Reducción, Supervisión y Gestión de Riesgos
 
-A continuación, se detallan los principales riesgos identificados en el proyecto, junto con las estrategias de reducción, supervisión y gestión propuestas según el Plan RSGR, marco que seguimos para asegurar el control y mitigación de riesgos durante todo el desarrollo.
+A continuación, se presentan los principales riesgos identificados en el proyecto, junto con las estrategias de reducción, supervisión y gestión propuestas, según el Plan RSGR, el cual seguimos como marco para asegurar el control y la mitigación de riesgos durante todo el desarrollo.
 El objetivo es prevenir que los riesgos se materialicen, supervisar su evolución a lo largo de los sprints y aplicar planes de contingencia en caso de que se hagan reales.
 
 ## 1. Cambios constantes en requisitos
@@ -11,14 +11,14 @@ El objetivo es prevenir que los riesgos se materialicen, supervisar su evolució
 
 **Nivel de riesgo:** Intolerable
 
-**Descripción:** En el desarrollo del juego, pueden surgir modificaciones frecuentes en las mecánicas, la estética o las funcionalidades a medida que avanza el diseño. Estos cambios impactan directamente en la planificación de los sprints pudiendo así generar retrabajo, retrasos en las entregas y pérdida de coherencia en el diseño general del sistema si no se gestionan adecuadamente.
+**Descripción:** En el desarrollo del juego, pueden surgir modificaciones frecuentes en las mecánicas, la estética o las funcionalidades a medida que avanza el diseño. Estos cambios impactan directamente en la planificación de los sprints, pudiendo así generar retrabajo, retrasos en las entregas y pérdida de coherencia en el diseño general del sistema si no se gestionan adecuadamente.
 
 ### 1.1 Reducción
 
 * Mantener un Product Backlog dinámico, priorizado por importancia y complejidad.
 * Definir criterios de aceptación claros antes del desarrollo de cada historia de usuario.
 * Realizar reuniones semanales de refinamiento para validar cambios y evitar interrupciones en los sprints.
-* Aprobación de cambios consensuada, y siempre con una previa evaluación del impacto en alcance y cronograma.
+* Aprobación consensuada de cambios, siempre precedida por una evaluación del impacto en alcance y cronograma.
 
 ### 1.2 Supervisión
 
@@ -49,7 +49,7 @@ El objetivo es prevenir que los riesgos se materialicen, supervisar su evolució
 * Hacer sesiones de code review para transferencia de conocimiento entre miembros del equipo. 
 * Distribuir tareas según fortalezas individuales y fomentar aprendizaje cruzado.
 * Dividir tareas complejas en módulos simples y asignarlas a miembros con habilidades afines.
-* Usar librerías, frameworks y recursos preexistentes para reducir la complejidad técnica sin sacrificar calidad.
+* Utilizar librerías, frameworks y recursos preexistentes para reducir la complejidad técnica sin comprometer la calidad.
 
 ### 2.2 Supervisión
 
@@ -79,7 +79,7 @@ El objetivo es prevenir que los riesgos se materialicen, supervisar su evolució
 * Priorizar las funcionalidades con la metodología MoSCoW (Must, Should, Could, Won’t) para evitar dispersión de esfuerzos. 
 * Usar historias de usuario bien redactadas y criterios de aceptación medibles para cada requisito funcional.
 * Mantener un backlog compartido con descripciones actualizadas y responsables asignados, registrando quién y cuándo realiza cada modificación en el proyecto y/o requisitos del mismo. 
-* Realizar reuniones cortas de retrospectiva al final de cada sprint para discutir qué requisitos fueron poco claros o problemáticos.
+* Realizar retrospectivas breves al final de cada sprint, enfocadas en discutir requisitos poco claros o problemáticos.
 
 ### 3.2 Supervisión
 
@@ -108,13 +108,13 @@ El objetivo es prevenir que los riesgos se materialicen, supervisar su evolució
 
 * Establecer dependencias claras entre tareas desde la planificación inicial (por ejemplo, el mapa antes de la generación aleatoria de recurso al comienzo de la partida).
 * Usar estimaciones realistas de esfuerzo, y dividir las tareas grandes en subtareas pequeñas y manejables. 
-* Identificar desde el inicio las tareas críticas para el progreso del videojuego (motor de colisiones, sistema de guardado, etc) y priorizar la implementación temprana de de éstas componentes base sobre las mejoras estéticas o secundarias.
+* Identificar desde el inicio las tareas críticas para el progreso del videojuego (motor de colisiones, sistema de guardado, etc) y priorizar la implementación temprana de estos componentes base sobre las mejoras estéticas o secundarias.
 * Repartir la carga de trabajo de forma equilibrada, evitando la sobreasignación de tareas a una sola persona.
 
 ### 4.2 Supervisión
 
 * Usar herramientas de seguimiento visual de progreso (como tableros Kanban) para detectar bloqueos con rapidez y revisar semanalmente el porcentaje de avance real vs. planificado en tareas. 
-* Analizar los motivos de los retrasos recurrentes (falta de tiempo, complejidad técnica, falta de compromiso por parte del equipo). 
+* Analizar las causas de los retrasos recurrentes (tiempo insuficiente, alta complejidad técnica, baja participación del equipo).
 * Comunicar al equipo con antelación cualquier retraso previsto para reorganizar las tareas restantes.
 
 ### 4.3 Gestión 
@@ -138,14 +138,14 @@ El objetivo es prevenir que los riesgos se materialicen, supervisar su evolució
 
 * Priorizar el desarrollo de un prototipo funcional temprano para validar la viabilidad técnica de las mecánicas centrales.
 * Realizar pruebas de comportamiento en versiones tempranas del juego, evitando que los problemas escalen.
-* Establecer un backlog flexible, con margen para ajustes técnicos sin afectar las metas principales.
+* Establecer un backlog flexible que permita ajustes técnicos sin comprometer las metas principales.
 * Definir objetivos específicos, medibles, alcanzables, relevantes y con plazo definido para cada sprint.
 
 ### 5.2 Supervisión
 
 * Monitorear la evolución del burn-down chart y detectar tendencias de retraso.
 * Revisar las métricas de rendimiento del juego (FPS, uso de memoria) como indicadores indirectos de complejidad no controlada.
-* Supervisar la disponibilidad de recursos externos (por ejemplo, librerías gráficas o IAs) que puedan afectar los plazos.
+* Supervisar métricas clave de rendimiento (FPS, uso de memoria) como indicadores indirectos de complejidad técnica no gestionada.
 
 ### 5.3 Gestión 
 
@@ -180,7 +180,7 @@ El objetivo es prevenir que los riesgos se materialicen, supervisar su evolució
 ## 6.3 Gestión
 
 * Activar planes de contingencia que deshabiliten temporalmente funciones avanzadas del modo multijugador si provocan errores críticos.
-* Revertir temporalmente a un modo multijugador no persistente y desactivar la sincronización en tiempo real y optar por actualizaciones por turnos.
+* Revertir temporalmente a un modo multijugador no persistente, desactivar la sincronización en tiempo real y optar por actualizaciones por turnos.
 
 
 ***
@@ -198,7 +198,7 @@ El objetivo es prevenir que los riesgos se materialicen, supervisar su evolució
 ## 7.1 Reducción
 
 * Priorizar la implementación de una IA y simulación simplificada en la primera versión del juego, aumentando la complejidad gradualmente.
-* Revisar y validar el código generado por IA, adaptándolo al estilo y estructura del proyecto.
+* Revisar y validar el código generado por IA, asegurando su adaptación al estilo y estructura del proyecto.
 * Usar pruebas unitarias y de integración para validar comportamientos de la IA antes de integrarlos en el juego completo.
 * Limitar la generación de contenido automatizada por IA a tareas repetitivas o auxiliares, dejando la lógica crítica al equipo humano.
 
@@ -210,5 +210,5 @@ El objetivo es prevenir que los riesgos se materialicen, supervisar su evolució
 
 ## 7.3 Gestión
 
-* Si surgen inconsistencias significativas, aplicar planes de contingencia modular, desactivando temporalmente módulos de IA o simulación que presenten errores críticos para mantener el juego jugable. 
+* Si surgen inconsistencias significativas, aplicar planes de contingencia modulares, desactivando temporalmente aquellos módulos de IA o simulación que presenten errores críticos para mantener el juego jugable. 
 * Mantener versiones de respaldo de las simulaciones y configuraciones de IA para poder restaurar el estado estable del juego rápidamente. 
