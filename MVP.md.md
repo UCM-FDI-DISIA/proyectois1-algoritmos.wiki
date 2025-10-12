@@ -9,13 +9,12 @@ El Producto Mínimo Viable de _Feudalia_ es un juego de estrategia basado en la 
 * Respecto a la recolección de recursos, el jugador puede recolectar todos los recursos en su forma más básica (se deja a futuros la mejora y ampliación en temas de recolección), incluimos a los aldeanos como recurso. En la recolección de recursos debe ser posible que el propio jugador y sus aldeanos recolecten los materiales.
 * Respecto a la gestión de materiales, el jugador debe poder construir tres tipos de edificios especializados, uno para cada tipo de recurso, cuarteles de soldados y casas de aldeanos. Cada uno de ellos puede:
     * Los edificios especializados tienen coste material y humano y automatizan el proceso de recolección de recursos.
-    * Los cuarteles permiten aumentar el ejército (sólo hay soldados).
+    * Los cuarteles permiten aumentar el ejército (sólo hay soldados, la tropa básica).
     * Las casas aumentan la población de aldeanos.
 * El combate mínimo es automático. El jugador tiene la posibilidad de atacar a su adversario y puede ver en pantalla cómo sus tropas se enfrentan con las del jugador contrario. Si gana el combate, gana la partida.
 
 ---
 
-## Diseño del PMV
 
 
 
