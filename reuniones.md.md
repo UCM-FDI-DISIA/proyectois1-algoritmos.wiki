@@ -1,5 +1,5 @@
 # Reuniones diarias
-## Reunión 26/09/2025
+## Reunión daily 26/09/2025
 
 * Fijar el nuevo concepto mejorado de proyecto
     - Nueva división del mapa (ver historia usuario)
@@ -8,7 +8,7 @@
 * Organizar 
     - Priorización de objetivos para segunda mitad de sprint.
 
-## Reunión 30/09/2025
+## Reunión daily 30/09/2025
 
 * Comentamos avances en cada ámbito de GitHub.
 * Organizamos la sección "Proyects" de GitHub con un apartado de Kanban para cada Sprint y un Backlog dinámico.
