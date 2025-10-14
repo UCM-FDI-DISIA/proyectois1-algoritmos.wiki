@@ -27,4 +27,8 @@
 * Priorizamos que el equipo de primeros pasos en la herramienta Godot para el trabajo sobre el personaje y el mapa.
 * Tras considerar las tareas demasiado amplias, decidimos dividirlas en subtareas independientes.
 
-También decidimos reunirnos después de 
+## Reunión daily 14/10/2025
+
+* Discutimos cómo documentar las pruebas del programa. 
+* Comentamos los problemas que tenemos con Godot y analizamos la solución a ellos. 
+* Evaluamos como abordar los siguientes pasos del proyecto de cara al sprint review. 
