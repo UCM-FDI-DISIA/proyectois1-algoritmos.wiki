@@ -23,21 +23,22 @@
 
 * [Usuarios de _Feudalia_](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario).
     * [Historias de usuario](historiasusuario.md).
-    * [X DoD (Definition of Done)](definitionOfDone.md) 
-* [Planificación de los Sprints](sprints.md)
-    * [Backlog de los Sprints](backlogSprint.md)
-    * [Revisión de los Sprints](revisionSprints.md)
-    * [Retrospectiva de los Sprints](retrospectivaSprints.md)
-* [Reuniones del equipo](reuniones.md)
-    * [X MVP y terminado](MVP.md)
+    * [X DoD (Definition of Done)](definitionOfDone.md). 
+* [Planificación de los Sprints](sprints.md).
+    * [Backlog de los Sprints](backlogSprint.md).
+    * [Revisión de los Sprints](revisionSprints.md).
+    * [Retrospectiva de los Sprints](retrospectivaSprints.md).
+* [Reuniones del equipo](reuniones.md).
+    * [X MVP y terminado](MVP.md).
+* [Pruebas de Feudalia (control de calidad)](pruebas_feudalia.md).
 
 ## Gestión de riesgos
 
-* [Introducción](introduccionRiesgos.md) 
-* [Priorización de riesgos del proyecto](priorizacionRiesgos.md)
-* [Reducción, supervisión y gestión del riesgo](gestionRiesgos.md)
-* [Planificación temporal](planificacionRiesgos.md)
-* [Resumen](resumenRiesgos.md) 
+* [Introducción](introduccionRiesgos.md). 
+* [Priorización de riesgos del proyecto](priorizacionRiesgos.md).
+* [Reducción, supervisión y gestión del riesgo](gestionRiesgos.md).
+* [Planificación temporal](planificacionRiesgos.md).
+* [Resumen](resumenRiesgos.md). 
 
 ### Anexo
 
