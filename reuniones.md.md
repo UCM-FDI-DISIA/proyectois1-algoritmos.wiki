@@ -1,5 +1,4 @@
-# Sprint1
-
+# Reuniones diarias
 ## Reunión 26/09/2025
 
 * Fijar el nuevo concepto mejorado de proyecto
