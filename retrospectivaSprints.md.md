@@ -19,6 +19,11 @@ Nos basamos en el Método Estrella:
 
 ## Sprint 2
 ### Objetivo:
+* 1: Vamos a empezar ha hacer las reuniones mucho más frecuentemente, óptimamente a diaro.
+* 2: Vamos a seguir autoasignándonos pequeñas tareas para al finalizar el sprint tener las historias de usuario implementadas. Además hemos ejecutado de forma muy satisfactoria la política de intensive commit y pretendemos continuar así.
+* 3: Vamos a parar de llevar cada tarea de forma completamente individual y comentar con el resto de compañeros si hay alguna cuestión o dificultad a tratar.
+* 4: Comentarios en los commits y en las tareas del kanban, para estar más al tanto de los avances.
+* 5: Desorganización, individualismo, trabajo descompensado.
 
 
 ## Sprint 3
