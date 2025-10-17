@@ -31,3 +31,8 @@
 * Discutimos cómo documentar las pruebas del programa. 
 * Comentamos los problemas que tenemos con Godot y analizamos la solución a ellos. 
 * Evaluamos como abordar los siguientes pasos del proyecto de cara al sprint review. 
+
+## Reunión daily 17/10/2025
+
+* Comentamos los avances que hemos hecho en Godot.
+* Estructuramos brevemente la presentación del sprint 2.
