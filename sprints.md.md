@@ -1,3 +1,11 @@
+# Sprint planning
+
+Incluimos la siguiente información para cada Sprint:
+
+* Aspectos que abordamos del Product Backlog.
+* El último Incremento de producto, la capacidad proyectada del Equipo de Desarrollo para el Sprint y el rendimiento pasado del Equipo de Desarrollo.
+* Durante el Sprint Planning el Equipo Scrum define el objetivo del Sprint (Sprint Goal). 
+
 # Sprint 1
 
 ## Documentación.
