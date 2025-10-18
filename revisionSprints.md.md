@@ -1,3 +1,17 @@
+# Sprint review
+
+A continuación, incluimos la siguiente información de la revisión de cada Sprint:
+
+* Objetivo: facilitar la retroalimentación de información y fomentar la colaboración.
+* Resultado: cómo hemos revisado el Product Backlog para definir los elementos del siguiente Sprint.
+    - Posibles ajustes generales del Product Backlog.
+* Distinguimos qué elementos del Product Backlog se han “Terminado” y cuales no.
+* Distinguimos qué avances se hicieron durante el Sprint, qué problemas aparecieron y cómo fueron resueltos esos problemas
+* Cada uno hace una demostración del trabajo que ha “Terminado” y responde preguntas acerca del Incremento conseguido.
+* Proyectamos objetivos de cara al siguiente Sprint basándonos en el desarrollo actual.
+    - La información útil que tengamos de las ideas de proyección se trasladan al Sprint Planning.
+* Revisamos la cronología, capacidades potenciales y mercado para la próxima entrega prevista.
+
 # Sprint 1.
 En este sprint no ha habido prácticamente desarrollo de producto, por lo que no hay mucha revisión que hacer. Hemos repasado el contenido de todos nuestros documentos de especificación, de cara a dejar claro todos los objetivos para iniciar el segundo sprint.
 
