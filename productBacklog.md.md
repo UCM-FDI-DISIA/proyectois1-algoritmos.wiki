@@ -1,21 +1,7 @@
 # Introducción al Product Backlog
+Tanto el product backlog como los sprint backlog (1 diferente por cada sprint) los tenemos documentados en detalle en el apartado de projects, con formato de tabla kanban.
 
-# Elementos del Product Backlog ordenados 
-
-| ID | As a...| I want to be able to... | So that... | Priority | Sprint | Status |
-|----|--------|-------------------------|------------|----------|--------|--------|
-|1|||||
-|2|||||
-|3|||||
-|4|||||
-|5|||||
-|6|||||
-|7|||||
-|8|||||
-|9|||||
-|10|||||
-
-Usamos el criterio "MoSCoW" para la prioridad de las historias de usuario.
+En cada uno de ellos, usamos el criterio "MoSCoW" para la prioridad de las historias de usuario, los dividimos en diferentes columnas (To Do o In Review...) con los que clasificamos las tareas/historias de usuario dependiendo del estado en el que cada una de ellas se encuentre dentro del ciclo de trabajo en cada momento.
 
 
 
