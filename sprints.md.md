@@ -1,48 +1,110 @@
 # Sprint planning
 
+La planificación desglosada en tareas está detallada en la sección de "Projects" en los Kanban Sprint pertinentes.
+
 Incluimos la siguiente información para cada Sprint:
 
 * Aspectos que abordamos del Product Backlog.
 * El último Incremento de producto, la capacidad proyectada del Equipo de Desarrollo para el Sprint y el rendimiento pasado del Equipo de Desarrollo.
+    * ¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?
+    * ¿Cómo se conseguirá hacer el trabajo necesario para entregar el Incremento? 
 * Durante el Sprint Planning el Equipo Scrum define el objetivo del Sprint (Sprint Goal). 
+
+---
 
 # Sprint 1
 
-## Documentación.
+Este Sprint es especial porque aún no está elaborado el Product Backlog y por ende los objetivos que tenemos no responden a ninguna tarea del Backlog. Por el mismo motivo, no tenemos un "Incremento" en el sentido estricto de la palabra. 
+
+## Sprint Goal: Documentar el proyecto y probar las herramientas de desarrollo.
+
+### Documentación
+
+El objetivo principal de este Sprint es tener una documentación Scrum clara, accesible y ubicada en un único lugar que forme una base sólida para la gestión del proyecto. En mayor detalle, queremos tener la documentación de especificación de proyecto bien definida y estructurada en GitHub.
 
 *Objetivos detallados:*
 
-* Valoración de la idea inicial y discusión de mejores opciones de planes de proyecto.
-* Documentación inicial ([especificación](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad)). (pendiente citar un anexo en vez del docs)
-* Investigación de recursos y herramientas complementarias (assets gráficos).
-* Cambios en la idea inicial, reflejados en nueva documentación de especificación. (hipervínculo)
-* Trabajo en GitHub
-   * Documento de Especificación sección 1.
+* Valorar la idea inicial y discutir mejores opciones de planes de proyecto.
+    * Documentación inicial ([especificación inicial](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad))
+    * Cambios en la idea inicial, reflejados en nueva [documentación de especificación](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/especificacionIEEE830.md).
+* Trabajar en la estructura de la Wiki de GitHub.
+   * Documento de Especificación sección 1 ([documento]).
    * Documento de Especificación sección 2.
    * Documento de Especificación sección 3.
-       * Aspecto visual.
-       * Funciones y mecánicas.
+       * Aspecto visual (trasladado aquí para mayor claridad).
+       * Funciones y mecánicas: describir de manera precisa y exacta qué debe hacer cada mecánica.
+
+### Historias de usuario
+
+* Creación de usuarios de _Feudalia_.
+    * Elaborar historias de usuario que respondan a las necesidades de cada Usuario.
+* Ordenar por prioridades las historias de usuario definitivas.
+    * Decidir qué historias de usuario deben abordarse primero y plantearlas de cara al siguiente Sprint.
 
 
-## Historias de usuario
-* Creación de historias de usuario iniciales
-* Reordenar historias de usuario.
+### Probar Godot: elaboración de un prototipo.
 
-### Historias de usuario sprint 1 (crear 5 como mínimo).
-
-
-### Historias de usuario planificadas para sprint 2 (modificar las que ya existen).
-
-
-## Probar Godot.
-* Prueba de la herramienta para el trabajo con los diseños gráficos y movimientos animados de personajes
+* Investigar sobre posibles recursos y herramientas complementarias.
+     * Probar la coordinación entre GitHub y Godot (probar el plugin de Godot).
+     * Encontrar herramientas que nos faciliten las tareas de diseño gráfico (buscar assets gráficos).
+* Probar la herramienta de trabajo.
+     * Elaborar un primer prototipo con los assets y movimientos animados de personajes.
 ---
 
 # Sprint 2
 
-## 
+## Sprint Goal: implementar un mapa funcional y la mecánica de recolección de recursos.
+
+* Incremento: mapa funcional.
+* Incremento: recolección de recursos.
+* Wiki de GitHub (completar documentación).
+
+**¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?**
+
+De cara a conseguir el primer Incremento de _Feudalia_, el objetivo de este Sprint es abordar los siguientes aspectos del Product Backlog.
+
+* desarrollar un mapa cuadriculado (grid) funcional que el personaje principal pueda explorar.
+* implementar una de las mecánicas básicas del PMV de _Feudalia_: la recolección manual de recursos.
+
+Como deuda técnica, nos proponemos terminar de pulir el movimiento del personaje principal (se inició el Sprint pasado con el prototipo) para que la cámara siga al personaje. 
+
+
+**¿Cómo se conseguirá hacer el trabajo necesario para entregar el Incremento?** 
+
+Primero, de cara a centrar mejor nuestra gestión de proyecto, nos comprometemos a terminar de elaborar los documentos Scrum que faltan ([DoD](definitionOfDone.md), [PMV](MVP.md), [pruebas unitarias](pruebas_feudalia.md), [Identificación y gestión de Riesgos](introduccionRiesgos.md)), así como revisar conjuntamente las historias de Usuario teniendo en cuenta el feedback del profesor.
+
+Después, como objetivo secundario, queremos usar este Sprint para medir nuestra capacidad de desarrollo como equipo en vista de definir objetivos realistas en futuros Sprints. En este Sprint, trabajamos de forma independiente en cada tarea y compartimos los avances realizados en clase.
+
+---
 
 # Sprint 3
+
+## Sprint Goal: terminar la mecánica de recolección de recursos y mecánica de construcción de casas.
+
+* Incremento: recolección de recursos.
+* Incremento: construcción de casas.
+
+**¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?**
+
+El objetivo principal de este Sprint es abordar las mecánicas de recolección de recursos y construcción de casas (que tiene Prioridad Must Have en el Product Backlog). De esta forma, quedarían abordados todos los recursos primarios: recursos humanos (aldeanos) y materiales (madera, piedra y oro).
+
+* La mecánica de recolección se inició en el Sprint pasado y es de máxima prioridad.
+* La mecánica de construcción de casas se va a implementar desde cero y depende de lo anterior. 
+
+En menor orden de prioridad, se plantea como objetivo secundario ampliar el mapa. Sin embargo, esto sólo se hará si nos sobra tiempo, porque las mecánicas esenciales del PMV se pueden testar en el mapa actual. 
+
+
+**¿Cómo se conseguirá hacer el trabajo necesario para entregar el Incremento?** 
+
+Primero, de cara a mejorar nuestra gestión de proyecto como equipo y después de hacer retrospectiva del Sprint 2, hemos decidido lo siguiente.
+
+* Cualquier avance, retroceso, dificultad o estancamiento en una tarea se notifica al equipo entero.
+* Las tareas relativas a la programación de las funcionalidades de las mecánicas principales serán hechas por grupos de 3-4 personas auto-coordinadas que compartirán avances y recursos para la implementación.
+     * Estas tareas se abordarán tan pronto como sea posible (primera semana).
+
+En este Sprint, no trabajaremos de forma independiente, sino que procuraremos comunicarnos mejor y trabajar en equipos pequeños cuando una tarea no se abordable por una persona.
+
+---
 
 # Sprint 4
 
