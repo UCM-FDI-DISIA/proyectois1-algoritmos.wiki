@@ -1,5 +1,13 @@
 # Retrospective Sprint
 
+En todas las reuniones de retrospectiva abordamos lo siguiente:
+
+* Análisis del equipo.
+     * ¿Cómo fue el último Sprint en cuanto a personas, relaciones, procesos y herramientas?
+     * ¿Qué ha salido bien? ¿Y cómo podemos mantenerlo?
+     * ¿Qué ha salido mal? ¿Y cómo podemos cambiarlo?
+* Cómo mejorar en el siguiente Sprint.
+
 Nos basamos en el Método Estrella:
 
 1. Start doing.
@@ -8,22 +16,29 @@ Nos basamos en el Método Estrella:
 4. More of.
 5. Less of.
 
+---
+
 ## Sprint 1
 ### Objetivo: Confeccionar una especificación de proyecto acorde a nuestra idea.
-* 1: Vamos a empezar a especificar e implementar historias de usuario.
-* 2: Vamos a seguir dividiendo el trabajo en tareas pequeñas e independientes, y repartiendo estas últimas organizadamente. También continuaremos reuniéndonos frecuentemente (daily) para ir comentando el estado de trabajo de cada uno, y hablar sobre los posibles conflictos que hayamos tenido.
-* 3: Debemos parar de utilizar herramientas externas a Github (como Trello o Drive) para que toda la información esté centralizada en un mismo sitio, en el que todos podamos tener un seguimiento continuo de los avances que cada uno hemos hecho.
-* 4: El uso de tablas de reparto de tareas como los kanban que hemos creado en el apartado de proyectos (el del sprint y el del backlog), que nos ayudan a tener una perspectiva general de lo que se está desarrollando en cada momento, y el trabajo que queda por hacer.
-* 5: Tendríamos que adelantar menos trabajo que luego pueda resultar inútil, y centrarnos en llegar bien a los objetivos principales que se hayan fijado.
+1. Start doing: Vamos a empezar a especificar e implementar historias de usuario.
+2. Keep doing: Vamos a seguir dividiendo el trabajo en tareas pequeñas e independientes, y repartiendo estas últimas organizadamente. También continuaremos reuniéndonos frecuentemente (daily) para ir comentando el estado de trabajo de cada uno, y hablar sobre los posibles conflictos que hayamos tenido.
+3. Stop doing: Debemos parar de utilizar herramientas externas a Github (como Trello o Drive) para que toda la información esté centralizada en un mismo sitio, en el que todos podamos tener un seguimiento continuo de los avances que cada uno hemos hecho.
+4. More of: El uso de tablas de reparto de tareas como los kanban que hemos creado en el apartado de proyectos (el del sprint y el del backlog), que nos ayudan a tener una perspectiva general de lo que se está desarrollando en cada momento, y el trabajo que queda por hacer.
+5. Less of: Tendríamos que adelantar menos trabajo que luego pueda resultar inútil, y centrarnos en llegar bien a los objetivos principales que se hayan fijado.
 
+---
 
 ## Sprint 2
-### Objetivo:
-* 1: Vamos a empezar ha hacer las reuniones mucho más frecuentemente, óptimamente a diaro.
-* 2: Vamos a seguir autoasignándonos pequeñas tareas para al finalizar el sprint tener las historias de usuario implementadas. Además hemos ejecutado de forma muy satisfactoria la política de intensive commit y pretendemos continuar así.
-* 3: Vamos a parar de llevar cada tarea de forma completamente individual y comentar con el resto de compañeros si hay alguna cuestión o dificultad a tratar.
-* 4: Comentarios en los commits y en las tareas del kanban, para estar más al tanto de los avances.
-* 5: Trabajo descompensado entre compañeros y poca interacción.
+
+En este sprint hemos tenido varias complicaciones técnicas con Godot, además de dificultades respecto a la distribución del tiempo. Todo esto ya lo previmos en el plan de gestión de riesgos. 
+
+De cara al siguiente Sprint, pretendemos ser más realistas con el trabajo que somos capaces de realizar, ser más comunicativos y aumentar la frecuencia de las reuniones grupales. El principal objetivo a conseguir es que todos los integrantes sean conocedores del trabajo que está desarrollando cada miembro del equipo, para que nadie se pise ni mucho menos sienta confusión. Esto también permitiría la cooperación activa de diferentes miembros del equipo en una misma tarea si se detectan complicaciones a la hora de desarrollarlas.
+
+1. Start doing: Vamos a empezar ha hacer las reuniones mucho más frecuentemente, óptimamente a diaro.
+2. Keep doing: Vamos a seguir autoasignándonos pequeñas tareas para al finalizar el sprint tener las historias de usuario implementadas. Además hemos ejecutado de forma muy satisfactoria la política de intensive commit y pretendemos continuar así.
+3. Stop doing: Vamos a parar de llevar cada tarea de forma completamente individual y comentar con el resto de compañeros si hay alguna cuestión o dificultad a tratar.
+4. More of: Comentarios en los commits y en las tareas del kanban, para estar más al tanto de los avances.
+5. Less of: Trabajo descompensado entre compañeros y poca interacción.
 
 
 ## Sprint 3
