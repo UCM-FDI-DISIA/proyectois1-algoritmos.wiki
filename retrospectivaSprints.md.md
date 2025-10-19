@@ -19,7 +19,7 @@ Nos basamos en el Método Estrella:
 ---
 
 ## Sprint 1
-### Objetivo: Confeccionar una especificación de proyecto acorde a nuestra idea.
+
 1. Start doing: Vamos a empezar a especificar e implementar historias de usuario.
 2. Keep doing: Vamos a seguir dividiendo el trabajo en tareas pequeñas e independientes, y repartiendo estas últimas organizadamente. También continuaremos reuniéndonos frecuentemente (daily) para ir comentando el estado de trabajo de cada uno, y hablar sobre los posibles conflictos que hayamos tenido.
 3. Stop doing: Debemos parar de utilizar herramientas externas a Github (como Trello o Drive) para que toda la información esté centralizada en un mismo sitio, en el que todos podamos tener un seguimiento continuo de los avances que cada uno hemos hecho.
@@ -40,18 +40,18 @@ De cara al siguiente Sprint, pretendemos ser más realistas con el trabajo que s
 4. More of: Comentarios en los commits y en las tareas del kanban, para estar más al tanto de los avances.
 5. Less of: Trabajo descompensado entre compañeros y poca interacción.
 
+---
 
 ## Sprint 3
-### Objetivo:
 
+---
 
 ## Sprint 4
-### Objetivo:
 
+---
 
 ## Sprint 5
-### Objetivo:
 
+---
 
 ## Sprint 6
-### Objetivo:
