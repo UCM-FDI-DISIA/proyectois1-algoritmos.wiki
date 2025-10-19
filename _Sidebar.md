@@ -26,6 +26,7 @@
 * [Planificación de los Sprints](sprints.md).
     * [Revisión de los Sprints](revisionSprints.md).
     * [Retrospectiva de los Sprints](retrospectivaSprints.md).
+    * [Sprint Backlog](backlogSprint.md).
 * [Reuniones del equipo](reuniones.md).
     * [MVP - Producto Mínimo Viable](MVP.md).
     * [X DoD (Definition of Done)](definitionOfDone.md). 
