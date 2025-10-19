@@ -1,33 +1,81 @@
-# Elementos ordenados por prioridad
+# Sprint Backlog
 
-# Sprint 1
+El conjunto de los elementos del Product Backlog seleccionados para el Sprint están en los Kanvan Sprint correspondientes en el apartado de "Project". Ahí se puede ver el progreso de cada tarea, comentarios sobre avances, estimaciones y seguimiento de tareas.
+* Las historias de usuario que se resuelven en cada Sprint quedan reflejadas en el Kanvan.
+* Estimación de tamaño de tarea: Tallas de camiseta.
+* Estimación "estimate": días que llevará (si fuese mayor de 3, se divide en subtareas).
+
+En este documento se encuentra la siguiente información.
+
+* Plan para entregar el Incremento de producto y conseguir el objetivo del Sprint.
+     * Plan con suficiente detalle para que los cambios en el progreso se puedan entender en el Daily Scrum.
+* Predicción del trabajo necesario para entregar esa funcionalidad en un Incremento “Terminado”.
+     * Trabajo necesario para alcanzar el Objetivo del Sprint.
+     * A lo largo del Sprint, cuando se requiere nuevo trabajo, el Equipo de Desarrollo lo incluye aquí.
+
+
+---
+
+## Sprint 1
+
+Este Sprint es especial porque aún no está elaborado el Product Backlog y por ende los objetivos que tenemos no responden a ninguna tarea del Backlog. Por el mismo motivo, no tenemos un "Incremento" en el sentido estricto de la palabra. 
 
 - **Tareas referentes a solventar historias de usuario:** tenemos tareas referentes a 3 bloques principales - toma de decisiones del proyecto, documentación de GitHub y creación de historias de usuario.
 
 - **Tareas referentes a la deuda técnica:** no hay.
 
-## Lista de tareas iniciales para sprint 1 en formato de tabla.
+---
 
-A falta de historias de usuario para este Sprint, hemos utilizado las siguientes tares como referencia.
+## Sprint 2
 
-| Tareas inicales | Descripción | Estado | Prioridad | Estimación |
-|---------------------|-------------|--------|-----------|------------|
-|Como desarrollador, quiero que quede organizado un repositorio de trabajo compartido para que podamos colaborar dentro del equipo.| Todos los miembros del equipo deben tener acceso a un repositorio accesible y estructurado.|Completado.|Alta.|3 días.|
-|Como equipo, queremos establecer los objetivos a cumplir en el siguiente sprint, con prioridades, para poder ejecutarlos de manera más óptima.|Elaborar una lista de objetivos, historias de usuario y tareas. Todo ello debe quedar reflejado en el backlog.|En proceso.|Alta.|4 días.|
-|Como futuro jugador, quiero una descripción general del juego para saber de que tratará.|Elaboración de un documento de Especificación de Requisitos claro, coherente y suficientemente detallado.|Completada.|Alta.|4 días.|
-|Como desarrollador del proyecto, quiero tener una idea clara del propósito, los límites y el alcance de las mecánicas de Feudalia para poder gestionar cómo implementarlas.|Necesidad de acotar y aclarar los límites y funcionalidades del proyecto de cara a desarrollarlo.|Completada.|Media.|2 días.|
-|Como diseñador, quiero contar con un boceto o idea visual del juego, para poder orientar mi trabajo a ello.|Creación de bocetos iniciales, digitales o a papel, que ilustren cómo se va a ver el proyecto.|Completado.|Baja.|1 día.|
-|Como miembro del equipo, quiero que se establezca cómo se va a desarrollar el juego (lenguajes, motor, etc.) para trabajar alineados y organizar acorde a ello.|Decidir y dejar por escrito en el correspondiente apartado las herramientas que se van a utilizar en el desarrollo.|Pendiente.|Baja.|2 días.|
+### Tareas para solventar historias de usuario
 
+**Incremento: mapa funcional.**
 
-# Sprint 2
+* Investigar cómo diseñar un mapa de cuadrícula en Godot.
+* Diseñar un cuadrante del mapa suficientemente amplio que tenga distintas zonas y desniveles (para fomentar la exploración).
+    * El movimiento del personaje por el mapa debe ser natural (debe tener colisiones, distintos planos con objetos...).
 
-| Historias de usuario | Objetivo | Descripción | Estado | Prioridad | Estimación |
-|---------------------|--------|-----|--------|-----------|------------|
-|Visualización de indicadores de recursos (Samira)|Mostrar la cantidad de recursos de la que se dispone|[Descripción de usuario](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historia_de_Usuario_1_User_Persona2) | Pendiente | Must have|2 días|
-|Entrada al juego con login (Samira)||[Descripción de usuario](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historia_de_Usuario_2_User_Persona2) | Pendiente | Must have|2 días|
+**Incremento: recolección de recursos.**
+
+* Diseñar las tres fuentes de recursos principales del juego: árboles, minas de oro y minas de oro. 
+    * El programador debe poder distribuir las fuentes de recurso por el mapa ajustándose a la implementación en casillas.
+* El personaje debe poder interactuar con los objetos y tener un refuerzo visual cuando recolecte materiales.
+* Crear un menú de recursos en el que se refleje la cantidad de recursos recolectada.
+
+### Tareas de documentación
+
+**Wiki de GitHub**
+
+* Definir qué entendemos por "terminado" como equipo de Desarrollo.
+* Definir cuál es nuestro Producto Mínimo Viable.
+* Identificar los riesgos que enfrentamos como equipo y qué hacer para evitarlos y gestionarlos.
+* Revisar las historias de usuario.
+    * Dividir las historias de usuario en historias más pequeñas y específicas cuando corresponda.
+    * Concretar las historias de usuario cuando corresponda.
+* Definir cómo vamos a hacer [pruebas unitarias](pruebas_feudalia.md) manuales y sistemáticas.
+
 
 ---
-_Última actualización: 30/09/2025._
+
+## Sprint 3
+
+### Tareas para solventar historias de usuario
+
+**Incremento: construcción de casas.**
+
+* Diseñar una escena para las casas y decidir precio que tendrá que pagar el jugador.
+* Incorporar la construcción de casas al diseño en cuadrícula del mapa.
+* Coordinar al construcción de casas con un aumento en el número de aldeanos del jugador.
+
+### Tareas para solventar deuda técnica
+
+**Incremento: recolección de recursos.**
+
+* El personaje debe poder interactuar con los objetos y tener un refuerzo visual cuando recolecte materiales.
+
+
+---
+_Última actualización: 19/10/2025._
 _En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación._
 
