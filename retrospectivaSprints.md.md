@@ -36,9 +36,9 @@ De cara al siguiente Sprint, pretendemos ser más realistas con el trabajo que s
 
 1. Start doing: Vamos a empezar a hacer las reuniones mucho más frecuentemente, óptimamente a diaro.
 2. Keep doing: Vamos a seguir autoasignándonos pequeñas tareas para al finalizar el sprint tener las historias de usuario implementadas. Además hemos ejecutado de forma muy satisfactoria la política de intensive commit y pretendemos continuar así.
-3. Stop doing: Vamos a parar de llevar cada tarea de forma completamente individual y comentar con el resto de compañeros si hay alguna cuestión o dificultad a tratar. Vamos a comentar las dificultades de forma grupal aunque la tarea sea entre dos, para poder estar todos al día.
+3. Stop doing: Vamos a parar de llevar cada tarea de forma completamente individual y comentar con el resto de compañeros si hay alguna cuestión o dificultad a tratar. Vamos a comentar las dificultades de forma grupal aunque la tarea sea entre dos, para poder estar todos al día. Vamos a intentar seguir el órden de prioridades establecido en el Kanban.
 4. More of: Comentarios en los commits y en las tareas del kanban, para estar más al tanto de los avances.
-5. Less of: Trabajo descompensado entre compañeros y poca interacción o preguntas a individuos en vez del grupo.
+5. Less of: Trabajo descompensado entre compañeros y poca interacción o preguntas a individuos en vez del grupo. Trabajar sin mirar el trabajo en progreso o de mayor prioridad.
 
 ---
 
