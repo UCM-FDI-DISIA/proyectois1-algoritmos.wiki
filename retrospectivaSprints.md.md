@@ -34,7 +34,7 @@ En este sprint hemos tenido varias complicaciones técnicas con Godot, además d
 
 De cara al siguiente Sprint, pretendemos ser más realistas con el trabajo que somos capaces de realizar, ser más comunicativos y aumentar la frecuencia de las reuniones grupales. El principal objetivo a conseguir es que todos los integrantes sean conocedores del trabajo que está desarrollando cada miembro del equipo, para que nadie se pise ni mucho menos sienta confusión. Esto también permitiría la cooperación activa de diferentes miembros del equipo en una misma tarea si se detectan complicaciones a la hora de desarrollarlas.
 
-1. Start doing: Vamos a empezar ha hacer las reuniones mucho más frecuentemente, óptimamente a diaro.
+1. Start doing: Vamos a empezar a hacer las reuniones mucho más frecuentemente, óptimamente a diaro.
 2. Keep doing: Vamos a seguir autoasignándonos pequeñas tareas para al finalizar el sprint tener las historias de usuario implementadas. Además hemos ejecutado de forma muy satisfactoria la política de intensive commit y pretendemos continuar así.
 3. Stop doing: Vamos a parar de llevar cada tarea de forma completamente individual y comentar con el resto de compañeros si hay alguna cuestión o dificultad a tratar.
 4. More of: Comentarios en los commits y en las tareas del kanban, para estar más al tanto de los avances.
