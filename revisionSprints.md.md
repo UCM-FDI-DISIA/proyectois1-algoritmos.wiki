@@ -16,9 +16,23 @@ A continuación, incluimos la siguiente información de la revisión de cada Spr
 
 # 1. Sprint 1.
 
-En este sprint no ha habido prácticamente desarrollo de producto, por lo que no hay mucha revisión que hacer. 
-
 **Retroalimentación:** Hemos repasado el contenido de todos nuestros documentos de especificación, de cara a dejar claro todos los objetivos para iniciar el segundo Sprint. Damos por terminado el Documento de Especificación.
+
+### 1.1: Avances y dificultades encontradas:
+
+Sobre el inicio de un proyecto:
+
+> Avances: 
+> * Se consigue crear un proyecto en C#, el lenguaje elegido.
+> * Se implementan plugins para ayudar al trabajo en equipo.
+> * Se estudia la estrucutra y funcionamiento de nodos nativo de Godot.
+> * Se estudia e implementan funciones básicas de movimiento y animaciones.
+
+> Problemas y soluciones:
+> * El plugin para Git necesita configurarse localmente. → Se soluciona con una explicación grupal para evitar problemas futuros.
+> * El ratón y controles usuales no son predeterminados. →  Se descubre e implementa el añadido de botones y configuración de formas de input del usuario.
+> * Los códigos se rompen con la ordenación de archivos. →  Se intenta solucionar a futuro con una estructura incial adelantada, en el Sprint  2 finalmente ordenando todo de una forma final.
+> * Git duplica carpetas y archivos al usar el plugin. → Aparentemente solucionado cambiando la estructura general del proyecto y uso moderado del plugin.
 
 ---
 
@@ -32,11 +46,16 @@ Sobre la creación del mapa:
 
 > Avances: 
 > * Descubrimos que hay un nodo especial para los mapas con grid.
+> * Conseguimos añadir colisiones al mapa y editar una forma de pintado nativa para el mapa.
 > * Conseguimos diseñar un cuadrante del mapa con distintas zonas a explorar.
->
+> * Conseguimos distinguir zonas con bloqueos y cambios de altura.
+
 > Problemas y soluciones:
-> * El proceso de diseñar un mapa es muy tedioso y afecta al main (no podemos hacer merge). → Resuelto con una mejor estimación en futuros Sprints.
-> * El funcionamiento de las escaleras es complejo. → Resuelto tras distintos intentos. Se explica a todo el equipo cómo ajustar manualmente las colisiones para que el personaje pueda subir las escaleras.
+> * El mapa tiene incontables errores visuales. → Arreglado cambiando a unos sprites más modernos y creando más capas para apilar sprites y arreglar/mejorar visualmente el mapa.
+> * Las colisiones no existen en el TileSet. → Solucionado creando a mano la colisión para cada tile usado y creando una capa de físicas para el TileSet.
+> * Las colisiones son muy toscas. → Resuelto cambiando la colisión del jugador a un círculo para que no se enganche tanto, y afinando más a mano la fluidez entre colisiones.
+> * El funcionamiento de las escaleras es complejo. → Resuelto tras distintos intentos cambiando las colisiones y usando trucos visuales para su mejor uso (Cambio de colisiones y uso de tiles distintos). Se explica a todo el equipo cómo ajustar manualmente las colisiones para que el personaje pueda subir las escaleras.
+> * El proceso de diseñar un mapa es muy tedioso y afecta al main (no podemos hacer merge). → Resuelto con una mejor estimación en futuros Sprints y creación local de copias para los documentos delicados por más seguridad.
 
 Sobre la recolección de recursos:
 
@@ -46,6 +65,7 @@ Sobre la recolección de recursos:
 > * Diseñamos una interfaz para que el jugador vea cuántos recursos tiene.
 >
 > Problemas y soluciones:
+> * Errores de depuración no identificados y animación del árbol no funcional. → Resuelto. Descubrimos que la raíz de ambos problemas era que el nombre de la clase de ArbolAnimado no se correspondía con el nombre del fichero .tscn.
 > * Vemos que es común que el ordenamiento YSort de los objetos se desconfigure al mover los nodos. → Resuelto. Hemos añadido pruebas unitarias para comprobar que este problema no ocurre.
 > * No conseguimos que el personaje interactúe con las fuentes de recursos. → Sin resolver. Hemos encontrado tutoriales y formas alternativas de programar esta mecánica, pero queda pendiente para el próximo Sprint solucionarlo.
 
@@ -55,9 +75,8 @@ Sobre Godot:
 > * Todos conseguimos instalar el programa, importar el proyecto y ejecutarlo.
 >
 > Problemas y soluciones.
-> * Dificultades para comenzar a usar el programa. → Resuelto. Aprovechamos esta reunión para poner en común todo lo que sabemos de Godot y cómo hemos desarrollado nuestra parte.
-> * Dificultades para hacer merge. → Resuelto. Identificamos que el problema se da sólo si varias personas modifican el main a la vez. Hablamos para que esto no ocurra.
-     * Errores de depuración no identificados y animación del árbol no funcional. → Resuelto. Descubrimos que la raíz de ambos problemas era que el nombre de la clase de ArbolAnimado no se correspondía con el nombre del fichero .tscn.
+> * Dificultades para comenzar a usar el programa. → Resuelto. Aprovechamos una reunión para poner en común todo lo que sabemos de Godot y cómo hemos desarrollado nuestra parte.
+> * Dificultades para hacer merge. → Resuelto. Identificamos que el problema se da sólo si varias personas modifican una misma escena a la vez. Hablamos para que esto no ocurra organizándonos y ante la duda hacemos una copia local.
 
 
 **Retroalimentación**
