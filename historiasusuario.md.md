@@ -59,6 +59,6 @@
 - [Historia 4: Recompensas iniciales (Nico)](Historia_de_Usuario_4_User_Persona4)
 - [Historia 5: Partidas multijugador casuales (Nico)](Historia_de_Usuario_5_User_Persona4)
 - [Historia 6: Recolectar recursos manualmente (Nico)](historias2_5.md)
-- [Historia 7: Menú de gestión de tropas (Nico)](Historia_de_Usuario_7_User_Persona4)
+- [Historia 7: Visualización y gestión del ejército (Nico)](Historia_de_Usuario_7_User_Persona4)
 
 ---
