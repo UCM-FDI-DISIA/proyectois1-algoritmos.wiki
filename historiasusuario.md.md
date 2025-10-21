@@ -1,7 +1,7 @@
 # Ideas principales
 **Ordenar las tareas de usuario del proyecto según se tengan que hacer, de ahí elegimos las que vamos a hacer en cada sprint**
 
-*Historias del sprint inicial, antes de crear los usuarios:
+**Historias del sprint inicial, antes de crear los usuarios:
 
 # Sprint 1 finalizadas (Prototipo inicial básico)
 
