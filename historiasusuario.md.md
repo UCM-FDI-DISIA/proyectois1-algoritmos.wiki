@@ -45,7 +45,7 @@
 - [Historia 1: Progresión visual atractiva (Gabriela)](Historia_de_Usuario_1_User_Persona3)
 - [Historia 2: Juego claro y funcional (Gabriela)](Historia_de_Usuario_2_User_Persona3)
 - [Historia 3: Construir edificios de recolección (Gabriela)](historias2_8.md)
-- [Historia 3: Experiencia visual atractiva (Mateo)](Historia_de_Usuario_3_User_Persona3)
+- [Historia 4: Experiencia visual atractiva (Mateo)](Historia_de_Usuario_3_User_Persona3)
 - [Historia 5: Funcionamiento integrado en la jugabilidad (Mateo)](Historia_de_Usuario_4_User_Persona3)
 - [Historia 6: Estímulo visual durante el juego (Mateo)](Historia_de_Usuario_5_User_Persona3)
 - [Historia 7: Construcción de casa (Mateo)](historia1.md)
