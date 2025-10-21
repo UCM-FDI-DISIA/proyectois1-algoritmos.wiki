@@ -79,10 +79,11 @@ Después, como objetivo secundario, queremos usar este Sprint para medir nuestra
 
 # Sprint 3
 
-## Sprint Goal: terminar la mecánica de recolección de recursos y mecánica de construcción de casas.
+## Sprint Goal: mecánicas de recolección de recursos, construcción de casas y reclutamiento de soldados.
 
 * Incremento: recolección de recursos.
 * Incremento: construcción de casas.
+* Incremento: reclutamiento de soldados.
 
 **¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?**
 
@@ -90,6 +91,7 @@ El objetivo principal de este Sprint es abordar las mecánicas de recolección d
 
 * La mecánica de recolección se inició en el Sprint pasado y es de máxima prioridad.
 * La mecánica de construcción de casas se va a implementar desde cero y depende de lo anterior. 
+* La mecánica de reclutamiento de soldados se va a implementar desde cero y depende de la construcción de casas.
 
 En menor orden de prioridad, se plantea como objetivo secundario ampliar el mapa. Sin embargo, esto sólo se hará si nos sobra tiempo, porque las mecánicas esenciales del PMV se pueden testar en el mapa actual. 
 
@@ -100,7 +102,8 @@ Primero, de cara a mejorar nuestra gestión de proyecto como equipo y después d
 
 * Cualquier avance, retroceso, dificultad o estancamiento en una tarea se notifica al equipo entero.
 * Las tareas relativas a la programación de las funcionalidades de las mecánicas principales serán hechas por grupos de 3-4 personas auto-coordinadas que compartirán avances y recursos para la implementación.
-     * Estas tareas se abordarán tan pronto como sea posible (primera semana).
+     * Estas tareas se abordarán tan pronto como sea posible.
+     * Pretendemos terminar las mecánicas de recolección de recursos y construcción de casas la primera semana del Sprint.
 
 En este Sprint, no trabajaremos de forma independiente, sino que procuraremos comunicarnos mejor y trabajar en equipos pequeños cuando una tarea no se abordable por una persona.
 
