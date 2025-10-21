@@ -1,6 +1,6 @@
 ## 4. Planificación temporal
 
-La planificación temporal del proceso de gestión de riesgos se alinea con la estructura del proyecto, organizado en sprints semanales. A lo largo del desarrollo, cada fase del plan RSGR (Reducción, Supervisión y Gestión) se activa según el ciclo de vida de los riesgos y su comportamiento en el tiempo.
+La planificación temporal del proceso de gestión de riesgos se alinea con la estructura del proyecto, organizado en sprints de dos semanas de duración. A lo largo del desarrollo, cada fase del plan RSGR (Reducción, Supervisión y Gestión) se activa según el ciclo de vida de los riesgos y su comportamiento en el tiempo.
 
 A continuación se describe cómo se distribuyen temporalmente las actividades de gestión del riesgo:
 
