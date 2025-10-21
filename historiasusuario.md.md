@@ -32,8 +32,9 @@
 - [Historia 1: Visualización de indicadores de recursos (Samira)](Historia_de_Usuario_1_User_Persona2)
 - [Historia 2: Entrada al juego con login (Samira)](Historia_de_Usuario_2_User_Persona2)
 - [Historia 3: Declaración de combate (Samira)](Historia_de_Usuario_3_User_Persona2)
-- [Historia 4: Obtención de territorio al ganar combate (Enrique)](Historia_de_Usuario_4_User_Persona2)
-- [Historia 5: Ganar partida (Enrique)](Historia_de_Usuario_5_User_Persona2)
+- [Historia 4: Menú de entrada (botón de play)(Samira)](historia2_2.md)
+- [Historia 5: Obtención de territorio al ganar combate (Enrique)](Historia_de_Usuario_4_User_Persona2)
+- [Historia 6: Ganar partida (Enrique)](Historia_de_Usuario_5_User_Persona2)
 
 # User Persona 3 (Usuario Tangencial)
 - [Historia 1: Progresión visual atractiva (Gabriela)](Historia_de_Usuario_1_User_Persona3)
