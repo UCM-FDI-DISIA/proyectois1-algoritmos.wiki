@@ -36,3 +36,9 @@
 
 * Comentamos los avances que hemos hecho en Godot.
 * Estructuramos brevemente la presentación del sprint 2.
+
+## Reunión daily 20/10/2025
+
+* Comentamos detalles sobre la planificación del primer sprint y los avances que hemos hecho desde la última reunión al respecto.
+* Comentamos el estado de trabajo de cada uno, en qué vamos a trabajar durante el día. Surgen temas como la recolección de recursos, la creación de casas o el trabajo con el plan de riesgos para trabajar con los problemas técnicos que puedan surgir durante el desarrollo.
+* Se ultiman los detalles sobre el tipo de implementación que queremos para ciertas partes del mapa, trabajo a realizar de cara al PMV.
