@@ -49,6 +49,7 @@
 - [Historia 5: Funcionamiento integrado en la jugabilidad (Mateo)](Historia_de_Usuario_4_User_Persona3)
 - [Historia 6: Estímulo visual durante el juego (Mateo)](Historia_de_Usuario_5_User_Persona3)
 - [Historia 7: Construcción de casa (Mateo)](historia1.md)
+- [Historia 8: Cuartel y reclutamiento de soldados (Gabriela)](Historia_de_Usuario_8_User_Persona3)
 
 
 # User Persona 4 (Usuario Inexperimentado)
@@ -58,5 +59,6 @@
 - [Historia 4: Recompensas iniciales (Nico)](Historia_de_Usuario_4_User_Persona4)
 - [Historia 5: Partidas multijugador casuales (Nico)](Historia_de_Usuario_5_User_Persona4)
 - [Historia 6: Recolectar recursos manualmente (Nico)](historias2_5.md)
+- [Historia 7: Menú de gestión de tropas (Nico)](Historia_de_Usuario_7_User_Persona4)
 
 ---
