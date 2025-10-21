@@ -1,6 +1,8 @@
 # Ideas principales
 **Ordenar las tareas de usuario del proyecto según se tengan que hacer, de ahí elegimos las que vamos a hacer en cada sprint**
 
+*Historias del sprint inicial, antes de crear los usuarios:
+
 # Sprint 1 finalizadas (Prototipo inicial básico)
 
 - [Historia 1: Movimiento y control del personaje (Manuel)](Movimiento-y-control-del-personaje-(Manuel))
@@ -16,6 +18,8 @@
 - [Historia 4: Especificación](historia1_4.md)
 - [Historia 5: Boceto inicial](historia1_5.md)
 - [Historia 6: Elección de medios](historia1_6.md)
+
+*Historias de usuario:
 
 # User Persona 1 (Usuario Intensivo)
 - [Historia 1: Visualización de recursos (Manuel)](Historia_de_Usuario_1_User_Persona1)
@@ -46,8 +50,7 @@
 - [Historia 5: Partidas multijugador casuales (Nico)](Historia_de_Usuario_5_User_Persona4)
 
 # Historias adicionales:
-- [Historia 1: División del mapa (grid)](historia2_1.md)
-- [Historia 2: Menú de entrada (botón de play)](historia2_2.md)
+
 - [Historia 3: Construcción de casa](historia1.md)
 - [Historia 4: Menú de construcción](historia2.md)
 - [Historia 5: Recolectar recursos manualmente](historias2_5.md)
