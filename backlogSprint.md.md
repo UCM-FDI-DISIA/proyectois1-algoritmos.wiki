@@ -68,12 +68,18 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 * Incorporar la construcción de casas al diseño en cuadrícula del mapa.
 * Coordinar al construcción de casas con un aumento en el número de aldeanos del jugador.
 
+**Incremento: reclutamiento de soldados.**
+
+* Diseñar una escena para los soldados y la torre de reclutamiento.
+* Diseñar un menú desplegable de reclutamiento de soldados.
+* Implementar la función de comprar soldados desde la torre de reclutamiento.
+
 ### Tareas para solventar deuda técnica
 
 **Incremento: recolección de recursos.**
 
 * El personaje debe poder interactuar con los objetos y tener un refuerzo visual cuando recolecte materiales.
-
+* Los materiales de los que dispone el jugador deben reflejarse en una interfaz visible en todo momento.
 
 ---
 _Última actualización: 19/10/2025._
