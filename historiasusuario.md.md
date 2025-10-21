@@ -1,6 +1,22 @@
 # Ideas principales
 **Ordenar las tareas de usuario del proyecto según se tengan que hacer, de ahí elegimos las que vamos a hacer en cada sprint**
 
+# Sprint 1 finalizadas (Prototipo inicial básico)
+
+- [Historia 1: Movimiento y control del personaje (Manuel)](Movimiento-y-control-del-personaje-(Manuel))
+- [Historia 2: Posicionamiento inicial (Laura)](Posicionamiento-inicial-(Laura))
+- [Historia 3: Entrada al juego con un menú (Samira)](Entrada-al-juego-con-un-menú-(Samira))
+- [Historia 4: Estímulo visual durante el juego (Mateo)](Estímulo-visual-durante-el-juego-(Mateo))
+
+# Sprint 1
+
+- [Historia 1: Organización del proyecto](historia1_1.md)
+- [Historia 2: Objetivos e historias de usuario](historia1_2.md)
+- [Historia 3: Descripción para el jugador](historia1_3.md)
+- [Historia 4: Especificación](historia1_4.md)
+- [Historia 5: Boceto inicial](historia1_5.md)
+- [Historia 6: Elección de medios](historia1_6.md)
+
 # User Persona 1 (Usuario Intensivo)
 - [Historia 1: Visualización de recursos (Manuel)](Historia_de_Usuario_1_User_Persona1)
 - [Historia 2: Movimiento y control del personaje (Manuel)](Historia_de_Usuario_2_User_Persona1)
@@ -28,22 +44,6 @@
 - [Historia 3: Ranking de progreso (Paul)](Historia_de_Usuario_3_User_Persona4)
 - [Historia 4: Recompensas iniciales (Nico)](Historia_de_Usuario_4_User_Persona4)
 - [Historia 5: Partidas multijugador casuales (Nico)](Historia_de_Usuario_5_User_Persona4)
-
-# Sprint 1 finalizadas (Prototipo inicial básico)
-
-- [Historia 1: Movimiento y control del personaje (Manuel)](Movimiento-y-control-del-personaje-(Manuel))
-- [Historia 2: Posicionamiento inicial (Laura)](Posicionamiento-inicial-(Laura))
-- [Historia 3: Entrada al juego con un menú (Samira)](Entrada-al-juego-con-un-menú-(Samira))
-- [Historia 4: Estímulo visual durante el juego (Mateo)](Estímulo-visual-durante-el-juego-(Mateo))
-
-# Sprint 1
-
-- [Historia 1: Organización del proyecto](historia1_1.md)
-- [Historia 2: Objetivos e historias de usuario](historia1_2.md)
-- [Historia 3: Descripción para el jugador](historia1_3.md)
-- [Historia 4: Especificación](historia1_4.md)
-- [Historia 5: Boceto inicial](historia1_5.md)
-- [Historia 6: Elección de medios](historia1_6.md)
 
 # Historias adicionales:
 - [Historia 1: División del mapa (grid)](historia2_1.md)
