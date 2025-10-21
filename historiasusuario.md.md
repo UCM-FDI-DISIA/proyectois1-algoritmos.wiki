@@ -59,10 +59,4 @@
 - [Historia 5: Partidas multijugador casuales (Nico)](Historia_de_Usuario_5_User_Persona4)
 - [Historia 6: Recolectar recursos manualmente (Nico)](historias2_5.md)
 
-**Borrable + dudas**
-
-- [Historia 9: Colaboración en Feudalia](historia9.md)
-- [Historia 3: Visualización del mapa global](historia3.md)
-- [Historia 6: Interacción con ciudadanos controlados por IA](historia6.md)
-
 ---
