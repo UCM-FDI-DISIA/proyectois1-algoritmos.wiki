@@ -1,10 +1,14 @@
 # Cuartel y reclutamiento de soldados
 
-## Como jugador, quiero poder construir un cuartel para reclutar soldados, para aumentar mi ejército y poder defenderme o atacar a otros jugadores.
+## Como jugadora, quiero construir un cuartel y poder reclutar soldados desde él, para aumentar mi ejército utilizando los recursos y la población que tengo disponibles.
 
 **Criterios de aceptación:**
 
-* El jugador debe poder construir un cuartel en su territorio, con un coste de materiales (madera, piedra, oro) y población.
-* El cuartel debe permitir al jugador reclutar soldados (limitados a una tropa básica por ahora).
-* El jugador debe poder ver los costes de reclutamiento para nuevas tropas.
-* El jugador debe ser capaz de gestionar los recursos (madera, piedra, oro, población) necesarios para el reclutamiento de soldados, con un contador visible que actualice los recursos en tiempo real.
+* El jugador cuenta con un cuartel en su territorio.
+* Al hacer clic sobre el cuartel, se abre un menú de reclutamiento, que permite:
+
+     *  Ver el coste de reclutar un nuevo soldado (materiales y población).
+     *  Comprar nuevos soldados (de un tipo básico por ahora).
+* El número total de soldados disponibles debe actualizarse al reclutar.
+* El reclutamiento solo se realiza desde el cuartel y no desde otros menús.
+* Si no hay recursos suficientes, no se debe permitir la suma de tropas.
