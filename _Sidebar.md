@@ -32,6 +32,10 @@
     * [X DoD (Definition of Done)](definitionOfDone.md). 
 * [Pruebas de Feudalia (control de calidad)](pruebas_feudalia.md).
 
+## Control de calidad
+
+* [Control de calidad](control_de_calidad.md).
+
 ## Gestión de riesgos
 
 * [Introducción](introduccionRiesgos.md). 
