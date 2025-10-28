@@ -34,7 +34,7 @@
 
 ## Control de calidad
 
-* [Control de calidad](control_de_calidad.md).
+* [X Control de calidad](control_de_calidad.md).
 * [Estándares de diseño](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o).
 
 ## Gestión de riesgos
