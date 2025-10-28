@@ -6,14 +6,14 @@ El objetivo es asegurar que *Feudalia* sea un proyecto mantenible, bien document
 
 ---
 
-## Estándares de Diseño de Código
+## 1. Estándares de Diseño de Código
 
 El código debe ser **modular**, **legible** y **bien estructurado**.  
 Todas las clases deben organizarse de manera que sus **atributos, métodos y dependencias** sean de fácil acceso y comprensión.
 
 ---
 
-### Lenguaje y formato
+### 1.1. Lenguaje y formato
 
 * Todo el código se escribe en **C#**, usando la **API oficial de Godot 4.3+**.  
 * Se sigue una **estructura modular**: cada clase tiene responsabilidades claras y limitadas.  
@@ -23,7 +23,7 @@ Todas las clases deben organizarse de manera que sus **atributos, métodos y dep
 
 ---
 
-### Comentarios y documentación
+### 1.2. Comentarios y documentación
 
 Todo archivo debe incluir **comentarios por secciones**, separando claramente las partes más importantes:
 
@@ -80,7 +80,7 @@ public partial class MenuSoldados : CanvasLayer
 
 ---
 
-### Buenas prácticas generales
+### 1.3. Buenas prácticas generales
 
 * Usar `GetNodeOrNull()` o comprobaciones `if (node != null)` para evitar errores por referencias nulas.  
 * Asegurarse de que todas las **señales** (`Pressed`, `Timeout`, etc.) estén conectadas desde el código o el editor, pero **nunca duplicadas**.  
@@ -90,14 +90,14 @@ public partial class MenuSoldados : CanvasLayer
 
 ---
 
-## Estándares de Diseño de Escenas
+## 2. Estándares de Diseño de Escenas
 
 Las escenas de Godot deben ser **claras, organizadas y homogéneas**.  
 Cada tipo de escena (por ejemplo, menús, unidades, edificios, interfaz) debe seguir un **patrón coherente** para facilitar su mantenimiento y comprensión.
 
 ---
 
-### Estructura y coherencia
+### 2.1. Estructura y coherencia
 
 Cada escena debe usar la **clase base apropiada** según su función:
 
@@ -123,7 +123,7 @@ MenuConstruccion (CanvasLayer)
 
 ---
 
-### Organización de nodos
+### 2.2. Organización de nodos
 
 * Usar `Node2D` o nodos vacíos como **carpetas** para agrupar elementos relacionados.  
 * Evitar escenas caóticas con demasiados nodos sin jerarquía lógica.  
@@ -143,7 +143,7 @@ Objetos (Node2D)
 
 ---
 
-### Consistencia visual y funcional
+### 2.3. Consistencia visual y funcional
 
 Las escenas del mismo tipo deben compartir:
 
@@ -156,7 +156,7 @@ Cada escena debe ser **reutilizable**, de forma que pueda importarse o instancia
 
 ---
 
-### Ejemplo de estructura recomendada
+#### Ejemplo de estructura recomendada
 
 ```
 Main (Node2D)
