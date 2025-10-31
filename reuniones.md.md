@@ -42,3 +42,23 @@
 * Comentamos detalles sobre la planificación del primer sprint y los avances que hemos hecho desde la última reunión al respecto.
 * Comentamos el estado de trabajo de cada uno, en qué vamos a trabajar durante el día. Surgen temas como la recolección de recursos, la creación de casas o el trabajo con el plan de riesgos para trabajar con los problemas técnicos que puedan surgir durante el desarrollo.
 * Se ultiman los detalles sobre el tipo de implementación que queremos para ciertas partes del mapa, trabajo a realizar de cara al PMV.
+
+## Reunión daily 27/10/2025
+
+* Establecemos lo que estamos desarrollando cada uno de cara a terminar las tareas que quedan en el kanban.
+* Hablamos de los problemas que nos hemos encontrado con Godot y GitHub para fomentar la cooperación entre diferentes desarrolladores cuando surja una incidencia.
+
+# Reuniones de sprint.
+
+## Reunión de planning, review, retrospective sprint2, 17/10/25
+
+* Centramos los objetivos de planificación del sprint 3.
+* Dedidimos cómo queremos gestionar los problemas de comunicación de este sprint.
+* Fijamos las tareas iniciales del siguiente sprint y pretendemos terminar la planificación para el martes siguiente.
+
+## Reunión de planning, review, retrospective del sprint3, 31/10/2025
+
+* Centramos la retrospectiva del sprint, hablando todos de cómo hemos sentido la colaboración y el trabajo en las semanas.
+* Fijamos las funcionalidades que queremos terminar en el sprint4, de cara a completar el PMV.
+* Terminamos de fijar las funcionalidades específicas que queremos implementar en el siguiente sprint.
+* Decidimos volver a hacer todo el trabajo de planificación... del sprint antes del martes, para comenzar a implementar con tiempo.
