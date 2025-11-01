@@ -44,6 +44,16 @@ De cara al siguiente Sprint, pretendemos ser más realistas con el trabajo que s
 
 ## Sprint 3
 
+En este sprint hemos tenido varias complicaciones técnicas con GitHub y los merges de Godot que habíamos previsto en el plan de riesgos, y hemos sido capaces de cooperar entre todos y apoyarnos en el resto de miembros del equipo que podían ayudarnos cuando nos encontráramos un problema.
+
+De cara al siguiente Sprint, pretendemos seguir trabajando de la misma manera, comunicándonos activa y frecuentemente, manteniendo la frecuencia de reuniones de equipo que hemos conseguido tener en este sprint. También vamos a procurar que todos los desarrolladores estemos en la misma línea de pensamiento creativo, es decir, que todos tengamos la misma idea de lo que queremos hacer con cada funcionalidad del juego. 
+
+1. Start doing: Vamos a empezar a comentar las tareas del sprint backlog siempre que lo necesitemos, y a revisar los comentarios de cada una antes de cambiar el estado de la tarea.
+2. Keep doing: Vamos a seguir trabajando como un equipo, con comunicación fluida entre los miembros y reuniones dailys frecuentes. También vamos a seguir cooperando en caso de que tengamos alguna dificultad, y vamos a seguir siendo flexibles en cuanto a las tareas que tenemos que hacer, trabajando en la que más dificultades esté presentando, o en la más prioritaria de la lista. Además hemos ejecutado de forma muy satisfactoria la política de intensive commit y pretendemos continuar así.
+3. Stop doing: Vamos a intentar seguir el órden de prioridades establecido en el Kanban.
+4. More of: Comentarios en los commits y en las tareas del kanban, para estar más al tanto de los avances. Hablar sobre los detalles específicos de las funcionalidades a implementar para evitar el conflicto entre diferentes perspectivas.
+5. Less of: Trabajar sin mirar el trabajo en progreso o de mayor prioridad.
+
 ---
 
 ## Sprint 4
