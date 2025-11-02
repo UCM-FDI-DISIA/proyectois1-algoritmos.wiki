@@ -97,6 +97,58 @@ Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En
 
 **Conclusión:** Como equipo, revisando el proyecto, vemos que hemos tenido muchas dificultades de desarrollo que no se abordaron correctamente. Así que, de cara al siguiente Sprint buscamos elegir mejor las tareas a desempeñar, cuántas personas van a enfocarse en cada tarea, mejorar la comunicación de equipo (véase el Sprint Retrospective) y estimar bien la magnitud de las tareas. 
 
+---
+
+# 3. Sprint 3.
+
+El objetivo principal de este sprint era implementar la construcción de casas para la generación de aldeanos, así como el sistema de compra de soldados. También quedó pendiente del anterior sprint refinar el tema de la recolección de recursos. En cuanto a documentación, al inicio del sprint elaboramos lo relacionado con la gestión de calidad, para asegurarnos de que todos desarrollamos con los mismos estándares en mente. 
+
+### 3.1 Avances y dificultades encontradas
+
+Sobre la construcción:
+
+> Avances: 
+> * Entendemos con mayor profundidad el funcionamiento de botones y paneles.
+> * Conseguimos añadir un menú de construcción plegable que activa el modo construcción para poder comprar una casa.
+> * Finalmente, tras detectar los errores del código, se muestra por pantalla una casa con transparencia que sigue al ratón y que se puede construir al hacer clic, restando los recursos correspondientes.
+
+> Problemas y soluciones:
+> * No se mostraba el modo construcción ni la compra de la casa→ Arreglado revisando las llamadas a funciones entre documentos, puesto que no se estaban ejecutando correctamente.
+> * Ciertas tiles no tienen la colisión necesaria para evitar la construcción de la casa. → Pendiente por solucionar en el siguiente sprint.
+
+Sobre la recolección de recursos:
+
+> Avances: 
+> * a
+>
+> Problemas y soluciones:
+> * a
+
+Sobre la compra de soldados:
+
+> Avances: 
+> * a
+>
+> Problemas y soluciones:
+> * a
+
+Sobre Godot y Github:
+
+> Avances:
+> * Aprendemos a resolver los problemas de github con la terminal.
+>
+> Problemas y soluciones.
+> * Dificultades para hacer pull tras un push desafortunado. → Pudo solucionarse haciendo push absoluto desde la terminal y, aquellos con dificultades para hacer pull, descargando el proyecto entero de nuevo.
+
+
+### 3.2 Cambios en el Product Backlog a raíz de esta reunión
+
+Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En particular:
+
+* Hemos añadido historias de usuario más concretas para poder referirnos a ciertas dinámicas del juego.
+* Hemos priorizado aquellas implementaciones que nos acercasen a nuestro PMV.
+
+**Conclusión:** Como expresado en el Sprint Retrospective, el equipo está muy satisfecho con este sprint dado que la organización y priorización de tareas ha sido muy acertada. Nos hemos enfrentado a dificultades las cuales han sido comunicadas y resueltas conjuntamente. Con el resultado de este sprint (a falta del refinamiento de la construccion de la casa) ya estaría completamente implementada la dinámica del juego respectiva al propio territorio.
 
 ---
-_Última actualización: 19/10/2025._
+_Última actualización: 02/11/2025._
