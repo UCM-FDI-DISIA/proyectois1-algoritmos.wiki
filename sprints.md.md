@@ -28,7 +28,7 @@ El objetivo principal de este Sprint es tener una documentación Scrum clara, ac
     * Documentación inicial ([especificación inicial](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad))
     * Cambios en la idea inicial, reflejados en nueva [documentación de especificación](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/especificacionIEEE830.md).
 * Trabajar en la estructura de la Wiki de GitHub.
-   * Documento de Especificación sección 1 ([documento]).
+   * Documento de Especificación sección 1.
    * Documento de Especificación sección 2.
    * Documento de Especificación sección 3.
        * Aspecto visual (trasladado aquí para mayor claridad).
