@@ -8,6 +8,7 @@ En suma, el SQAP busca:
 * Garantizar que las interfaces gráficas sean funcionales, claras y cumplan los requisitos técnicos y estéticos acordados. 
 * Reducir errores mediante revisiones sistemáticas y pruebas continuas.
 * Documentar adecuadamente cada etapa del desarrollo.
+* [Más](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/control_de_calidad.md)
 
 
 ## 2. Documentos de Referencia
@@ -36,18 +37,18 @@ La función de SQA recae principalmente en el Scrum Master y en la revisión por
 
 ## 4. Documentación
 ### 4.1. Documentación de Desarrollo
-* GDD (Game Design Document)
-* SRS (Software Requirements Specification)
-* Plan de pruebas
-* Código Fuente
+* GDD (Game Design Document) : [Ver Documento](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/especificacionIEEE830.md)
+* SRS (Software Requirements Specification) [Ver Documento](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/historiasusuario.md)
+* Plan de pruebas [Ver Documento](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/pruebas_feudalia.md)
+* Código Fuente 
 ### 4.2. Documentación del Usuario
-* README y Guía de Contribución
+* README y Guía de Contribución [Ver Documento](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/blob/main/README.md)
 * Manual de Juego/Usuario
 
 ## 5. Estándares, Prácticas, Convenciones y Métricas (Sección 5 del SQAP) - (Corresponde a 4.5)
 ### 5.1. Estándares y Convenciones
 **Codificación C#:**
-* //Vincular archivo ya existente de Andrés
+* [Estandar de codificación](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o)
 * Uso de comentarios XML para documentación de métodos públicos.
 * Principio de Responsabilidad Única (SRP): Cada clase o nodo Godot debe tener una sola responsabilidad bien definida.
 
@@ -87,6 +88,7 @@ La función de SQA recae principalmente en el Scrum Master y en la revisión por
 * Pruebas de Usabilidad (UI/UX): Pruebas con usuarios finales o simuladas para validar la claridad, coherencia y facilidad de uso de los menús e interacciones.
 * Pruebas de Regresión: Ejecutadas tras cada corrección o cambio mayor para asegurar que las funcionalidades previamente estables no se hayan roto.
 * Pruebas de Rendimiento: Medición de FPS y uso de memoria bajo diferentes escenarios de carga de unidades y complejidad de escena.
+* [Ver tests](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/tree/main/tests)
 
 ### 7.2. Entorno de Prueba
 * Motor: Godot 4.5 (Mono/C#).
@@ -102,7 +104,6 @@ Cada reporte de gestión de error deberá contener:
 * Descripción detallada.
 * Prioridad (Crítica, Mayor, Media, Baja).
 * Pasos para no reproducir el fallo y/o minimizar su impacto. 
-//Vincular gestion de riesgos.md
 
 ## 9. Herramientas, Técnicas y Metodologías
 | **Categoría**           | **Herramienta / Metodología**         | **Uso**                                                         |
@@ -121,6 +122,7 @@ Todos los recursos multimedia y activos del proyecto (código fuente, sprites, m
 * Imágenes/Sprites: .png (con transparencia donde sea necesario).
 * Audio (Música/SFX): .ogg (optimizado para tamaño y rendimiento).
 * Fuentes de Código: .cs (C#).
+* [Enlazado de Recursos](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Enlazado-de-recursos)
 
 ## 11. Control de Proveedores
 Se establecerá un control estricto sobre los recursos y activos externos para garantizar el cumplimiento legal y evitar problemas de calidad.
@@ -136,7 +138,7 @@ Se conservarán los siguientes registros como evidencia del proceso de calidad:
 * Historial de Versiones: Registro de cambios (Git Commit History).
 * Informes de Pruebas: Resultados de la ejecución de pruebas unitarias, de integración y funcionales.
 * Registro de Errores: Historial completo del issue tracker (abiertos, cerrados, criticidad).
-* Reuniones daily: Decisiones y acciones acordadas en cuanto al control de calidad.
+* [Reuniones daily](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/reuniones.md): Decisiones y acciones acordadas en cuanto al control de calidad.
 
 ## 13. Entrenamiento
 Cada miembro del equipo deberá adquirir ciertas competencias en las siguientes áreas para mantener un estándar de calidad uniforme:
@@ -146,7 +148,7 @@ Cada miembro del equipo deberá adquirir ciertas competencias en las siguientes 
 * Diseño UI/UX: Principios básicos de usabilidad para garantizar la calidad de la interfaz para el jugador.
 
 ## 14. Gestión de Riesgos
-//Vincular el archivo ya existente. 
+[Ver Documento](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/gestionRiesgos.md)
 
 ## 15. Glosario 
 * QA: Quality Assurance (Control de Calidad).
