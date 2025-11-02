@@ -111,6 +111,39 @@ En este Sprint, no trabajaremos de forma independiente, sino que procuraremos co
 
 # Sprint 4
 
+## Sprint Goal: multijugador, ataque y refinamiento de la construcción de casas.
+
+* Incremento: implementar el juego multijugador.
+* Incremento: implementar la mecánica de ataque.
+* Incremento: construcción de casas.
+
+**¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?**
+
+El objetivo principal de este Sprint es abordar la mecánica de ataque, que decidirá el ganador de la partida. Para lograrlo, también abordaremos la implementación de juego multijugador, que es esencial en _Feudalida_. Ambas cuestiones suponen un incremento sustancial que nos permite alcanzar nuestra visión de PMV por lo que tienen Prioridad Must Have en el Product Backlog. De esta forma, quedaría abordado el desarrollo de una partida: recolección de recursos, construcción y compra de soldados (ya hecho) en una primera etapa, ataque en una segunda etapa y decisión del ganador.
+
+* La mecánica de construcción se hizo funcional en el Sprint pasado y es de gran prioridad que se termine de pulir.
+* La mecánica multijugador es imprescindible y de máxima prioridad en este Sprint. 
+* La mecánica de ataque se va a implementar desde cero y depende del modo multijugador.
+
+En menor orden de prioridad, se plantea como objetivo secundario elaborar un sistema de inicio de sesión y registro de nuevos usuarios. Sin embargo, esto sólo se hará si nos sobra tiempo, porque la disponibilidad del equipo en este Sprint es más reducida que en el anterior. 
+
+
+**¿Cómo se conseguirá hacer el trabajo necesario para entregar el Incremento?** 
+
+Mantenemos lo dicho en el Sprint 3 y añadimos lo siguiente teniendo en cuenta la retrospectiva de este Sprint y la introducción de Revisiones Técnicas formales a nuestro proceso Scrum:
+
+* Cada miembro del equipo comunicará su disponibilidad horaria para facilitar la fluidez del desarrollo.
+* Las Revisiones Técnicas Formales de otros equipos se harán en equipos de 2-3 personas.
+* Pretendemos implementar la función multijugador y el diseño de las escenas necesarias para el ataque en la primera semana del Sprint.
+* Implementaremos un proceso de RTF más estandarizado para pulir las mecánicas hechas y por hacer.
+     * Nos comprometemos a programar todo el código nuevo bajo los [estándares de Diseño](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o) que decidimos. 
+* Implementaremos el campo de batalla en un nodo separado del main, para facilitar el trabajo en paralelo.
+
+También, en vista de la Retrospectiva del Sprint 3, nos comprometemos a ser más cuidadosos al mover y crear tareas en el Kanban. Así que, en este Sprint, vamos comprobar constantemente si ha habido comentarios nuevos en las tareas en las que estemos involucrados, así como que todos los metadatos de nuestras tareas estén completados bajo los criterios acordados en el [Product Backlog](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/productBacklog.md).
+
+---
+
+
 # Sprint 5
 
 # Sprint 6
