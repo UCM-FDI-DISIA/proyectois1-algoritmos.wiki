@@ -34,9 +34,13 @@
 
 ## Control de calidad
 
-* [X Gestión de Control de Calidad del Software](gestion_de_control_de_calidad_del_software.md)
-* [X Control de calidad](control_de_calidad.md).
+* [X Gestión de Control de Calidad del Software](gestion_de_control_de_calidad_del_software.md).
+     * [X Registro de las Revisiones Técnicas Formales](RTF.md).
 * [Estándares de diseño](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o).
+* [X Control de calidad de otros equipos](control_calidad_externo.md).
+     * [X Feedback para el equipo G1](control_de_calidad_G1.md).
+     * [X Feedback para el equipo G2](control_de_calidad_G2.md).
+     * [X Feedback para el equipo G3](control_de_calidad_G3.md).
 
 ## Gestión de riesgos
 
