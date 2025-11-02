@@ -12,13 +12,13 @@ En suma, el SQAP busca:
 
 ## 2. Documentos de Referencia
 (Falta añadir enlaces y escribir alguno de los documentos. Poner en formato de tabla con ID de documento)
-| **ID de Documento** | **Título**                                 | **Descripción / Propósito**                                                                                              |
-|----------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| **REQ-001**          | Descripción General del Proyecto           | Define el propósito, género *(RTS / Gestión / Rol)*, público objetivo y funciones principales *(Vista de ciudad, Multijugador, Combate centralizado)*. |
-| **DES-001**          | Documento de Diseño de Juego (GDD)         | Especificaciones detalladas de la jugabilidad, mecánicas de recursos y sistema de combate de ataque/defensa.             |
-| **PLN-001**          | Cronograma de Desarrollo                   | Planificación de 4 meses con fecha de lanzamiento objetivo el **12 de diciembre de 2025**.                               |
-| **STD-001**          | Estándares de Codificación de Código Abierto | Guías de estilo y convenciones para el lenguaje de programación y el motor gráfico seleccionados.                        |
-| **POL-001**          | Pautas de Contenido PEGI 12                | Criterios para asegurar que el contenido se adhiere a la clasificación de edad establecida.                              |
+| **ID de Documento** | **Título**                                 | **Descripción / Propósito**                                                                                              | **Vínculo al Documento Wiki** |
+|----------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|-------------------------------|
+| **REQ-001**          | Descripción General del Proyecto           | Define el propósito, género *(RTS / Gestión / Rol)*, público objetivo y funciones principales *(Vista de ciudad, Multijugador, Combate centralizado)*. | [Ver Documento](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/IEEE830descrip.md#2-descripci%C3%B3n-general) |
+| **DES-001**          | Documento de Diseño de Juego (GDD)         | Especificaciones detalladas de la jugabilidad, mecánicas de recursos y sistema de combate de ataque/defensa.             | [Ver Documento](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/IEEE830requis.md#3-requisitos-espec%C3%ADficos) |
+| **PLN-001**          | Cronograma de Desarrollo                   | Planificación de 4 meses con fecha de lanzamiento objetivo el **12 de diciembre de 2025**.                               | - |
+| **STD-001**          | Estándares de Codificación de Código Abierto | Guías de estilo y convenciones para el lenguaje de programación y el motor gráfico seleccionados.                        | [Ver Documento](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o#est%C3%A1ndares-de-dise%C3%B1o--proyecto-feudalia) |
+| **POL-001**          | Pautas de Contenido PEGI 12                | Criterios para asegurar que el contenido se adhiere a la clasificación de edad establecida.                              | - |
 
 
 ## 3. Gestión
