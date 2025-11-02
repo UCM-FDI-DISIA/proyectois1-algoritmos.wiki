@@ -108,18 +108,20 @@ El objetivo principal de este sprint era implementar la construcción de casas p
 Sobre la construcción:
 
 > Avances: 
+> * Programamos un crecimiento lineal de la población, con limite máximo por casa.
 > * Entendemos con mayor profundidad el funcionamiento de botones y paneles.
 > * Conseguimos añadir un menú de construcción plegable que activa el modo construcción para poder comprar una casa.
 > * Finalmente, tras detectar los errores del código, se muestra por pantalla una casa con transparencia que sigue al ratón y que se puede construir al hacer clic, restando los recursos correspondientes.
 
 > Problemas y soluciones:
-> * No se mostraba el modo construcción ni la compra de la casa→ Arreglado revisando las llamadas a funciones entre documentos, puesto que no se estaban ejecutando correctamente.
+> * Por problemas de comunicación no todo el equipo tenía en mente el mismo crecimiento automático de la población. → Con puesta en común de visiones en una reunión se aclararon las discordancias para que todos siguiéramos trabajando en un mismo sentido.
+> * No se mostraba el modo construcción ni la compra de la casa. → Arreglado revisando las llamadas a funciones entre documentos, puesto que no se estaban ejecutando correctamente.
 > * Ciertas tiles no tienen la colisión necesaria para evitar la construcción de la casa. → Pendiente por solucionar en el siguiente sprint.
 
 Sobre la recolección de recursos:
 
 > Avances: 
-> * a
+> * Se terminan las animaciones de explotación, y tras esta se añade la cantidad de recursos de cada tipo al contador.
 >
 > Problemas y soluciones:
 > * a
@@ -127,7 +129,8 @@ Sobre la recolección de recursos:
 Sobre la compra de soldados:
 
 > Avances: 
-> * a
+> * Se implementa un botón que aparece cuando el personaje se acerca al castillo capital y que abre el menú de compra de soldados.
+> * Se escribe el código necesario para comprar cada tipo de soldado, restando los recursos que cuesta.
 >
 > Problemas y soluciones:
 > * a
@@ -148,7 +151,7 @@ Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En
 * Hemos añadido historias de usuario más concretas para poder referirnos a ciertas dinámicas del juego.
 * Hemos priorizado aquellas implementaciones que nos acercasen a nuestro PMV.
 
-**Conclusión:** Como expresado en el Sprint Retrospective, el equipo está muy satisfecho con este sprint dado que la organización y priorización de tareas ha sido muy acertada. Nos hemos enfrentado a dificultades las cuales han sido comunicadas y resueltas conjuntamente. Con el resultado de este sprint (a falta del refinamiento de la construccion de la casa) ya estaría completamente implementada la dinámica del juego respectiva al propio territorio.
+**Conclusión:** Como expresado en el Sprint Retrospective, el equipo está muy satisfecho con este sprint dado que la organización y priorización de tareas ha sido muy acertada. Nos hemos enfrentado a dificultades las cuales han sido comunicadas y resueltas conjuntamente. Con el resultado de este sprint (a falta del refinamiento de la construcción de la casa) ya estaría completamente implementada la dinámica del juego respectiva al propio territorio.
 
 ---
 _Última actualización: 02/11/2025._
