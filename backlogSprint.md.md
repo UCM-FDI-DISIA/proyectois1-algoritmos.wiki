@@ -1,7 +1,7 @@
 # Sprint Backlog
 
-El conjunto de los elementos del Product Backlog seleccionados para el Sprint están en los Kanvan Sprint correspondientes en el apartado de "Project". Ahí se puede ver el progreso de cada tarea, comentarios sobre avances, estimaciones y seguimiento de tareas.
-* Las historias de usuario que se resuelven en cada Sprint quedan reflejadas en el Kanvan.
+El conjunto de los elementos del Product Backlog seleccionados para el Sprint están en los Kanban Sprint correspondientes en el apartado de "Project". Ahí se puede ver el progreso de cada tarea, comentarios sobre avances, estimaciones y seguimiento de tareas.
+* Las historias de usuario que se resuelven en cada Sprint quedan reflejadas en el Kanban.
 * Estimación de tamaño de tarea: Tallas de camiseta.
 * Estimación "estimate": días que llevará (si fuese mayor de 3, se divide en subtareas).
 
@@ -81,7 +81,58 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 * El personaje debe poder interactuar con los objetos y tener un refuerzo visual cuando recolecte materiales.
 * Los materiales de los que dispone el jugador deben reflejarse en una interfaz visible en todo momento.
 
+
 ---
-_Última actualización: 19/10/2025._
+
+## Sprint 4
+
+### Tareas para solventar historias de usuario
+
+**Incremento: función multijugador.**
+
+* Investigar cómo afrontar esta tarea.
+* Conseguir que dos jugadores jueguen simultáneamente a la misma partida, uno contra otro.
+
+**Incremento: atacar al oponente y ganar la partida.**
+
+* Diseñar un campo de batalla separado del resto del mapa.
+* Mostrar el ejército de ambos jugadores, cómo se mueven, chocan y atacan.
+* Diseñar una pantalla de WIN/LOOSE para que el jugador sepa quién ha ganado.
+
+**Incremento: registro de usuarios e inicio de sesión.**
+
+* Diseñar una pantalla de inicio de sesión y registro de usuarios.
+* Diseñar una pantalla que muestre las estadísticas del usuario logeado.
+
+
+### Tareas para pulir tareas del Sprint pasado
+
+**Incremento: construcción de casas.**
+
+* El jugador no debe poder construir una casa en el agua.
+* El jugador no debe poder construir una casa en una rampa, escalera, puente o desnivel.
+* El jugador no debe poder construir una casa encima de una fuente de recurso.
+
+**Incremento: ampliación del mapa.**
+
+* Revisar las colisiones de los 4 cuadrantes del mapa.
+* Revisar la funcionalidad de todas las escaleras y rampas del mapa.
+
+**Gestión interna.**
+
+* Revisar la modularidad de las funciones ya hechas.
+* Aplicar la modularidad estipulada en los [estándares de diseño](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o) en todas las nuevas funcionalidades.
+
+
+### Tareas de documentación
+
+**Wiki de GitHub**
+
+* Definir qué vamos a evaluar en como equipo de control de calidad en las RTF del proyecto de nuestros compañeros.
+* RTF: Revisar la concordancia y precisión de todas las historias de usuario.
+* Redactar un Documento Técnico útil para el desarrollo del proyecto.
+
+---
+_Última actualización: 02/11/2025._
 _En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación._
 
