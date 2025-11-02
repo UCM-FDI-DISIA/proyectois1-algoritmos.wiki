@@ -120,20 +120,33 @@ Sobre la construcción:
 
 Sobre la recolección de recursos:
 
-> Avances: 
-> * Se terminan las animaciones de explotación, y tras esta se añade la cantidad de recursos de cada tipo al contador.
->
+> Avances:
+> * Se rediseñó por completo la lógica de detección entre el jugador y los recursos. Inicialmente, las Areas2D de cada recurso (madera, piedra, oro, comida) no detectaban correctamente al jugador, por lo que se decidió trasladar la detección al propio personaje, que ahora cuenta con un Area2D que emite una señal al entrar en contacto con un recurso. 
+> * Se implementó un sistema de estados de los recursos: activo, en recolección, y depleted, con animaciones diferenciadas para cada uno.
+> * Se integró la lógica con el ResourceManager, de forma que al completar la animación de recolección se suman correctamente los recursos al inventario global.
+> * Se estabilizó la secuencia de animaciones de recolección implementando un Timer que regula la duración y transición entre estados.
+> * Se implementó un estándar de nomenclatura para archivos y variables del proyecto, reduciendo errores derivados de diferencias entre entornos locales.
+
 > Problemas y soluciones:
-> * a
+> * El personaje no activaba la recolección de recursos al acercarse. → Se identificó que el Area2D de los recursos no detectaba correctamente al jugador; se decidió mover el área de detección al propio personaje, solucionando el problema.
+> * Las animaciones de recolección se ejecutaban de forma errática o con lag. → Se corrigió con un Timer que controla la sincronización entre las fases de animación.
+> * Al hacer pull de la versión actualizada, algunos recursos perdieron sus colisiones y estados. → Se descubrió que GitHub Desktop no sincroniza cambios de nombres de archivos dentro de Godot; los nombres se corrigieron manualmente y se estableció un protocolo de estandarización.
 
 Sobre la compra de soldados:
 
-> Avances: 
-> * Se implementa un botón que aparece cuando el personaje se acerca al castillo capital y que abre el menú de compra de soldados.
-> * Se escribe el código necesario para comprar cada tipo de soldado, restando los recursos que cuesta.
->
+> Avances:
+> * Se consiguió que el menú de soldados permanezca oculto al inicio y solo se muestre al pulsar el botón del cuartel.
+> * Se implementó el cambio de visibilidad de los iconos “+” y "-" en sincronía con el estado del menú (visible/oculto).
+> * Se integró la lógica del ResourceManager con el SoldierManager para que el reclutamiento de soldados reste automáticamente los recursos correspondientes (comida, oro, madera, piedra según el tipo).
+> * Se añadió una función que desactiva los botones de cada tipo de soldado (ButtonWarrior, ButtonArcher, ButtonLancer, ButtonMonk) cuando los recursos son insuficientes, y los reactiva cuando el jugador vuelve a tener los materiales necesarios.
+> * Se implementó una actualización automática del estado de los botones al producirse un evento ResourceUpdated, garantizando que la interfaz siempre refleje el estado real del inventario. 
+> * Se revisaron las referencias a nodos y rutas absolutas, garantizando que los CanvasLayer y botones estén correctamente enlazados.
+> * Se identificó y corrigió un error en la suma de soldados dentro del ResourceManager, asegurando que las referencias sean coherentes entre escenas.
+
 > Problemas y soluciones:
-> * a
+> * El menú de soldados se mostraba desde el inicio y no respondía al botón. → El botón no emitía señales ni ejecutaba el callback. → Se detectó que el evento Pressed no estaba vinculado correctamente. Se reescribió el método de conexión en _Ready() cuidando las rutas de acceso y se comprobó con mensajes de depuración (GD.Print), logrando que el menú se muestre y oculte correctamente.
+> * El contador de soldados no aumentaba a pesar del código correcto. → El problema era una referencia errónea entre el SoldierManager y el ResourceManager. Se detectaron cuáles eran las referencias incorrectas; se solucionó unificando nombres y rutas de recursos.
+> * Inconsistencias entre versiones locales tras hacer pull. → Al igual que con los recursos, hubo desajustes en los nombres de escenas y scripts. Se propuso un estándar común de nombres para evitar desajustes entre proyectos locales y el repositorio central.
 
 Sobre Godot y Github:
 
