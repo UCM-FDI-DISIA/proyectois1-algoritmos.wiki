@@ -23,6 +23,7 @@
 
 * [Usuarios de _Feudalia_](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario).
     * [Historias de usuario](historiasusuario.md).
+    * [Product Backlog](productBacklog.md).
 * [Planificación de los Sprints](sprints.md).
     * [Revisión de los Sprints](revisionSprints.md).
     * [Retrospectiva de los Sprints](retrospectivaSprints.md).
@@ -30,13 +31,13 @@
 * [Reuniones del equipo](reuniones.md).
     * [MVP - Producto Mínimo Viable](MVP.md).
     * [X DoD (Definition of Done)](definitionOfDone.md). 
-* [Pruebas de Feudalia (control de calidad)](pruebas_feudalia.md).
 
 ## Control de calidad
 
 * [X Gestión de Control de Calidad del Software](gestion_de_control_de_calidad_del_software.md).
      * [X Registro de las Revisiones Técnicas Formales](RTF.md).
 * [Estándares de diseño](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o).
+* [Metodología de pruebas de Feudalia](pruebas_feudalia.md).
 * [X Control de calidad de otros equipos](control_calidad_externo.md).
      * [X Feedback para el equipo G1](control_de_calidad_G1.md).
      * [X Feedback para el equipo G2](control_de_calidad_G2.md).
@@ -55,6 +56,6 @@
 * [Documento IEEE830](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad) (previo al Sprint 1).
 * [Referencias y recursos](recursosyreferencias.md).
 * [Referencias - diseño](referencias_diseno.md).
-* [Product Backlog](productBacklog.md).
+
 
 ---
