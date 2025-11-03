@@ -34,7 +34,7 @@
 
 ## Control de calidad
 
-* [X Gestión de Control de Calidad del Software](gestion_de_control_de_calidad_del_software.md).
+* [Gestión de Control de Calidad del Software](gestion_de_control_de_calidad_del_software.md).
      * [X Registro de las Revisiones Técnicas Formales](RTF.md).
 * [Estándares de diseño](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o).
 * [Metodología de pruebas de Feudalia](pruebas_feudalia.md).
