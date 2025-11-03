@@ -1,7 +1,7 @@
 # Software Quality Assurance Plan (SQAP)
 
 ## 1. Propósito
-El propósito de este Plan de Aseguramiento de Calidad del Software (SQAP) es establecer los procedimientos, estándares y responsabilidades necesarios para garantizar que nuestro videojuego Feudalia cumpla con los requisitos funcionales, de rendimiento y de diseño establecidos. Este plan asegura la entrega de un producto estable y con altos niveles de fiabilidad, rendimiento y usabilidad dentro del plazo de desarrollo de 4 meses, manteniendo la sencillez e intuitividad necesarias para el público objetivo, y adhiriéndose a las restricciones técnicas (motor gráfico y lenguaje) y de contenido (PEGI 12).
+El propósito de este Plan de Aseguramiento de Calidad del Software (SQAP) es establecer los procedimientos, estándares y responsabilidades necesarios para garantizar que nuestro videojuego Feudalia cumpla con los requisitos funcionales, de rendimiento y de diseño establecidos. Este plan asegura la entrega de un producto estable y con altos niveles de fiabilidad, rendimiento y usabilidad dentro del plazo de desarrollo de 3 meses, manteniendo la sencillez e intuitividad necesarias para el público objetivo, y adhiriéndose a las restricciones técnicas (motor gráfico y lenguaje) y de contenido (PEGI 12).
 
 En suma, el SQAP busca:
 * Asegurar la coherencia y estabilidad del código.
@@ -90,7 +90,31 @@ La función de SQA recae principalmente en el Scrum Master y en la revisión por
 * Pruebas de Rendimiento: Medición de FPS y uso de memoria bajo diferentes escenarios de carga de unidades y complejidad de escena.
 * [Ver tests](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/tree/main/tests)
 
-### 7.2. Entorno de Prueba
+## 7.2 Validación del MVP
+
+### Propósito
+Gran parte del trabajo de los primeros sprints se dedica a llegar al Producto Mínimo Viable (MVP). Este apartado se dedica a revisar que sus elementos clave estén implementados, funcionales y estables, cumpliendo los requisitos definidos en su [especificación](MVP.md).
+
+### Requisitos del MVP
+
+| ID     | Descripción                                               |
+|--------|-----------------------------------------------------------|
+| MVP-01 | Login funcional con usuario/contraseña únicos             |
+| MVP-02 | Recolección básica de recursos (jugador + aldeanos)      |
+| MVP-03 | Construcción de casas |
+| MVP-04 | Combate automático simple entre dos jugadores             |
+| MVP-05 | Victoria por eliminación del adversario                  |
+
+### Criterios de Validación
+- Funcionalidad completa y estable.
+- Pruebas funcionales y de regresión superadas (apartado anterior).
+- Código aprobado por revisión cruzada.
+- Aprobación del QA Lead y Scrum Master.
+
+### Resultado Final
+El MVP se considerará aprobado cuando todos los ítems estén validados en una versión jugable íntegra.
+
+### 7.3. Entorno de Prueba
 * Motor: Godot 4.5 (Mono/C#).
 * Sistemas Operativos: Windows 10+.
 * Resolución Base de Desarrollo: 1920 x 1080.
@@ -105,7 +129,7 @@ Cada reporte de gestión de error deberá contener:
 * Prioridad (Crítica, Mayor, Media, Baja).
 * Pasos para no reproducir el fallo y/o minimizar su impacto. 
 
-## 9. Herramientas, Técnicas y Metodologías
+## 9. Herramientas, Técnicas y Metodologías (véase el [documento técnico](documentotecnico.md)).
 | **Categoría**           | **Herramienta / Metodología**         | **Uso**                                                         |
 |--------------------------|--------------------------------------|-----------------------------------------------------------------|
 | **Motor de Juego**       | Godot 4.5 (C#)                         | Desarrollo del núcleo del juego.                                |
