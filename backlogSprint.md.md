@@ -96,13 +96,13 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 **Incremento: atacar al oponente y ganar la partida.**
 
 * Diseñar un campo de batalla separado del resto del mapa.
-* Mostrar el ejército de ambos jugadores, cómo se mueven, chocan y atacan.
-* Diseñar una pantalla de WIN/LOOSE para que el jugador sepa quién ha ganado.
+* Mostrar el ejército de ambos jugadores y el resultado de la batalla.
+* Diseñar una pantalla de WIN/LOOSE para que el jugador sepa quién ha ganado tras la batalla.
 
 **Incremento: registro de usuarios e inicio de sesión.**
 
 * Diseñar una pantalla de inicio de sesión y registro de usuarios.
-* Diseñar una pantalla que muestre las estadísticas del usuario logeado.
+* Hacer que tras esta pantalla se acceda al menú de inicio de partida.
 
 
 ### Tareas para pulir tareas del Sprint pasado
@@ -116,7 +116,7 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 **Incremento: ampliación del mapa.**
 
 * Revisar las colisiones de los 4 cuadrantes del mapa.
-* Revisar la funcionalidad de todas las escaleras y rampas del mapa.
+* Revisar la funcionalidad de todas las escaleras y rampas del mapa, usando la metodología presente en los documentos de pruebas unitarias presentes en nuestra carpeta code.
 
 **Gestión interna.**
 
@@ -129,10 +129,10 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 **Wiki de GitHub**
 
 * Definir qué vamos a evaluar en como equipo de control de calidad en las RTF del proyecto de nuestros compañeros.
-* RTF: Revisar la concordancia y precisión de todas las historias de usuario.
-* Redactar un Documento Técnico útil para el desarrollo del proyecto.
+* RTF: Revisar la coherencia, claridad y precisión de todas las historias de usuario.
+* Redactar un Documento Técnico útil para el desarrollo del proyecto, que recoja las herramientas que estamos usando y pensamos usar para el desarrollo de este.
 
 ---
-_Última actualización: 02/11/2025._
+_Última actualización: 03/11/2025._
 _En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación._
 
