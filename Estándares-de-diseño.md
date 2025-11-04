@@ -175,5 +175,63 @@ Main (Node2D)
 
 ---
 
+# Estándares para Historias de Usuario
+
+Las historias de usuario definen los **requisitos funcionales y de experiencia** desde la perspectiva del jugador o usuario final.  
+Su formato debe ser **uniforme, claro y verificable**, permitiendo una trazabilidad sencilla entre la idea, su implementación y los criterios de aceptación.
+
+---
+
+## 3.1. Formato general
+
+Cada historia de usuario debe escribirse en un archivo independiente siguiendo la convención:
+
+    [número]. [Título descriptivo] ([Autor o responsable])
+    Como [tipo de usuario o jugador],
+    quiero [acción o funcionalidad deseada],
+    para [beneficio o propósito que obtiene].
+
+---
+
+## 3.2. Criterios de aceptación
+
+Cada historia debe incluir una lista de **criterios de aceptación verificables**, descritos en **forma de lista con viñetas**.  
+Estos criterios deben ser **medibles, concretos y observables** dentro del juego.
+
+Ejemplo:
+
+    Criterios de aceptación
+
+    - El personaje responde inmediatamente a los controles de dirección.
+    - Se reproducen animaciones al moverse o atacar.
+    - Las animaciones del personaje principal se diferencian visualmente de las de los NPCs.
+
+---
+
+## 3.3. Recomendaciones de redacción
+
+- Utilizar un **lenguaje claro y centrado en la experiencia del jugador**.  
+- Evitar términos técnicos o de implementación (por ejemplo, “script”, “variable”, “nodo”).  
+- Mantener un **único objetivo por historia**. Si una historia abarca más de una funcionalidad, dividirla.  
+- Asegurar que los criterios de aceptación permitan a los testers o revisores **comprobar objetivamente** si la historia está cumplida.  
+
+---
+
+## 3.4. Ejemplo completo
+
+    3. Experiencia visual atractiva (Mateo)
+    Como usuario interesado en el diseño gráfico,
+    quiero que el juego tenga una estética visual cuidada,
+    para disfrutarlo como una experiencia audiovisual armoniosa.
+
+    Criterios de aceptación
+
+    - Todas las pantallas (menús, mapas) utilizan una paleta de colores coherente definida en la guía de estilo del juego.
+    - Las animaciones de transición (al cambiar de menú o abrir secciones) se reproducen con fluidez.
+    - Al activar una mecánica importante (combate, construcción o recolección), aparece un efecto visual distintivo alineado con la estética del juego.
+    - El uso de efectos visuales es equilibrado y no afecta negativamente el rendimiento.
+
+---
+
 ✍️ **Documento creado para el equipo de desarrollo de Feudalia**  
 Versión 1.0 — Octubre 2025
