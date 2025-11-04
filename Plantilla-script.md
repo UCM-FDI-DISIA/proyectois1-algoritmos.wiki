@@ -2,10 +2,9 @@
 using Godot;
 using System;
 
-/// <summary>
 /// [NOMBRE DE LA CLASE]
 /// [Descripción breve del propósito del script]
-/// </summary>
+
 public partial class NombreDeLaClase : Node // Cambiar el tipo base según el caso (Node2D, Control, etc.)
 {
     // =====================
