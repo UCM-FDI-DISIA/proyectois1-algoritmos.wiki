@@ -43,6 +43,8 @@ Además, dentro de cada esquina (minimapa del jugador) el mundo estará dividido
 
 Si quieres conquistar un nuevo territorio, deberás derrotar, en el centro del mapa, las defensas del jugador al que corresponde el territorio. Estas defensas tendrán mejoras predefinidas que alteren el campo y la estrategia de la batalla. 
 
+Se podrá declarar la guerra a otro jugador mediante un botón específico en la esquina del cuadrante donde se encuentra la entrada al campo de batalla. Se notificará al otro jugador para prepararse y se le dará un tiempo para prepararse, después, se os llevará al centro a combatir.
+
 La batalla consistirá de los dos jugadores junto a su ejército y sus edificios de defensa. Cuando un jugador decida, podrá atacar a las defensas y ejército del otro, dando comienzo a una simulación de batalla en la que el propio jugador solo hace de espectador.
 
 La lucha dependerá del nivel de tus tropas y del tipo. El nivel de la tropa aumentará sus puntos de vida o su ataque (a elección propia) mediante el árbol de investigaciones de la capital. Además, algunas clases tendrán ventaja sobre otras (lanceros tendrán ventaja sobre monjes y monjes sobre infantería).
