@@ -168,13 +168,13 @@ Otros avances y problemas:
 En este Sprint nos dio tiempo a abordar tareas de prioridad baja que iban más allá de los objetivos principales del Sprint.
 
 > Avances:
-> * Ajustamos el diseño gráfico del menú de recursos.
 > * Ampliamos el mapa a los cuatro cuadrantes del diseño del juego original.
+> * Ajustamos el diseño gráfico del menú de recursos.
 > * Iniciamos un proceso metódico y documentado de RTF rutinarias. Véase el apartado de "Control de calidad" de la Wiki.
 >
 > Problemas:
+> * Pensábamos que la ampliación del mapa a los cuatro cuadrantes iba a ser rápido y sencillo, simplemente copiando y pegando el primer cuadrante. Sin embargo, nos encontramos que todas las colisiones, los bordes, la decoración no cuadraban, además de que habría que rediseñar las montañas para que los niveles se vieran bien. → Resuelto. Al final hemos tenido que hacer a mano los otros 3 cuadrantes y hemos tardado mucho más tiempo del que teníamos estimado. 
 > * Encontramos que el menú de recursos no permite ajustar manualmente el tamaño de las imágenes. → Resuelto. Se separa el menú en varios contenedores y colocamos las imágenes por encima del menú para ajustarlas libremente.
-> * Complicaciones para la ampliación del mapa. Por el diseño del mapa encontramos que no es posible reflejar el mapa 4 veces. → Resuelto, por pulir. La mitad inferior del mapa se diseñó manualmente. 
 > * Identificamos que nuestro código está escrito en más lenguajes de lo esperado. → En progreso: la mayoría de archivos .gd son eliminables (plugins que no usamos, pinceles, ficheros que se transcribieron a C#...). Otros archivos son propios de Godot y gestionan datos del proyecto, luego no podemos modificarlos. De cara al siguiente Sprint nos proponemos limpiar el código para que no haya ficheros innecesarios en GitHub.
 
 
