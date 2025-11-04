@@ -1,4 +1,4 @@
-# 5. Interacción con recursos mediante animaciones (Laura) 
+# 6. Interacción con recursos mediante animaciones (Laura) 
 
 ## Como jugadora intensiva, quiero recibir un feedback visual inmediato al recolectar recursos o interactuar con zonas del mapa para confirmar que mis acciones se registran correctamente. 
 
