@@ -1,4 +1,4 @@
-# 1. Construcción de casa
+# 5. Construcción de casa
 ## Como jugador, quiero poder construir una casa para aumentar mi población.
 **Criterios de aceptación:**
 
