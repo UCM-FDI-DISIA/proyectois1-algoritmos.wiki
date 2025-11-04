@@ -1,4 +1,4 @@
-# Construir edificios de recolección
+# 3. Construir edificios de recolección
 
 ## Como jugador, quiero poder construir edificios como el de leñadores o el de mineros, para asignar trabajadores que recolecten recursos automáticamente.
 
