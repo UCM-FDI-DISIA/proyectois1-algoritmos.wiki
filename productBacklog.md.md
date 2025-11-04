@@ -28,7 +28,7 @@ Nos hemos organizado por columnas en el Kanban, donde clasificamos las tareas/hi
 
 ## Técnicas de estimación
 
-Véase el documento de [Estimación](estimacion.md).
+Véase el documento de [estimación](estimacion.md).
 
 ### Prioridades de las historias de usuario
 
