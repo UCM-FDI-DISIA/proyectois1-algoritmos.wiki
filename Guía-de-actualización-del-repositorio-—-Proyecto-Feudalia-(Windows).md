@@ -51,7 +51,7 @@ Enter
 Ctrl + X (salir)
 ```
 
-Si esto no funciona o te pide editar de forma manual archivos (comúmente el main.tscn), siempre hacer copia local primero. En caso de ser necesario seguir el punto 3 y reañadir los cambios copiados localmente.
+- Si esto no funciona o te pide editar de forma manual archivos (comúmente el main.tscn), siempre hacer copia local primero. En caso de ser necesario seguir el punto 3 y reañadir los cambios copiados localmente.
 ---
 
 ## 5. Verificar los cambios realizados
