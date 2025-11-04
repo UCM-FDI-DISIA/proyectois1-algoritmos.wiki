@@ -46,9 +46,8 @@
 - [Historia 2: Juego claro y funcional (Gabriela)](Historia_de_Usuario_2_User_Persona3)
 - [Historia 3: Construir edificios de recolección (Gabriela)](historias2_8.md)
 - [Historia 4: Funcionamiento integrado en la jugabilidad (Mateo)](Historia_de_Usuario_4_User_Persona3)
-- [Historia 5: Estímulo visual durante el juego (Mateo)](Historia_de_Usuario_5_User_Persona3)
-- [Historia 6: Construcción de casa (Mateo)](historia1.md)
-- [Historia 7: Cuartel y reclutamiento de soldados (Gabriela)](Historia_de_Usuario_8_User_Persona3)
+- [Historia 5: Construcción de casa (Mateo)](historia1.md)
+- [Historia 6: Cuartel y reclutamiento de soldados (Gabriela)](Historia_de_Usuario_8_User_Persona3)
 
 
 # User Persona 4 (Usuario Inexperimentado)
