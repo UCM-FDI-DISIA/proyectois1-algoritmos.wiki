@@ -1,4 +1,4 @@
-# Recolectar recursos manualmente 
+# 3. Recolectar recursos manualmente 
 
 ## Como jugador, quiero poder recolectar recursos yo mismo interactuando directamente con los nodos (árboles, piedras), para obtener materiales rápidamente sin depender de los edificios o trabajadores.
 
