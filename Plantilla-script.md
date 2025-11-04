@@ -1,5 +1,5 @@
-<pre>>
->using Godot;
+<pre>
+using Godot;
 using System;
 
 /// <summary>
@@ -54,9 +54,4 @@ public partial class NombreDeLaClase : Node // Cambiar el tipo base según el ca
     // MÉTODOS AUXILIARES
     // =====================
 }
->
->
->
->
->
 </pre>
