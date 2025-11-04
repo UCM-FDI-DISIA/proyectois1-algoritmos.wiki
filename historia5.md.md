@@ -1,4 +1,4 @@
-# 5. Comunicación con otros jugadores
+# 9. Comunicación con otros jugadores
 ## Como jugador, quiero enviar mensajes a otros jugadores conectados para planear alianzas, estratégicas o hacer trueques.
 **Criterios de aceptación:**
 * Habrá una ventana de chat accesible en la parte izquierda de la pantalla que permitirá a los usuarios enviarse reacciones entre sí durante la batalla.
