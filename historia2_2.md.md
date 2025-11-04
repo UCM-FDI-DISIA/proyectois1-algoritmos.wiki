@@ -1,4 +1,4 @@
-# 2. Menú de entrada (botón de play).
+# 4. Menú de entrada (botón de play).
 
 ## Como jugador, quiero poder acceder al juego mediante un menú inicial, que me permita jugar.
 
