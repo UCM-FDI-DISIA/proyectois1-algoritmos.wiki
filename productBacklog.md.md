@@ -28,6 +28,8 @@ Nos hemos organizado por columnas en el Kanban, donde clasificamos las tareas/hi
 
 ## Técnicas de estimación
 
+Véase el documento de [Estimación](estimacion.md).
+
 ### Prioridades de las historias de usuario
 
 Para cada tarea e historia de usuario, usamos el criterio "MoSCoW" para clasificar su prioridad:
