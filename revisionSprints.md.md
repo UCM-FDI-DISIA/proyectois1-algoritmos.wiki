@@ -101,7 +101,7 @@ Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En
 
 # 3. Sprint 3.
 
-El objetivo principal de este sprint era implementar la construcción de casas para la generación de aldeanos, así como el sistema de compra de soldados. También quedó pendiente del anterior sprint refinar el tema de la recolección de recursos. En cuanto a documentación, al inicio del sprint elaboramos lo relacionado con la gestión de calidad, para asegurarnos de que todos desarrollamos con los mismos estándares en mente. 
+El objetivo principal de este sprint era implementar la construcción de casas para la generación de aldeanos, así como el sistema de compra de soldados. También quedó pendiente del anterior sprint refinar el sistema de recolección de recursos. En cuanto a documentación, al inicio del sprint elaboramos lo relacionado con la gestión de calidad, para asegurarnos de que todos desarrollamos con los mismos estándares en mente. 
 
 En este Sprint, conseguimos completar todas las tareas con la profundidad esperada. Además, la cronología del desarrollo de tareas se ha ajustado correctamente a nuestra planificación inicial.
 
@@ -126,14 +126,14 @@ Sobre la construcción:
 Sobre la recolección de recursos:
 
 > Avances:
-> * Conseguimos crear un Area2D en el personaje que emite una señal al entrar en contacto con el recurso. 
+> * Conseguimos crear una HitBox en el personaje que emite una señal al interactuar con el recurso. 
 > * Se implementó un sistema de estados de los recursos: activo, en recolección, y depleted, con animaciones diferenciadas para cada uno.
 > * Se integró la lógica con el ResourceManager, de forma que al completar la animación de recolección se suman correctamente los recursos al inventario global.
 > * Se estabilizó la secuencia de animaciones de recolección implementando un Timer que regula la duración y transición entre estados.
 > * Se implementó un estándar de nomenclatura para archivos y variables del proyecto, reduciendo errores derivados de diferencias entre entornos locales.
 >
 > Problemas y soluciones:
-> * El personaje no activaba la recolección de recursos al acercarse. → Resuelto. Se rediseñó por completo la lógica de detección entre el jugador y los recursos. Se identificó que el Area2D de los recursos no detectaba correctamente al jugador; se decidió mover el área de detección al propio personaje, solucionando el problema.
+> * El personaje no activaba la recolección de recursos al atacarlos. → Resuelto. Se rediseñó por completo la lógica de detección entre el jugador y los recursos. Se identificó que crear una HurtBox para cada recurso era más costoso y complejo que crear una HitBox para el jugador. De esta forma la HitBox comprueba directamente con las colisiones de cada objeto en vez de una nueva área por recurso.
 > * Las animaciones de recolección se ejecutaban de forma errática o con lag. → Resuelto. Se corrigió con un Timer que controla la sincronización entre las fases de animación.
 > * Al hacer pull de la versión actualizada, algunos recursos perdieron sus colisiones y estados. → Resuelto. Se descubrió que GitHub Desktop no sincroniza cambios de nombres de archivos dentro de Godot; los nombres se corrigieron manualmente y se estableció un protocolo de estandarización.
 
@@ -146,11 +146,12 @@ Sobre la compra de soldados:
 > * Se añadió una función que desactiva los botones de cada tipo de soldado (ButtonWarrior, ButtonArcher, ButtonLancer, ButtonMonk) cuando los recursos son insuficientes, y los reactiva cuando el jugador vuelve a tener los materiales necesarios.
 > * Se implementó una actualización automática del estado de los botones al producirse un evento ResourceUpdated, garantizando que la interfaz siempre refleje el estado real del inventario. 
 > * Se revisaron las referencias a nodos y rutas absolutas, garantizando que los CanvasLayer y botones estén correctamente enlazados.
+> * Se implementó un sistema de cambio modular de valores de cada soldado.
 >
 > Problemas y soluciones:
-> * El menú de soldados se mostraba desde el inicio y no respondía al botón. → Resuelto. El botón no emitía señales ni ejecutaba el callback. → Resuelto. Se detectó que el evento Pressed no estaba vinculado correctamente. Se reescribió el método de conexión en _Ready() cuidando las rutas de acceso y se comprobó con mensajes de depuración (GD.Print), logrando que el menú se muestre y oculte correctamente.
-> * El contador de soldados no aumentaba a pesar del código correcto. → Resuelto. El problema era una referencia errónea entre el SoldierManager y el ResourceManager. Se detectaron cuáles eran las referencias incorrectas; se solucionó unificando nombres y rutas de recursos.
-> * Inconsistencias entre versiones locales tras hacer pull. → Resuelto. Al igual que con los recursos, hubo desajustes en los nombres de escenas y scripts. Se propuso un estándar común de nombres para evitar desajustes entre proyectos locales y el repositorio central.
+> * El menú de soldados se mostraba desde el inicio y no respondía al botón. → Resuelto. Se detectó que el evento Pressed no estaba vinculado correctamente por error de nombres de archivos y código. Se reescribió el método de conexión en _Ready() y creó un manager del HUD de soldados. Se cuidaron las rutas de acceso y se comprobó con mensajes de depuración (GD.Print), logrando que el menú se muestre y oculte correctamente.
+> * El contador de soldados no aumentaba a pesar del código correcto. → Resuelto. El problema era una referencia errónea en los botones de reclutación. Se reescribió completamente el código para hacer un sistema de reclutamiento modular que llamase a ResourceManager.
+> * Errores de formato y valores en los precios al hacer Hover sobre cada botón de reclutamiento → Resuelto. Se editó el mensaje para actualizarse automáticamente según los precios de forma modular.
 
 Sobre Godot y Github:
 
@@ -159,8 +160,8 @@ Sobre Godot y Github:
 > * Aprendemos a manejar los merge con cambios en el main de forma más correcta.
 >
 > Problemas y soluciones.
-> * Dificultades para hacer pull tras un push desafortunado. → Resuelto. Pudo solucionarse haciendo push absoluto desde la terminal y, aquellos con dificultades para hacer pull, descargando el proyecto entero de nuevo.
-> * Problemas con la modularización de ciertas funciones. Encontramos que algunas funciones no son fácilmente modificables, lo que nos dificulta ajustar y equilibrar el juego. → En progreso. Definimos un estándar de código para evitar este tipo de problemas en el futuro. Este tema se aboró en profundidad en la RTF de este Sprint.
+> * Dificultades para hacer pull tras un push erróneo. → Resuelto. Pudo solucionarse haciendo push forzado desde la terminal y, aquellos con dificultades para hacer pull, descargando el proyecto entero de nuevo (fetch all, reset).
+> * Problemas con la modularización de ciertas funciones. Encontramos que algunas funciones no son fácilmente modificables, lo que nos dificulta ajustar y equilibrar el juego. → En progreso. Definimos un estándar de código modular para evitar este tipo de problemas en el futuro. Este tema se abortó en profundidad en la RTF de este Sprint.
 > * Errores y warnings de depuración no identificados. → Resuelto. Ajustamos referencias y quitamos código que no se estaba utilizando (por ejemplo, el ZIndex de los recursos, porque utilizamos YSort).
 
 Otros avances y problemas:
@@ -176,7 +177,6 @@ En este Sprint nos dio tiempo a abordar tareas de prioridad baja que iban más a
 > * Pensábamos que la ampliación del mapa a los cuatro cuadrantes iba a ser rápido y sencillo, simplemente copiando y pegando el primer cuadrante. Sin embargo, nos encontramos que todas las colisiones, los bordes, la decoración no cuadraban, además de que habría que rediseñar las montañas para que los niveles se vieran bien. → Resuelto. Al final hemos tenido que hacer a mano los otros 3 cuadrantes y hemos tardado mucho más tiempo del que teníamos estimado. 
 > * Encontramos que el menú de recursos no permite ajustar manualmente el tamaño de las imágenes. → Resuelto. Se separa el menú en varios contenedores y colocamos las imágenes por encima del menú para ajustarlas libremente.
 > * Identificamos que nuestro código está escrito en más lenguajes de lo esperado. → En progreso: la mayoría de archivos .gd son eliminables (plugins que no usamos, pinceles, ficheros que se transcribieron a C#...). Otros archivos son propios de Godot y gestionan datos del proyecto, luego no podemos modificarlos. De cara al siguiente Sprint nos proponemos limpiar el código para que no haya ficheros innecesarios en GitHub.
-
 
 **Retroalimentación**
 
@@ -196,4 +196,4 @@ Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En
 **Conclusión:** Como se ha expresado en el Sprint Retrospective, el equipo está muy satisfecho con este sprint dado que la organización y priorización de tareas ha sido muy acertada. Nos hemos enfrentado a dificultades las cuales han sido comunicadas y resueltas conjuntamente. Con el resultado de este sprint (a falta del refinamiento de la construcción de la casa) ya estaría completamente implementada la dinámica del juego respectiva al propio territorio.
 
 ---
-_Última actualización: 02/11/2025._
+_Última actualización: 04/11/2025._
