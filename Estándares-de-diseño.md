@@ -11,7 +11,7 @@ El objetivo es asegurar que *Feudalia* sea un proyecto mantenible, bien document
 El código debe ser **modular**, **legible** y **bien estructurado**.  
 Todas las clases deben organizarse de manera que sus **atributos, métodos y dependencias** sean de fácil acceso y comprensión.
 
-[Ver plantilla](Estándares-de-diseño/Plantilla-script)
+[Ver plantilla](Plantilla-script)
 
 ---
 
