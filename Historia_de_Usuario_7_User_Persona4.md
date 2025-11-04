@@ -1,4 +1,4 @@
-# Visualización del menú de ejército
+# 4. Visualización del menú de ejército
 
 ## Como jugador, quiero acceder a un menú donde pueda ver a mis soldados reclutados, para conocer el estado de mi ejército y planificar mis decisiones.
 
