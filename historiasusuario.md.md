@@ -52,10 +52,9 @@
 
 # User Persona 4 (Usuario Inexperimentado)
 - [Historia 1: Tutorial inicial (Paul)](Historia_de_Usuario_1_User_Persona4)
-- [Historia 2: Ranking de progreso (Paul)](Historia_de_Usuario_3_User_Persona4)
-- [Historia 3: Recompensas iniciales (Nico)](Historia_de_Usuario_4_User_Persona4)
-- [Historia 4: Partidas multijugador casuales (Nico)](Historia_de_Usuario_5_User_Persona4)
-- [Historia 5: Recolectar recursos manualmente (Nico)](historias2_5.md)
-- [Historia 6: Visualización y gestión del ejército (Nico)](Historia_de_Usuario_7_User_Persona4)
+- [Historia 2: Recompensas iniciales (Nico)](Historia_de_Usuario_4_User_Persona4)
+- [Historia 3: Partidas multijugador casuales (Nico)](Historia_de_Usuario_5_User_Persona4)
+- [Historia 4: Recolectar recursos manualmente (Nico)](historias2_5.md)
+- [Historia 5: Visualización y gestión del ejército (Nico)](Historia_de_Usuario_7_User_Persona4)
 
 ---
