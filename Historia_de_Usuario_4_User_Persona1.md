@@ -5,6 +5,6 @@
 **Criterios de aceptación**
 
 * El mapa está dividido en cuadrantes visuales claramente diferenciados.  
-* La zona de batalla central se resalta con un color o muralla distintiva.
+* La zona de batalla central se diferencia por una muralla distintiva.
 * Los límites de cada zona son visibles y coherentes con la cuadrícula del mapa.
 * El mapa y sus zonas siguen una cuadrícula predefinida.
