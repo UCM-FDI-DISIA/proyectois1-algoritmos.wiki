@@ -1,4 +1,4 @@
-# Funcionamiento integrado en la jugabilidad
+# 4. Funcionamiento integrado en la jugabilidad
 
 ## Como jugador, quiero que el progreso se transmita a través de mecánicas,  para no depender de largos textos para comprender las acciones.
 **Criterios de aceptación**
