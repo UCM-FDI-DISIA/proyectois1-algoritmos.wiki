@@ -87,5 +87,5 @@ La estructura de una partida multijugador cuenta con las siguientes característ
      * Libremente dentro de su cuadrante
      * A través de batallas.
 * Los 4 jugadores estarán conectados de manera simultánea.
-* Se mantendrá guardada la cantidad de partidas jugadas, victorias y derrotas de cada jugador.
+* Se podrá hacer login por lo que se mantendrá guardada la cantidad de partidas jugadas, victorias y derrotas de cada jugador.
 
