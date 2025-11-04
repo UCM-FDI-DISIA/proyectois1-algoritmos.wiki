@@ -1,8 +1,8 @@
-# 4. Ordenar una expansión territorial
+# 8. Ordenar una expansión territorial
 ## Como jugador, quiero enviar una orden para expandir mi territorio tomando tierras adyacentes, para aumentar mis recursos y tropas junto con mi dominio.
 **Criterios de aceptación:**
-* El jugador puede seleccionar un territorio adyacente y adquirirlo.
-* Al ser seleccionado aparecerá una confirmación con el coste del dominio.
+* El jugador puede seleccionar un puente que conecte con un territorio inaccesible.
+* Al ser seleccionado aparecerá una confirmación con el coste del puente.
 * Tras ello, el territorio aparece como conquistado por el jugador y este cambia de color.
 
 ***
