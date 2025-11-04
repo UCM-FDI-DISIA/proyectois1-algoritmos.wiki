@@ -58,5 +58,8 @@
 * [Referencias y recursos](recursosyreferencias.md).
 * [Referencias - diseño](referencias_diseno.md).
 
+### Ayudas
+* [Guía Git](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Gu%C3%ADa-de-actualizaci%C3%B3n-del-repositorio-%E2%80%94-Proyecto-Feudalia-(Windows))
+
 
 ---
