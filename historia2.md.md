@@ -1,4 +1,4 @@
-# 2. Menú de construcción
+# 7. Menú de construcción
 
 ## Como jugador, quiero poder acceder a un menú de construcción para ser capaz de ordenar la construcción de edificios.
 
