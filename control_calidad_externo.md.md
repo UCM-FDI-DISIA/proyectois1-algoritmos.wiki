@@ -9,6 +9,32 @@ Como equipo de control de calidad vamos a definir unos criterios fijos y claros 
 ---
 
 ## 2. Criterios para la Gestión de Riesgos
+# Criterios para la RTF — Gestión de Riesgos del Proyecto
+
+Estos criterios se aplican a la documentación y procesos asociados con la identificación, análisis, planificación y control de riesgos del proyecto, desde su inicio hasta su cierre.
+
+**Integridad del contenido**
+- El plan de gestión de riesgos incluye todos los apartados requeridos: contexto, metodología, roles, herramientas, identificación, análisis, planificación de respuesta, monitoreo y control.  
+- Se identifican todos los riesgos relevantes para el alcance, cronograma, costo, calidad y recursos del proyecto.  
+- Cada riesgo cuenta con una descripción clara, causas, consecuencias y categoría asignada.
+
+**Metodología y coherencia**
+- Se especifica la metodología empleada para la gestión de riesgos.  
+- La matriz de probabilidad e impacto está claramente definida y es coherente con la metodología adoptada.  
+- Los criterios de priorización de riesgos están claramente explicados y aplicados de forma consistente.
+
+**Trazabilidad**
+- Cada riesgo identificado tiene un responsable asignado y un seguimiento documentado.  
+- Existe trazabilidad entre los riesgos, las acciones de mitigación y los entregables o fases del proyecto afectados.
+
+**Plan de respuesta**
+- Se definen acciones concretas de mitigación, contingencia y monitoreo para los riesgos más críticos.  
+- Los planes de respuesta son realistas, medibles y asignables.  
+- Se incluye un mecanismo formal para actualizar los riesgos durante el ciclo de vida del proyecto.
+
+**Control y comunicación**
+- Se establecen frecuencias de revisión de riesgos y responsables del seguimiento.  
+- Se evidencia la retroalimentación y cierre de los riesgos que ya han sido tratados.
 
 ---
 
