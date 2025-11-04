@@ -1,4 +1,4 @@
-# 3. Ranking de progreso (Paul)
+# 2. Ranking de progreso (Paul)
 
 ## Como jugador principiante, quiero ver un ranking que muestre mi progreso frente a otros jugadores para medir mi evolución, mantenerme motivado y compartir mis avances con mis hijos. 
 
