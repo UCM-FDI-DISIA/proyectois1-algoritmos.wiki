@@ -1,4 +1,4 @@
-# Cuartel y reclutamiento de soldados
+# 6. Cuartel y reclutamiento de soldados
 
 ## Como jugadora, quiero construir un cuartel y poder reclutar soldados desde él, para aumentar mi ejército utilizando los recursos y la población que tengo disponibles.
 
