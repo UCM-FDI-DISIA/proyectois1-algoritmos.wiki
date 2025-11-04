@@ -6,6 +6,7 @@
 
 <details>
 <summary><strong>📘 Documentación</strong></summary>
+<br>
 
 * [Documento de Especificación de Requisitos](especificacionIEEE830.md)
     * [Sección 1: Introducción](IEEE830intro.md)
@@ -19,6 +20,7 @@
 
 <details>
 <summary><strong>🎨 Diseño gráfico</strong></summary>
+<br>
 
 * [Estética y diseño](estetica_papel.md)
     * [Interfaz](diseno_interfaz.md)
@@ -32,6 +34,7 @@
 
 <details>
 <summary><strong>🧩 Proceso Scrum</strong></summary>
+<br>
 
 * [Usuarios de _Feudalia_](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario)
     * [Historias de usuario](historiasusuario.md)
@@ -50,6 +53,7 @@
 
 <details>
 <summary><strong>🧪 Control de calidad</strong></summary>
+<br>
 
 * [Gestión de Control de Calidad del Software](gestion_de_control_de_calidad_del_software.md)
     * [X Registro de las Revisiones Técnicas Formales](RTF.md)
@@ -67,6 +71,7 @@
 
 <details>
 <summary><strong>⚠️ Gestión de riesgos</strong></summary>
+<br>
 
 * [Introducción](introduccionRiesgos.md)
 * [Priorización de riesgos del proyecto](priorizacionRiesgos.md)
@@ -80,6 +85,7 @@
 
 <details>
 <summary><strong>📎 Anexo</strong></summary>
+<br>
 
 * [Documento IEEE830](https://docs.google.com/document/d/1hdwNOZvPmhaxj7iX_lu-zgpNqmKbLNv1iK7gSXKCvug/edit?tab=t.0#heading=h.u2atzjnlxad) (previo al Sprint 1)
 * [Referencias y recursos](recursosyreferencias.md)
@@ -91,6 +97,7 @@
 
 <details>
 <summary><strong>🛠️ Ayudas</strong></summary>
+<br>
 
 * [Guía Git](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Gu%C3%ADa-de-actualizaci%C3%B3n-del-repositorio-%E2%80%94-Proyecto-Feudalia-(Windows))
 
