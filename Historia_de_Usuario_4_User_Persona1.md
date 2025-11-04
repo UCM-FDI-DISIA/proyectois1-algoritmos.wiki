@@ -1,4 +1,4 @@
-# 4. Zonas diferenciadas en el mapa (Laura)
+# 5. Zonas diferenciadas en el mapa (Laura)
 
 ## Como jugadora estratégica, quiero que el mapa refleje claramente las áreas de combate y recursos, de modo que pueda distinguir visualmente cada zona para así tomar decisiones rápidas y seguras con facilidad. 
 
