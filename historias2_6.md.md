@@ -1,6 +1,6 @@
 #  Asignar trabajadores a tareas de recolección
 
-## Como jugador, quiero asignar aldeanos a tareas de recolección, para automatizar la obtención de recursos con animaciones visibles.
+## 7. Como jugador, quiero asignar aldeanos a tareas de recolección, para automatizar la obtención de recursos con animaciones visibles.
 
 **Criterios de aceptación:**
 * El jugador puede seleccionar cuántos trabajadores asignar.
