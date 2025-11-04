@@ -1,4 +1,4 @@
-# 7. Árbol de investigaciones en la capital
+# 3. Árbol de investigaciones en la capital
 ## Como jugador competitivo, quiero mejorar y hacer más eficientes las acciones que realizo, para fortalecer mi ejército, edificios y recolección.
 
 **Criterios de aceptación:**
