@@ -13,6 +13,7 @@ En suma, el SQAP busca:
 
 ## 2. Documentos de Referencia
 (Falta añadir enlaces y escribir alguno de los documentos. Poner en formato de tabla con ID de documento)
+
 | **ID de Documento** | **Título**                                 | **Descripción / Propósito**                                                                                              | **Vínculo al Documento Wiki** |
 |----------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|-------------------------------|
 | **REQ-001**          | Descripción General del Proyecto           | Define el propósito, género *(RTS / Gestión / Rol)*, público objetivo y funciones principales *(Vista de ciudad, Multijugador, Combate centralizado)*. | [Ver Documento](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/IEEE830descrip.md#2-descripci%C3%B3n-general) |
@@ -100,24 +101,23 @@ Gran parte del trabajo de los primeros sprints se dedica a llegar al Producto M�
 | ID     | Descripción                                               |
 |--------|-----------------------------------------------------------|
 | MVP-01 | Login funcional con usuario/contraseña únicos             |
-| MVP-02 | Recolección básica de recursos (jugador + aldeanos)      |
-| MVP-03 | Construcción de casas |
-| MVP-04 | Combate automático simple entre dos jugadores             |
+| MVP-02 | Recolección básica de recursos (jugador)      |
+| MVP-03 | Construcción de casas y HUD |
+| MVP-04 | Combate automático simple entre dos jugadores, juego multijugador             |
 | MVP-05 | Victoria por eliminación del adversario                  |
 
 ### Criterios de Validación
 - Funcionalidad completa y estable.
 - Pruebas funcionales y de regresión superadas (apartado anterior).
 - Código aprobado por revisión cruzada.
-- Aprobación del QA Lead y Scrum Master.
 
 ### Resultado Final
 El MVP se considerará aprobado cuando todos los ítems estén validados en una versión jugable íntegra.
 
 ### 7.3. Entorno de Prueba
 * Motor: Godot 4.5 (Mono/C#).
-* Sistemas Operativos: Windows 10+.
-* Resolución Base de Desarrollo: 1920 x 1080.
+* Sistemas Operativos: Windows 10+, Ubuntu 24.04.3 LTS.
+* Resolución Base de Desarrollo: 1152 x 648 (Base de Godot).
 * Hardware Mínimo: Definido en el SRS.
 
 ## 8. Reporte de Problemas y Acción Correctiva
@@ -145,7 +145,7 @@ Todos los recursos multimedia y activos del proyecto (código fuente, sprites, m
 ### 10.1. Estándares de Formato
 * Imágenes/Sprites: .png (con transparencia donde sea necesario).
 * Audio (Música/SFX): .ogg (optimizado para tamaño y rendimiento).
-* Fuentes de Código: .cs (C#).
+* Fuentes de Código: .cs (C#) / .gd (GDScript).
 * [Enlazado de Recursos](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Enlazado-de-recursos)
 
 ## 11. Control de Proveedores
