@@ -9,6 +9,5 @@
 
      *  Ver el coste de reclutar un nuevo soldado (materiales y población).
      *  Comprar nuevos soldados (de un tipo básico por ahora).
-* El número total de soldados disponibles debe actualizarse al reclutar.
 * El reclutamiento solo se realiza desde el cuartel y no desde otros menús.
 * Si no hay recursos suficientes, no se debe permitir la suma de tropas.
