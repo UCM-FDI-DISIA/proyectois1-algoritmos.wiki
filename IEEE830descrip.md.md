@@ -14,8 +14,7 @@ Feudalia se plantea como un videojuego de desarrollo independiente con todo su c
 
 - **Vista de ciudad:** El jugador puede construir y mejorar su aldea, asignar recursos, gestionar directamente su asentamiento o mecanizar el mantenimiento de este.
 - **Juego multijugador:** Los jugadores pueden conectarse y emparejar con otros jugadores, entrando en un mundo cuadrado dividido en secciones, con un terreno circular en el centro dedicado a la batalla. 
-- **Combate :** Existirá en todo momento un área central compartida en la que transcurrirá todo el combate del juego, en un estilo ataque/defensa de murallas.
-
+- **Combate :** Existirá en todo momento un área central compartida en la que transcurrirá todo el combate del juego.
 ## 2.3. Características de los usuarios
 
 El usuario no necesitará de una gran experiencia previa en juegos RTS gracias a la simplicidad e intuitividad del producto. Dependerá únicamente de la experiencia técnica con conexión a juegos online y nociones básicas sobre gestión de recursos.
