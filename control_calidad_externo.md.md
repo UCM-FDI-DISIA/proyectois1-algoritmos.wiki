@@ -42,38 +42,43 @@ Estos criterios se aplican a la documentación y procesos asociados con la ident
 
 ### 3.1. Criterios para el Sprint Planning
 
-* Incluye:
-    * Qué aspectos se van a abordar del Product Backlog.
-    * Incremento de producto.
-    * Capacidad proyectada del Equipo de Desarrollo para el Sprint.
-    * Rendimiento pasado del Equipo de Desarrollo.
-* ¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?
-* ¿Cómo se conseguirá hacer el trabajo necesario para entregar el Incremento? 
-* Objetivo del Sprint (Sprint Goal).
- 
+* Sprint Goal claramente formulado (1 o 2 frases medibles y relevantes).
+     * El Sprint Goal tiene relación directa con la estrategia y el Product Backlog.
+* Ítems seleccionados del Product Backlog con criterios de aceptación.
+* Estimaciones.
+     * Capacidad del equipo (días disponibles, ausencias, velocidad promedio).
+* Plan tentativo de trabajo (cómo lograrán el Sprint Goal).
+* Riesgos o impedimentos previsibles.
+* Criterio de aceptación común o Definition of Done vigente.
+* Se evidencian ajustes derivados de retrospectivas anteriores.
+
 ### 3.2. Criterios para el Sprint Retrospective
 
-* Análisis del equipo:
-     * ¿Cómo fue el último Sprint en cuanto a.... 
-            * ...personas y relaciones?
-            * ...procesos y herramientas?
-     * ¿Qué ha salido bien? 
-            * ¿Cómo se puede mantener?
-     * ¿Qué ha salido mal? 
-            * ¿Cómo se puede cambiar/evitar?
-* Cómo mejorar en el siguiente Sprint.
+* Método de retrospectiva usado (por ejemplo: Start doing, keep doing, stop doing, more of, less of).
+* Observaciones detectadas en:
+     * Qué salió bien.
+     * Qué no salió tan bien.
+     * Qué se puede mejorar o mantener.
+* Acciones de mejora concretas definidas (quién, qué, cuándo).
+* Seguimiento a acciones del sprint anterior: estado actualizado.
+* Se evidencia reflexión del equipo, no es una lista de quejas y avances.
+     * Foco en procesos y colaboración.
+     * ¿Cómo fue el último Sprint en cuanto a personas y relaciones?
+     * ¿Cómo fue el último Sprint en cuanto a procesos y herramientas?
+* Las acciones son específicas, medibles y factibles.
+
 
 ### 3.3. Criterios para el Sprint Review
 
-* Facilita la retroalimentación de información.
-* Explica cómo se ha revisado el Product Backlog para definir los elementos del siguiente Sprint.
-* Distingue qué elementos del Product Backlog se han “Terminado” y cuales no.
-* Discute:
-     * Qué avances se hicieron durante el Sprint.
+* Análisis del Sprint completado.
+     * Qué historias o ítems del Product Backlog se completaron (marcar Done según la Definition of Done).
+     * Qué ítems quedaron incompletos y por qué.
      * Qué problemas aparecieron.
-     * Cómo fueron resueltos esos problemas
-* Se proyectan objetivos de cara al siguiente Sprint en base a la Retrospectiva.
-* Se revisa:
-     * La cronología.
-     * Capacidades potenciales.
-  
+     * Cómo fueron resueltos esos problemas.
+* Demostración o resumen de funcionalidades entregadas.
+     * Retroalimentación recibida, si se ha lanzado un prototipo del proyecto (comentarios, sugerencias, rechazos, ajustes).
+* Medidas o compromisos surgidos para próximos sprints.
+* ¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?
+* ¿Cómo se conseguirá hacer el trabajo necesario para entregar el Incremento? 
+
+ 
