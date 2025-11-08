@@ -104,3 +104,13 @@
 </details>
 
 ---
+
+<details>
+<summary><strong>Pagina Itchio</strong></summary>
+<br>
+
+* [Enlace a la pagina](https://andy-uno.itch.io/feudalia)
+
+</details>
+
+---
