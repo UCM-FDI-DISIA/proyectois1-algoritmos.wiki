@@ -1,6 +1,6 @@
 # Wiki
 
-* [X Home](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki)
+* [JUGAR](https://andy-uno.itch.io/feudalia)
 
 ---
 
@@ -100,16 +100,6 @@
 <br>
 
 * [Guía Git](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Gu%C3%ADa-de-actualizaci%C3%B3n-del-repositorio-%E2%80%94-Proyecto-Feudalia-(Windows))
-
-</details>
-
----
-
-<details>
-<summary><strong>Pagina Itchio</strong></summary>
-<br>
-
-* [Enlace a la pagina](https://andy-uno.itch.io/feudalia)
 
 </details>
 
