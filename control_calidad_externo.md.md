@@ -6,6 +6,53 @@ Como equipo de control de calidad vamos a definir unos criterios fijos y claros 
 
 ## 1. Criterios para las Historias de Usuario
 
+Estos criterios se aplican a la redacción, validación y mantenimiento de las Historias de Usuario (HU) dentro del marco Scrum.  
+Su objetivo es asegurar que las HU sean claras, independientes, trazables y realmente representen necesidades del usuario final.
+
+---
+
+### **1.1. Claridad y formato**
+
+* Cada Historia de Usuario sigue el formato estándar:  
+  **“Como [tipo de usuario], quiero [funcionalidad o acción] para [beneficio o propósito].”**
+* La historia expresa un **deseo o necesidad del usuario**, **no una tarea técnica ni un objetivo del desarrollador**.  
+  * Incorrecto: “Optimizar el rendimiento del sistema.”  
+  * Correcto: “Como usuario frecuente, quiero que la aplicación cargue en menos de 2 segundos para poder usarla sin esperas.”
+* El lenguaje es claro, sin tecnicismos innecesarios ni ambigüedades.  
+* Cada historia tiene un **título breve, representativo y único**.
+
+---
+
+### **1.2. Independencia y unicidad**
+
+* Cada HU debe ser **independiente**, es decir, su desarrollo, validación y entrega no dependen de otras historias.  
+* No se agrupan varias funcionalidades o casos en una sola HU.  
+  * Incorrecto: “Como usuario, quiero registrarme y recuperar mi contraseña.”  
+  * Correcto:
+    * HU1: “Como usuario nuevo, quiero poder registrarme…”  
+    * HU2: “Como usuario registrado, quiero poder recuperar mi contraseña…”
+* No existen duplicidades entre historias del mismo backlog.
+
+---
+
+### **1.3. Enfoque en el usuario**
+
+* Toda HU tiene **un usuario claramente identificado** (rol, perfil o tipo de cliente).  
+* El beneficio descrito responde a una necesidad **real del usuario**, no a una optimización interna, tarea técnica o requisito del equipo de desarrollo.  
+* Se evita usar “el sistema” o “la aplicación” como sujeto.  
+  * Incorrecto: “El sistema debe guardar los datos.”  
+  * Correcto: “Como usuario, quiero que mis datos se guarden automáticamente para no perder mi progreso.”
+
+---
+
+### **1.4. Criterios de aceptación**
+
+* Cada HU incluye **criterios de aceptación claros, medibles y verificables**, redactados en lenguaje funcional.  
+* Los criterios definen **qué se considera hecho (Definition of Done)** para esa historia.  
+* Los criterios se pueden validar mediante pruebas o demostraciones.  
+  * Ejemplo:  
+    * “El usuario recibe un correo de confirmación tras registrarse.”  
+    * “La contraseña debe tener al menos 8 caracteres.”
 ---
 
 ## 2. Criterios para la Gestión de Riesgos
