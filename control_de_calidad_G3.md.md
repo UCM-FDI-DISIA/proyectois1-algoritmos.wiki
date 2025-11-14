@@ -87,3 +87,85 @@ Otros aspectos que podría ser interesante abordar en una Retrospectiva son: la 
 
 ## 2. RTF - Planning
 
+### Revisión General
+
+El Sprint Planning presentado contiene una descripción detallada de objetivos y tareas técnicas relevantes. No obstante, se identifican múltiples aspectos que requieren ajustes o mejoras formales para alinearse con las buenas prácticas de planificación ágil y con los criterios definidos para IS1. A continuación, se revisan punto por punto los criterios establecidos.
+
+---
+
+### Evaluación por Criterios (siguiendo los citados al principio del documento).
+
+#### Sprint Goal
+
+**Estado: NO Adecuado**
+
+- **Observación:** Aunque se expresan los objetivos del sprint, no se formulan como un *Sprint Goal* claro y conciso en una o dos frases. 
+- **Recomendación:** Reformular el Sprint Goal como una frase concisa y específica, por
+
+---
+
+#### Relación con la Estrategia y el Product Backlog
+
+**Estado: Adecuado**
+
+- **Observación:** Las tareas propuestas corresponden con una evolución clara del sistema y son coherentes con los objetivos globales del proyecto.
+
+---
+
+#### Estimaciones
+
+**Estado: Ausente**
+
+- **Observación:** No se presentan estimaciones de esfuerzo (ni en horas, ni en puntos de historia).
+- **Recomendación:** Incluir una tabla o lista con estimaciones por tarea para facilitar el seguimiento y control del sprint, junto con la estimación inicial de tareas en el sprint backlog.
+
+---
+
+#### Capacidad del Equipo
+
+**Estado: Ausente**
+
+- **Observación:** No se especifica la capacidad de trabajo del equipo.
+- **Recomendación:** Añadir un resumen de la capacidad y velocidad estimada con base en sprints anteriores y horarios de los desarrolladores previstos para el sprint.
+
+---
+
+#### Plan Tentativo de Trabajo
+
+**Estado: Parcialmente Adecuado**
+
+- **Observación:** Las tareas están ordenadas temáticamente, pero no se explica cómo se distribuirán ni cuál será su secuencia lógica o dependencia.
+- **Recomendación:** Dedicar un apartado incluyendo esta información.
+
+---
+
+#### Riesgos o Impedimentos Previsibles
+
+**Estado: No Adecuado**
+
+- **Observación:** No se mencionan riesgos técnicos, de integración o de alcance, pese a que se abordan funciones complejas como el multijugador en tiempo real.
+- **Recomendación:** Incluir al menos los riesgos identificados más importantes según la valoración en la gestión de riesgos del proyecto, citando su plan de mitigación.
+
+---
+
+#### Criterio de Aceptación Común / Definition of Done
+
+**Estado: Ausente**
+
+- **Observación:** No se referencia una DoD común explícita.
+- **Recomendación:** Citar directamente los puntos de la Definition of Done acordada para este proyecto.
+
+---
+
+#### Ajustes Derivados de Retrospectivas Anteriores
+
+**Estado: Ausente**
+
+- **Observación:** No se hace referencia a problemas o aprendizajes de sprints anteriores.
+- **Recomendación:** Incluir una sección breve al final con ajustes de planificación derivados de retrospectivas previas.
+
+---
+
+### Conclusión
+
+El Sprint Planning III cubre una gran cantidad de trabajo y muestra una intención clara de avance, sin embargo, requiere mejoras sustanciales para considerarse formalmente correcto según los criterios establecidos previamente. 
