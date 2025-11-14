@@ -85,15 +85,21 @@ Otros aspectos que podría ser interesante abordar en una Retrospectiva son: la 
 
 ---
 
-## 2. RTF - Planning
+## 3. RTF - Planning
 
-### Revisión General
+**Fecha:** 14/11/2025
+
+**Base de Criterios:** [Criterios para la RTF](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/control_calidad_externo.md#32-criterios-para-el-sprint-retrospective)
+
+***
+
+### 3.1 Revisión General
 
 El Sprint Planning presentado contiene una descripción detallada de objetivos y tareas técnicas relevantes. No obstante, se identifican múltiples aspectos que requieren ajustes o mejoras formales para alinearse con las buenas prácticas de planificación ágil y con los criterios definidos para IS1. A continuación, se revisan punto por punto los criterios establecidos.
 
 ---
 
-### Evaluación por Criterios (siguiendo los citados al principio del documento).
+### 3.2 Evaluación por Criterios (siguiendo los citados al principio del documento).
 
 #### Sprint Goal
 
@@ -166,6 +172,6 @@ El Sprint Planning presentado contiene una descripción detallada de objetivos y
 
 ---
 
-### Conclusión
+### 3.3 Conclusión
 
 El Sprint Planning III cubre una gran cantidad de trabajo y muestra una intención clara de avance, sin embargo, requiere mejoras sustanciales para considerarse formalmente correcto según los criterios establecidos previamente. 
