@@ -2,74 +2,66 @@
 Veneris: https://github.com/UCM-FDI-DISIA/proyectois1-fiesta-cumple
 
 **Aviso inicial:**  
-Este documento constituye una revisión técnica formal centrada en las historias de usuario desarrolladas por el grupo **Veneris** para su aplicación. La revisión se realiza siguiendo los criterios de control de calidad establecidos en la wiki de nuestro repositorio de GitHub, donde este documento en formato RTF será subido para su registro.
+Este documento es una revisión técnica de las historias de usuario del grupo **Veneris**. Se hace siguiendo los [criterios de control de calidad](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o) que tenemos en la wiki de nuestro GitHub.
 
 ---
 
-## 1. Consideraciones Generales sobre la Organización de las Historias de Usuario
+## 1. Sobre la organización general de las historias
 
-Lo primero que debe señalarse es que las historias de usuario no se encuentran recogidas en un documento conjunto ni en un formato unificado accesible fuera del tablero Kanban del backlog.  
-Para una correcta gestión, coherencia y trazabilidad, se recomienda disponer de un documento independiente o una ubicación clara donde puedan consultarse todas las historias de usuario con un formato homogéneo.
-
-La ausencia de dicho documento conjunto dificulta tanto la revisión como la validación de su progreso y cumplimiento.
+Ahora mismo no hay un documento único donde aparezcan todas las historias de usuario, y solo se pueden ver desde el Kanban del backlog.  
+Sería mucho más cómodo y claro tenerlas reunidas en un documento o en algún sitio accesible, todas juntas y con el mismo formato. Eso facilita revisarlas, ver su estado y comprobar que cumplen lo que deben.
 
 ---
 
-## 2. Problemas Detectados en la Estructura y Clasificación de las Historias
+## 2. Problemas de formato y mezcla con otras tareas
 
-### 2.1 Mezcla entre Historias de Usuario y Tareas Técnicas  
-En el backlog se observa una mezcla entre historias de usuario y tareas de carácter técnico o de implementación.  
-En algunos casos, no se ha utilizado el formato correspondiente a una historia de usuario, lo cual genera confusión y rompe la coherencia del backlog.
+### 2.1 Historias mezcladas con tareas técnicas  
+En el backlog hay historias de usuario mezcladas con tareas técnicas y otras cosas que no siguen ningún formato de historia.  
+Esto hace difícil distinguir qué es realmente una historia de usuario y qué no. Sería importante mantenerlas separadas o, al menos, etiquetadas correctamente.
 
 ---
 
-## 3. Observaciones sobre la Redacción de las Historias Existentes
+## 3. Comentarios sobre cómo están redactadas
 
-### 3.1 Ausencia de un Usuario Asociado  
-No todas las historias de usuario especifican claramente qué tipo de usuario es el protagonista de la historia, lo cual incumple un requisito básico de este formato.  
-En las historias que sí están bien redactadas y siguen un formato adecuado, el resto de los elementos (descripción, aceptación, coherencia interna) se cumplen correctamente.
+### 3.1 Falta de un usuario definido en varias historias  
+No todas las historias dicen claramente qué tipo de usuario está pidiendo la funcionalidad, y eso es necesario para este tipo de formato.  
 
-### 3.2 Historias Mal Redactadas: Descripción desde el Punto de Vista del Desarrollo  
-Un ejemplo de historia problemática es la siguiente:
+### 3.2 Historias que no están escritas desde el punto de vista del usuario  
+Un ejemplo claro es este:
 
 **Ejemplo:**  
 “Como usuario, quiero invitar a la gente para jugar juntos.”  
 Issue #21
 
-Descripción incluida:  
-> Implementar un método que permita a los usuarios invitar a otros jugadores a participar en partidas conjuntas. La invitación se podría realizar desde el perfil del usuario.
+La descripción que acompaña la historia dice:  
+> Implementar un método que permita a los usuarios invitar a otros jugadores…
 
-Este tipo de descripción no está redactada desde la perspectiva del usuario, sino que explica directamente qué debe implementar el equipo de desarrollo. Esto no se ajusta al formato adecuado de una historia de usuario, que debe describir únicamente la necesidad del usuario y su motivación, nunca la solución técnica.
+Aquí ya se está hablando en términos de implementación, no de la necesidad del usuario.  
+Una historia de usuario nunca debería describir “qué hay que programar”, sino “qué necesita el usuario y por qué”.
 
 ---
 
-## 4. Ejemplo de Historia de Usuario Correctamente Redactada
+## 4. Un ejemplo de historia bien hecha
 
-A continuación se muestra una historia bien construida por parte del grupo:
+Este sí está correctamente escrito:
 
-**Ejemplo correcto:**  
+**Ejemplo:**  
 “Como usuario nuevo, quiero crear un perfil para controlar todos mis datos tales como foto, nombre, hábitos o intereses.”  
 Issue #3
 
-Descripción incluida:  
-> Cada usuario podrá crear su perfil público en el que podrá describir su personalidad, hábitos, gustos e intereses románticos, además de incluir una foto suya.
-
-Esta historia cumple correctamente con:  
-- Punto de vista del usuario.  
-- Motivación clara.  
-- Descripción coherente y centrada en necesidades, no en implementación.  
-- Criterios de aceptación completos y relevantes.
+La descripción está bien enfocada porque explica la necesidad del usuario y no explica cómo se va a implementar.  
+Además, tiene criterios de aceptación completos y coherentes.
 
 ---
 
-## 5. Conclusión
+## 5. Resumen
 
-En resumen, las principales mejoras necesarias son:
+En general, lo que habría que mejorar es:
 
-- Reunir todas las historias de usuario en un único documento o espacio accesible, manteniendo uniformidad de formato.  
-- Evitar mezclar historias de usuario con tareas técnicas o de implementación.  
-- Asegurar que cada historia esté redactada desde el punto de vista del usuario.  
-- Asignar un tipo de usuario específico en todas las historias.  
-- Mantener criterios de aceptación claros y orientados al comportamiento esperado, no a la implementación.
+- Crear un documento o espacio donde estén todas las historias de usuario juntas y con el mismo formato.  
+- Evitar mezclar historias de usuario con tareas técnicas.  
+- Escribir siempre desde el punto de vista del usuario.  
+- Asegurar que cada historia indique claramente qué usuario la solicita.  
+- Mantener criterios de aceptación bien definidos y centrados en lo que el usuario espera.
 
-Una mayor cohesión y un formato uniforme facilitarán el control de calidad, la planificación y el trabajo conjunto dentro del proyecto.
+Con estos ajustes, las historias quedarían más claras, más coherentes y mucho más fáciles de revisar y seguir durante el desarrollo.
