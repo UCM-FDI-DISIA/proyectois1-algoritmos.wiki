@@ -56,7 +56,6 @@ Su objetivo es asegurar que las HU sean claras, independientes, trazables y real
 ---
 
 ## 2. Criterios para la Gestión de Riesgos
-# Criterios para la RTF — Gestión de Riesgos del Proyecto
 
 Estos criterios se aplican a la documentación y procesos asociados con la identificación, análisis, planificación y control de riesgos del proyecto, desde su inicio hasta su cierre.
 
