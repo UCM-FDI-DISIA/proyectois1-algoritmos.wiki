@@ -4,6 +4,8 @@
 
 **Repositorio:** [Enlace](https://github.com/UCM-FDI-DISIA/proyectois1-thatwasepic)
 
+**Revisores:** David Morales Bravo, Inés Pérez Herrera y Carla Tomás Aguilar
+
 <br>
 
 ---
@@ -11,8 +13,6 @@
 ## 1. RTF - Retrospectiva
 
 **Fecha:** 14/11/2025
-
-**Revisora:** Inés Pérez Herrera
 
 **Base de Criterios:** [Criterios para la RTF](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/control_calidad_externo.md#32-criterios-para-el-sprint-retrospective)
 
