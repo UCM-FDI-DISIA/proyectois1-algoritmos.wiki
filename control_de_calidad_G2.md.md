@@ -65,6 +65,7 @@ Crear en la Wiki perfiles coherentes, como:
 - Usuario competitivo
 - Usuario novato
 - Usuario experto
+
 Cada historia debería asignar uno explícitamente.
 
 ## 3. Añadir criterios de aceptación claros y verificables a todas las historias
