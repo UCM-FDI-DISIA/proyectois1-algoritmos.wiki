@@ -19,6 +19,9 @@ Sería mucho más cómodo y claro tenerlas reunidas en un documento o en algún 
 En el backlog hay historias de usuario mezcladas con tareas técnicas y otras cosas que no siguen ningún formato de historia.  
 Esto hace difícil distinguir qué es realmente una historia de usuario y qué no. Sería importante mantenerlas separadas o, al menos, etiquetadas correctamente.
 
+### 2.2 Duplicidades y falta de información en algunas historias  
+Las issues **#52** y **#5** parecen prácticamente la misma historia. Además, la issue **#5** no tiene descripción, lo que complica saber qué se pretendía exactamente o si realmente es un duplicado.  
+Sería conveniente revisarlas, decidir si deben fusionarse o eliminar duplicados y completar la información que falta.
 
 ---
 
