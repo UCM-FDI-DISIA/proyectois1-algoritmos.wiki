@@ -48,3 +48,12 @@ No obstante, el informe presenta varias deficiencias estructurales y el enfoque 
 | **Control y Comunicación** | | | |
 | Frecuencias de revisión y responsables. | _**ADHERENCIA TOTAL**_. Frecuencias y roles bien definidos. | Ninguna. | — |
 | Retroalimentación y cierre de riesgos. | _**ADHERENCIA TOTAL**_. El proceso de cierre está definido. | No hay evidencia histórica (normal en un plan). | — |
+
+### 3. Matriz de Riesgos Mejorada (Propuesta de Trazabilidad)
+| Categoría    | Riesgo                                                                 | Probabilidad | Severidad | Nivel        | Responsable del Riesgo | Entregable Afectado                  |
+|--------------|-------------------------------------------------------------------------|--------------|-----------|--------------|--------------------------|--------------------------------------|
+| Técnico      | El sistema no detecta palabras inválidas y permite jugadas incorrectas. | Ocasional    | Serio     | Medio        | Asignar Rol/Nombre      | Módulo de Validación de Palabras     |
+| Técnico      | Error en el cálculo de puntuación total, afectando el resultado final. | Ocasional    | Serio     | Medio        | Asignar Rol/Nombre      | Módulo de Puntuación                 |
+| Técnico      | Fallo al actualizar el tablero en tiempo real, provocando inconsistencias entre jugadores. | Probable | Crítico | Intolerable | Asignar Rol/Nombre | Sprint 2 – Sincronización / Comunicación Usuario-Servidor |
+| Técnico      | Pérdida de progreso al no guardar correctamente el estado de la partida. | Ocasional | Crítico | Alto | Asignar Rol/Nombre | Persistencia de Datos / Sistema de Guardado |
+| Técnico      | Error en la selección de jugadores (por entradas inválidas), impidiendo iniciar la partida. | Remoto | Menor | Tolerable | Asignar Rol/Nombre | Pantalla de Selección de Jugadores                                                                     |
