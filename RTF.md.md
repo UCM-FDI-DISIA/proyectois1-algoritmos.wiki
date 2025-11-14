@@ -4,6 +4,48 @@
 
 ## Feedback de la gestión de Riesgos
 
+### Plan de Acciones Correctivas y Actualización del Registro de Riesgos
+
+* **Origen:** Informe de Trazabilidad y Retroalimentación (RTF)
+* **Revisor(es):** Equipo de LogBait
+* **Fecha:** 14/11/2025
+* **Resultado del RTF:** ✅ Aceptado con modificaciones
+* **Objetivo:** Integrar las 5 Acciones Correctivas recomendadas en el Registro de Riesgos (Modelo R-S-G) para fortalecer la Trazabilidad y el Control, asegurando la calidad del proceso según la metodología Boehm.
+
+***
+
+#### 1. Plan de Acción Inmediato 
+Nuestro equipo debe ejecutar estas tareas de alta prioridad para formalizar la gestión de riesgos:
+| Acción Correctiva RTF                                      | Tarea Concreta del Equipo                                                                                                  | Rol Responsable               | Artefacto Afectado              |
+|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-------------------------------|----------------------------------|
+| Asignar responsables de control por cada riesgo.           | Crear una columna "Risk Owner" en el Registro de Riesgos y asignar a un miembro del equipo para cada uno de los 7 riesgos. | Líder Técnico / Scrum Master | Registro de Riesgos             |
+| Definir indicadores cuantitativos de supervisión.          | Por cada riesgo, definir al menos una métrica clara y medible (Ej: "Cobertura de pruebas unitarias", "Tasa de Bug Fix", "Desviación del Estimado"). | Equipo de Desarrollo / QA    | Registro de Riesgos             |
+| Vincular los riesgos con tareas del backlog.               | Etiquetar las Historias de Usuario (HU) o Tareas del Sprint Backlog con el ID de Riesgo (Ej: R03-Descoordinación).        | Product Owner / Scrum Master | Backlog del Producto/Sprint     |
+| Incluir una matriz de reevaluación de riesgos por sprint.  | Crear una sección formal para actualizar el estado, PxI y acciones en cada cierre de Sprint.                               | Scrum Master                  | Registro de Riesgos             |
+| Actualizar el plan de riesgos al cierre de cada sprint.    | Incorporar esta actividad obligatoria a la Definición de Terminado del Sprint.                                             | Todo el Equipo               | Tras hacer el review y retrospective de cada Sprint              |
+
+#### 2. Estructura del Documento de Riesgos Revisado (Registro de Riesgos)
+
+El documento debe ser actualizado para incluir las nuevas columnas y secciones que resuelven los problemas de trazabilidad y métricas.
+
+##### 2.1. Matriz de Identificación y Trazabilidad
+Se debe modificar la matriz de riesgos para incluir las columnas críticas:
+| ID Riesgo | Categoría     | Riesgo                        | Prob. | Sev.     | Nivel        | Risk Owner (NUEVO)    | Métricas de Control (NUEVO)                                   | HU/Tareas Afectadas (NUEVO)                                   |
+|-----------|---------------|-------------------------------|-------|----------|--------------|------------------------|----------------------------------------------------------------|----------------------------------------------------------------|
+| R01       | Técnico       | Fallo en la lógica de combate. | Alto  | Crítico  | Intolerable  | Juan (Dev. Backend)    | Tasa de incidentes / Cobertura de tests unitarios (90%)       | HU-005: Sistema de combate, Tarea: Code Review.               |
+| R02       | Organizativo  | Descoordinación de integración. | Medio | Serio    | Medio        | María (Scrum Master)   | Tasa de deuda técnica / Retraso promedio en integración.      | Tarea: Integración Continua, HU-010: Chat.                    |
+| ...       | ...           | ...                           | ...   | ...      | ...          | ...                    | ...                                                            | ...                                                            |
+
+##### 2.2. Nuevo Apartado: Matriz de Reevaluación Continua por Sprint (Issue tracker)
+Esta sección es crucial para el proceso de Supervisión y Actualización por sprint sugeridos en el RTF.
+
+| Sprint   | Fecha de Revisión | Riesgo ID | Estado Anterior | Estado Actual (PxI) | Evolución                               | Acción Tomada                                        | Resultado                              |
+|----------|--------------------|-----------|------------------|----------------------|-------------------------------------------|------------------------------------------------------|-----------------------------------------|
+| SPRINT 1 | 2025-11-28         | R01       | Intolerable      | Alto                 | Reducción de PxI (Prevención efectiva)    | Aumentada la cobertura de pruebas unitarias al 85%.  | Riesgo contenido. Requiere más supervisión. |
+| SPRINT 1 | 2025-11-28         | R04       | Medio            | Cerrado              | Ya no aplica                              | Se completó la tarea de uso de frameworks stables.   | Riesgo cerrado.                         |
+
+> **Nota Importante:** El Plan de Riesgos pasa de ser un documento estático a un Registro de Riesgos vivo que se revisa y actualiza obligatoriamente en la reunión de Retrospectiva de cada Sprint.
+
 ## Feedback del proceso SCRUM
 
 ### Retrospective
