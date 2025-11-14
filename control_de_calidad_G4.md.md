@@ -54,6 +54,21 @@ No obstante, el informe presenta varias deficiencias estructurales y el enfoque 
 |--------------|-------------------------------------------------------------------------|--------------|-----------|--------------|--------------------------|--------------------------------------|
 | Técnico      | El sistema no detecta palabras inválidas y permite jugadas incorrectas. | Ocasional    | Serio     | Medio        | Asignar Rol/Nombre      | Módulo de Validación de Palabras     |
 | Técnico      | Error en el cálculo de puntuación total, afectando el resultado final. | Ocasional    | Serio     | Medio        | Asignar Rol/Nombre      | Módulo de Puntuación                 |
-| Técnico      | Fallo al actualizar el tablero en tiempo real, provocando inconsistencias entre jugadores. | Probable | Crítico | Intolerable | Asignar Rol/Nombre | Sprint 2 – Sincronización / Comunicación Usuario-Servidor |
+| Técnico      | Fallo al actualizar el tablero en tiempo real, provocando inconsistencias entre jugadores. | Probable | Crítico | Intolerable | Asignar Rol/Nombre | Sprint 2 – Sincronización / Comunicación Cliente-Servidor |
 | Técnico      | Pérdida de progreso al no guardar correctamente el estado de la partida. | Ocasional | Crítico | Alto | Asignar Rol/Nombre | Persistencia de Datos / Sistema de Guardado |
-| Técnico      | Error en la selección de jugadores (por entradas inválidas), impidiendo iniciar la partida. | Remoto | Menor | Tolerable | Asignar Rol/Nombre | Pantalla de Selección de Jugadores                                                                     |
+| Técnico      | Error en la selección de jugadores (por entradas inválidas), impidiendo iniciar la partida. | Remoto | Menor | Tolerable | Asignar Rol/Nombre | Pantalla de Selección de Jugadores   |
+| …            | …                                                                       | …            | …         | …            | …                        | …                                    |
+
+### 4. Conclusiones y Acciones Recomendadas
+
+Las principales acciones correctivas para el Plan de Gestión de Riesgos se centran en: 
+
+1. **Priorización Metodológica**: Dejar la Reducción, Supervisión y Gestión (R-S-G) detalladas solo para los riesgos de nivel Intolerable y Alto. Los riesgos de nivel Medio, Bajo y Tolerable deben tener solo acciones de Supervisión (monitoreo) o se acepta una solución genérica de R-S-G breve. Esto alinea el documento con la aplicación eficiente del Modelo Boehm.
+
+2. **Asignar Responsables**: Modificar la matriz de riesgos para incluir la columna "Responsable del Riesgo" y garantizar que cada riesgo tenga un dueño individual responsable de monitorearlo, reportar su estado y coordinar la respuesta.
+
+3. **Vincular a Entregables**: Incluir una relación entre cada riesgo y el Sprint o Entregable que puede afectar.
+
+4. **Hacer los Planes Medibles**: Reformular las acciones de Reducción y Gestión utilizando objetivos SMART (Específicos, Medibles, Alcanzables, Relevantes, con Límite de Tiempo). Por ejemplo, en lugar de "Revisar reglas...", usar "Revisar la cobertura de reglas de finalización de partida en el Sprint 3".
+
+5. **Explicitar Causas**: Añadir una columna de "Causa" a la tabla, lo cual permite que las acciones de Reducción sean más efectivas al atacar el origen del problema y no solo el síntoma.
