@@ -12,7 +12,7 @@
     * [Sección 1: Introducción](IEEE830intro.md)
     * [Sección 2: Descripción general](IEEE830descrip.md)
     * [Sección 3: Requisitos específicos](IEEE830requis.md)
-    * [TDD - Technical Design Document](documentoTécnico.md)
+* [Documento técnico - TDD](documentoTécnico.md)
 
 </details>
 
@@ -60,8 +60,8 @@
 * [Estándares de diseño](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o)
 * [Estándares PEGI](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/PEGI12)
 * [Metodología de pruebas de Feudalia](pruebas_feudalia.md)
-* [X Control de calidad de otros equipos](control_calidad_externo.md)
-    * [X Feedback para el equipo G2 (Veneris)](control_de_calidad_G2.md)
+* [Control de calidad de otros equipos](control_calidad_externo.md)
+    * [Feedback para el equipo G2 (Veneris)](control_de_calidad_G2.md)
     * [X Feedback para el equipo G3 (LogBait)](control_de_calidad_G3.md)
     * [X Feedback para el equipo G4 (Scrabble)](control_de_calidad_G4.md)
 
