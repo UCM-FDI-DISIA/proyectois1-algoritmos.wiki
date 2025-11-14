@@ -34,7 +34,7 @@ Hay historias que no indican claramente qué usuario está pidiendo la funcional
 Un ejemplo claro es:
 
 **Ejemplo:**  
-“Como usuario 1, quiero chatear con otros usuarios para poder conocernos mejor: Debe haber un sistema de comunicación entre distintos clientes vía chat mediante mensajes de texto con una interfaz para el chat con una persona específica. Dicha opción debe estar bloqueada detrás de un mínimo de puntos que se consiguen al avanzar lo suficiente en los distintos juegos cooperativos.”  
+“Como usuario 1, quiero chatear con otros usuarios para poder conocernos mejor.”  
 Issue #18
 
 La descripción dice:  
