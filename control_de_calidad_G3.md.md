@@ -77,8 +77,48 @@ Otros aspectos que podría ser interesante abordar en una Retrospectiva son: la 
 
 ## 2. RTF - Review
 
+**Fecha:** 15/11/2025
 
+**Base de Criterios:** [Criterios para la RTF](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/control_calidad_externo.md#32-criterios-para-el-sprint-retrospective)
 
+***
+### 3.1 Revisión General
+
+El documento informa y desarrolla de forma muy precisa y bien detallada los avances producidos tras cada sprint, pero desde la perspectiva de Scrum se acerca más a un informe de progreso que a una revisión, dado que falta mencionar y referenciar tanto el backlog como las tareas e historias de usuario que han ido siendo completadas. Haría falta un poco más de feedback. Aun así la calidad de la descripción de la implementación es alta, y muestra un trabajo significativo y progresivo a lo largo de cada sprint.
+
+---
+
+### 3.2 Evaluación por Criterios
+
+#### Análisis del Sprint
+
+Aunque se detalla perfectamente el progreso que ha tenido lugar durante cada sprint, sería necesario relacionarlo con las historias de usuario. Además de mencionar aquello que quedó incompleto, el motivo y otros problemas a los que se haya enfrentado el equipo durante el sprint.
+
+---
+
+#### Demostración o resumen de funcionalidades entregadas.
+
+Dado que recientemente hemos comenzado a compartir los prototipos con los compañeros para recibir feedback y reaccionar a este, no considero que este sea un criterio evaluable por el momento.
+
+---
+
+#### Medidas o compromisos para próximos Sprints.
+
+Se pueden intuir en la narrativa, aunque recomendaría mencionarlo de forma más clara y específica.
+
+---
+
+#### Expectativas y planes para el próximo Sprint.
+
+Una vez revisado el sprint, es recomendable mencionar brevemente como se pretende abarcar el siguiente en base a lo sucedido durante el Sprint revisado. Es bien sabido que tanto la retrospectiva como el planning ya se encargan de esta tarea en detalle. Pero está bien reflejar como la revisión del Sprint da lugar a cierta reflexión.
+
+---
+
+### 3.3 Recomendaciones
+
+Para mejorar la alineación con una Sprint Review, se recomienda añadir en futuras entregas mayor información sobre las historias completadas. Así como de aquellas que no lograron serlo, especificando las causas. Sería bastante valioso reflejar las dificultades a las que el equipo se ha ido enfrentando y reflexionar los cambios que se podrían llevar a cabo para evitarlas en otros Sprints. Incluso se podría comentar si el sprint se ha desarrollado como se esperaba previamente.
+
+Dicho esto, considero muy de valorar la gran explicación y narración del progreso en cada sprint y eso es algo muy bueno a seguir manteniendo. Con eso y estos detallitos ya se acercará mucho más a una revisión característica de un Scrum.
 
 
 <br>
