@@ -3,7 +3,7 @@
 Veneris: [https://github.com/UCM-FDI-DISIA/proyectois1-fiesta-cumple](https://github.com/UCM-FDI-DISIA/proyectois1-fiesta-cumple)
 
 **Aviso inicial:**  
-Esta revisión técnica formal se realiza sobre las Historias de Usuario del grupo **Veneris**, basándome en **nuestros propios estándares de control de calidad**, ya que el grupo no dispone de uno definido. El [estándar](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Est%C3%A1ndares-de-dise%C3%B1o) seguido es el descrito en la wiki del proyecto.
+Esta revisión técnica formal se realiza sobre las Historias de Usuario del grupo **Veneris**, basándome en **nuestros propios estándares de control de calidad**, ya que el grupo no dispone de uno definido. El [estándar](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/control_calidad_externo.md) seguido es el descrito en la wiki del proyecto.
 
 Dicho estándar define cómo deben redactarse, estructurarse y verificarse las Historias de Usuario dentro del proyecto. Entre sus puntos clave destacan:
 
