@@ -11,7 +11,7 @@ Su formato debe ser **uniforme, claro y verificable**, permitiendo una trazabili
 
 ---
 
-## 3.1. Formato general
+### 1.1. Formato general
 
 Cada historia de usuario debe escribirse en un archivo independiente siguiendo la convención:
 
@@ -22,7 +22,7 @@ Cada historia de usuario debe escribirse en un archivo independiente siguiendo l
 
 ---
 
-## 3.2. Criterios de aceptación
+### 1.2. Criterios de aceptación
 
 Cada historia debe incluir una lista de **criterios de aceptación verificables**, descritos en **forma de lista con viñetas**.  
 Estos criterios deben ser **medibles, concretos y observables** dentro del juego.
@@ -37,7 +37,7 @@ Ejemplo:
 
 ---
 
-## 3.3. Recomendaciones de redacción
+### 1.3 Recomendaciones de redacción
 
 - Utilizar un **lenguaje claro y centrado en la experiencia del jugador**.  
 - Evitar términos técnicos o de implementación (por ejemplo, “script”, “variable”, “nodo”).  
@@ -46,7 +46,7 @@ Ejemplo:
 
 ---
 
-## 3.4. Ejemplo completo
+### 1.4. Ejemplo completo
 
     3. Experiencia visual atractiva (Mateo)
     Como usuario interesado en el diseño gráfico,
