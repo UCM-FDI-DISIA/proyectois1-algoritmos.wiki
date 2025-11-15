@@ -196,4 +196,62 @@ Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En
 **Conclusión:** Como se ha expresado en el Sprint Retrospective, el equipo está muy satisfecho con este sprint dado que la organización y priorización de tareas ha sido muy acertada. Nos hemos enfrentado a dificultades las cuales han sido comunicadas y resueltas conjuntamente. Con el resultado de este sprint (a falta del refinamiento de la construcción de la casa) ya estaría completamente implementada la dinámica del juego respectiva al propio territorio.
 
 ---
+
+# 4. Sprint 4.
+
+El objetivo principal de este sprint era implementar las funcionalidades multijugador (simultaneidad y ataque/batalla) y el sistema de registro e inicio de sesión. Además, se dedicó tiempo considerable a pulir tareas pendientes de construcción y a la documentación interna para la gestión de calidad (RTF y Documento Técnico).
+
+En este Sprint, conseguimos completar la mayoría de los incrementos principales y las tareas de gestión interna. Sin embargo, el esfuerzo de adaptar el código ya existente a la función multijugador fue más costoso de lo esperado, y la implementación del login no se completó en su totalidad.
+
+### 4.1 Avances y dificultades encontradas
+
+Sobre la función Multijugador:
+> Avances:
+> * Se completó la investigación de las opciones multijugador, decantándose por Itch.io y el plugin específico de Godot para la red.
+> * Se ha conseguido que dos jugadores se conecten a la misma partida de forma simultánea
+>
+> Problemas y Soluciones:
+> * Alto coste de transcripción: Para usar el plugin, fue necesario cambiar gran parte del código de C# a GDScript. Esta transcripción fue muy costosa en tiempo y no supuso un avance material directo. Al transcribir, se produjeron errores en funcionalidades que antes sí funcionaban. Para resolverlos, el equipo hizo una verificación de funcionalidades post-traducción con objeto de encontrar y refactorizar las funcionalidades rotas, aislando la lógica central en módulos GDScript limpios, recuperando la estabilidad del código base.
+> * Se encontraron pequeños lags en la sincronización de acciones complejas (movimiento de la cámara o del personaje principal) al haber dos jugadores. Esto se abordará con un refinamiento del protocolo de comunicación y una mejora de eficiencia del código en el próximo sprint.
+
+Sobre la Batalla:
+> Avances:
+> * Se diseñó el campo de batalla en una escena separada para mostrar el ejército de ambos jugadores.
+> * Se implementó una lógica de victoria/derrota basada en el cálculo de una media ponderada por jugador tomando el número de soldados y sus respectivos tipos, así como una pantalla win/lose mostrando el resultado final. 
+>
+> Problemas y Soluciones:
+> * Dos miembros del equipo implementaron los timers de batalla con enfoques ligeramente diferentes (uno global, uno de instancia), lo que generó redundancia. En lugar de eliminar la implementación global, se le dio una nueva utilidad para gestionar los estados del juego (recolección, ataque, resolución), asegurando que el trabajo no se perdiera.
+> * El botón de batalla no se hacía visible al entrar el personaje en el área de piedra. Esto se debió a un error de herencias y tipos de nodos (Area2D vs Node2D). Se normalizó la cadena de herencia de los nodos de control y se reconfiguró la señal del Area2D para activar un nodo de tipo CanvasLayer, que garantiza que el botón se muestre correctamente en el viewport.
+> * El personaje podía atravesar el botón de batalla. Se añadió al botón una colisión de modo que, aunque el botón no pudiera ser atravesado, tampoco bloqueara el paso y el área de detección (trigger de visibilidad) siguiera funcionando correctamente.
+> * Inicialmente, el campo de batalla recibía un número aleatorio de soldados en lugar del número real y el posicionamiento era incorrecto. Se implementó una función de serialización que garantiza que el SoldierManager pase el recuento real de tropas antes de cargar la escena de batalla. El posicionamiento se corrigió utilizando spawn points predefinidos vinculados al ID del jugador.
+
+Sobre el Registro de Usuarios e Inicio de Sesión:
+> Avances:
+> *  Se ha rediseñado la pantalla de inicio, alineada con la estética del juego.
+>
+> Problemas y Soluciones:
+> *  El sistema de inicio de sesión no se pudo implementar, ya que el grueso del tiempo se dedicó a resolver la implementación del multijugador (incluyendo la transcripción de código). Se mantiene como deuda técnica y prioridad alta para el Sprint 5.
+
+Sobre las tareas de pulido del Sprint pasado (Construcción de Casas):
+> Avances: 
+> * Se implementó exitosamente la restricción de construcción de casas: el jugador no puede construir en el agua.
+> * El jugador no puede construir en rampas, escaleras, puentes, desniveles, ni encima de una fuente de recurso. El backlog de pulido de construcción ha sido completado al 100%.
+>
+> Problemas y Soluciones:
+> * Implementar la restricción de construcción sobre el agua fue complejo. El subsuelo base del mapa incluía agua, lo que impedía usar la lógica (por grupos) exitosa aplicada a los recursos. Se intentó usar el ID del tile de agua sin éxito. Finalmente, se optó por eliminar el agua del suelo base y se añadió una restricción de construcción basada en los niveles del mapa, lo cual es más robusto y fiable que el tile ID para las zonas de agua.
+
+Sobre Documentación y Gestión Interna:
+> Avances: 
+> * Se definió y documentó el proceso de evaluación de la RTF para los compañeros.
+> * Se redactó un Documento Técnico inicial con el listado de herramientas y tecnologías clave del proyecto.
+> * Se revisaron las colisiones de los 4 cuadrantes del mapa y se aplicó el estándar de modularidad a las nuevas funciones.
+>
+> Problemas y Soluciones:
+> * La organización de las RTF con los compañeros presentó errores en la distribución de secciones y la comunicación fue tardía. Aún no hemos recibido todos nuestros RTFs ni se han podido celebrar reuniones de feedback. Se debe reajustar el protocolo de comunicación y seguimiento de la RTF para el próximo ciclo.
+
+**Retroalimentación**
+El equipo está satisfecho por haber superado el gran obstáculo de la transcripción y por establecer las bases multijugador. El Incremento funcional es grande, acercándonos al PMV.
+Sin embargo, la Retrospectiva debe señalar la planificación optimista: el rendimiento se vio afectado severamente por la presión académica (exámenes), resultando en una distribución irregular de la fuerza de trabajo (4 personas la primera semana, 3 la segunda). Esto causó que el Login/BD quedaran como deuda técnica.
+
+
 _Última actualización: 04/11/2025._
