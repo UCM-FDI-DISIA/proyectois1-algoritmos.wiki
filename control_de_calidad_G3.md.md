@@ -41,16 +41,17 @@ En definitiva, se recomienda recordar que el propósito del Sprint Retrospective
 
 | Criterio | Estado | Observación | Recomendaciones |
 |----------|--------|-------------|-------------|
-| Método de retrospectiva explícito | ❌ | No se especifica qué metodología se usa. | Utilizar la metodología Estrella (u otra similar) en futuros Sprints. |
-| Qué salió bien, qué no salió bien | ⚠️ |  El equipo identifica claramente bloqueos técnicos específicos. Reconoce logros significativos (multijugador funcional en producción). Documenta problemas reales en lugar de ocultarlos. | Incorporar este tipo de reflexiones de manera más explícita, **también para los procesos y dinámicas** de desarrollo en equipo. |
-| Mejoras concretas | ✅ | El equipo identifica qué debe completarse/mejorarse (póker, Carreras de Caballos multijugador), demostrando capacidad de planificación futura. | Incorporar también **mejoras para la capacidad de desarrollo del equipo** (por ejemplo, mejorar la gestión de trabajo). |
-| Seguimiento del sprint anterior | ✅ | Se explica qué logros se han conseguido en base al Sprint anterior. | Valorar también cómo ha sido la comunicación, gestión y capacidad de desarrollo del equipo nuevo Sprint en función del anterior. | 
-| Reflexión vs. lista | ⚠️ | Hay un gran detalle técnico en cada contribución, se identifica la dependencia entre tareas y la complejidad incremental. | Añadir **reflexiones explícitas** sobre por qué ha habido ciertas dificultades y cómo se pueden abordar. Por ejemplo: ¿por qué ha resultado complejo el póker? ¿Cómo han afectado a las dependencias de tareas a la gestión de la carga de trabajo del equipo? |
-| Dinámicas de equipo (personas) | ❌ | No se menciona colaboración, conflictos o aprendizajes. | Añadir este tipo de reflexiones y análisis puede ser útil para mejorar la coordinación del equipo. | 
-| Análisis de procesos/herramientas | ✅ | Identifica problemas específicos y se demuestra proactividad en la resolución de conflictos. | Se recomienda mantener este nivel de detalle en el futuro. |
-| Especificidad de acciones | ⚠️ | Las acciones futuras son genéricas ("póker en Sprint IV"). | Reformular tareas pendientes con cómo se van a desarrollar. ¿Cómo se va a afrontar la deuda técnica en el futuro? |
+| **Método de retrospectiva explícito** | ❌ | No se especifica qué metodología se usa. | Utilizar la metodología Estrella (u otra similar) en futuros Sprints. |
+| **Qué salió bien, qué no salió bien** | ⚠️ |  El equipo identifica claramente bloqueos técnicos específicos. Reconoce logros significativos (multijugador funcional en producción). Documenta problemas reales en lugar de ocultarlos. | Incorporar este tipo de reflexiones de manera más explícita, **también para los procesos y dinámicas** de desarrollo en equipo. |
+| **Mejoras concretas** | ✅ | El equipo identifica qué debe completarse/mejorarse (póker, Carreras de Caballos multijugador), demostrando capacidad de planificación futura. | Incorporar también **mejoras para la capacidad de desarrollo del equipo** (por ejemplo, mejorar la gestión de trabajo). |
+| **Seguimiento del sprint anterior** | ✅ | Se explica qué logros se han conseguido en base al Sprint anterior. | Valorar también cómo ha sido la comunicación, gestión y capacidad de desarrollo del equipo nuevo Sprint en función del anterior. | 
+| **Reflexión vs. lista** | ⚠️ | Hay un gran detalle técnico en cada contribución, se identifica la dependencia entre tareas y la complejidad incremental. | Añadir **reflexiones explícitas** sobre por qué ha habido ciertas dificultades y cómo se pueden abordar. Por ejemplo: ¿por qué ha resultado complejo el póker? ¿Cómo han afectado a las dependencias de tareas a la gestión de la carga de trabajo del equipo? |
+| **Dinámicas de equipo (personas)** | ❌ | No se menciona colaboración, conflictos o aprendizajes. | Añadir este tipo de reflexiones y análisis puede ser útil para mejorar la coordinación del equipo. | 
+| **Análisis de procesos/herramientas** | ✅ | Identifica problemas específicos y se demuestra proactividad en la resolución de conflictos. | Se recomienda mantener este nivel de detalle en el futuro. |
+| **Especificidad de acciones** | ⚠️ | Las acciones futuras son genéricas ("póker en Sprint IV"). | Reformular tareas pendientes con cómo se van a desarrollar. ¿Cómo se va a afrontar la deuda técnica en el futuro? |
 
 > **Comentarios:** El documento presenta un detalle técnico y de avances satisfactorio, pero no cumple con la estructura ni el espíritu de una retrospectiva SCRUM. Es fundamentalmente un informe de progreso por integrante, por lo que considero que el documento sería más correcto en el contexto de una Revisión de Sprint, puesto que se abordan incrementos netos, avances, dificultades técnicas encontradas...
+>
 > La información aportada es útil, pero el foco de este documento debería centrarse en las dinámicas del equipo.  
 
 
@@ -82,7 +83,7 @@ Otros aspectos que podría ser interesante abordar en una Retrospectiva son: la 
 
 **Fecha:** 15/11/2025
 
-**Base de Criterios:** [Criterios para la RTF](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/control_calidad_externo.md#32-criterios-para-el-sprint-review)
+**Base de Criterios:** [Criterios para la RTF](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/control_calidad_externo.md#33-criterios-para-el-sprint-review)
 
 **Revisora:** Carla Tomás Aguilar
 
@@ -133,7 +134,7 @@ Dicho esto, considero muy de valorar la gran explicación y narración del progr
 
 **Fecha:** 14/11/2025
 
-**Base de Criterios:** [Criterios para la RTF](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/control_calidad_externo.md#32-criterios-para-el-sprint-planning)
+**Base de Criterios:** [Criterios para la RTF](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/control_calidad_externo.md#31-criterios-para-el-sprint-planning)
 
 **Revisor:** David Morales Bravo
 
@@ -145,7 +146,7 @@ El Sprint Planning presentado contiene una descripción detallada de objetivos y
 
 
 
-### 3.2 Evaluación por Criterios (siguiendo los citados al principio del documento).
+### 3.2 Evaluación por Criterios (siguiendo los citados al principio del documento)
 
 #### 3.2.1. Sprint Goal
 
