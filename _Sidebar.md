@@ -63,7 +63,7 @@
 * [Control de calidad de otros equipos](control_calidad_externo.md)
     * [Feedback para el equipo G2 (Veneris)](control_de_calidad_G2.md)
     * [X Feedback para el equipo G3 (LogBait)](control_de_calidad_G3.md)
-    * [X Feedback para el equipo G4 (Scrabble)](control_de_calidad_G4.md)
+    * [Feedback para el equipo G4 (Scrabble)](control_de_calidad_G4.md)
 
 </details>
 
