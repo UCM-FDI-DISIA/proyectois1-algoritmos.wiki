@@ -6,53 +6,59 @@ Como equipo de control de calidad vamos a definir unos criterios fijos y claros 
 
 ## 1. Criterios para las Historias de Usuario
 
-Estos criterios se aplican a la redacción, validación y mantenimiento de las Historias de Usuario (HU) dentro del marco Scrum.  
-Su objetivo es asegurar que las HU sean claras, independientes, trazables y realmente representen necesidades del usuario final.
+Las historias de usuario definen los **requisitos funcionales y de experiencia** desde la perspectiva del jugador o usuario final.  
+Su formato debe ser **uniforme, claro y verificable**, permitiendo una trazabilidad sencilla entre la idea, su implementación y los criterios de aceptación.
 
 ---
 
-### **1.1. Claridad y formato**
+## 3.1. Formato general
 
-* Cada Historia de Usuario sigue el formato estándar:  
-  **“Como [tipo de usuario], quiero [funcionalidad o acción] para [beneficio o propósito].”**
-* La historia expresa un **deseo o necesidad del usuario**, **no una tarea técnica ni un objetivo del desarrollador**.  
-  * Incorrecto: “Optimizar el rendimiento del sistema.”  
-  * Correcto: “Como usuario frecuente, quiero que la aplicación cargue en menos de 2 segundos para poder usarla sin esperas.”
-* El lenguaje es claro, sin tecnicismos innecesarios ni ambigüedades.  
-* Cada historia tiene un **título breve, representativo y único**.
+Cada historia de usuario debe escribirse en un archivo independiente siguiendo la convención:
 
----
-
-### **1.2. Independencia y unicidad**
-
-* Cada HU debe ser **independiente**, es decir, su desarrollo, validación y entrega no dependen de otras historias.  
-* No se agrupan varias funcionalidades o casos en una sola HU.  
-  * Incorrecto: “Como usuario, quiero registrarme y recuperar mi contraseña.”  
-  * Correcto:
-    * HU1: “Como usuario nuevo, quiero poder registrarme…”  
-    * HU2: “Como usuario registrado, quiero poder recuperar mi contraseña…”
-* No existen duplicidades entre historias del mismo backlog.
+    [número]. [Título descriptivo] ([Autor o responsable])
+    Como [tipo de usuario o jugador],
+    quiero [acción o funcionalidad deseada],
+    para [beneficio o propósito que obtiene].
 
 ---
 
-### **1.3. Enfoque en el usuario**
+## 3.2. Criterios de aceptación
 
-* Toda HU tiene **un usuario claramente identificado** (rol, perfil o tipo de cliente).  
-* El beneficio descrito responde a una necesidad **real del usuario**, no a una optimización interna, tarea técnica o requisito del equipo de desarrollo.  
-* Se evita usar “el sistema” o “la aplicación” como sujeto.  
-  * Incorrecto: “El sistema debe guardar los datos.”  
-  * Correcto: “Como usuario, quiero que mis datos se guarden automáticamente para no perder mi progreso.”
+Cada historia debe incluir una lista de **criterios de aceptación verificables**, descritos en **forma de lista con viñetas**.  
+Estos criterios deben ser **medibles, concretos y observables** dentro del juego.
+
+Ejemplo:
+
+    Criterios de aceptación
+
+    - El personaje responde inmediatamente a los controles de dirección.
+    - Se reproducen animaciones al moverse o atacar.
+    - Las animaciones del personaje principal se diferencian visualmente de las de los NPCs.
 
 ---
 
-### **1.4. Criterios de aceptación**
+## 3.3. Recomendaciones de redacción
 
-* Cada HU incluye **criterios de aceptación claros, medibles y verificables**, redactados en lenguaje funcional.  
-* Los criterios definen **qué se considera hecho (Definition of Done)** para esa historia.  
-* Los criterios se pueden validar mediante pruebas o demostraciones.  
-  * Ejemplo:  
-    * “El usuario recibe un correo de confirmación tras registrarse.”  
-    * “La contraseña debe tener al menos 8 caracteres.”
+- Utilizar un **lenguaje claro y centrado en la experiencia del jugador**.  
+- Evitar términos técnicos o de implementación (por ejemplo, “script”, “variable”, “nodo”).  
+- Mantener un **único objetivo por historia**. Si una historia abarca más de una funcionalidad, dividirla.  
+- Asegurar que los criterios de aceptación permitan a los testers o revisores **comprobar objetivamente** si la historia está cumplida.  
+
+---
+
+## 3.4. Ejemplo completo
+
+    3. Experiencia visual atractiva (Mateo)
+    Como usuario interesado en el diseño gráfico,
+    quiero que el juego tenga una estética visual cuidada,
+    para disfrutarlo como una experiencia audiovisual armoniosa.
+
+    Criterios de aceptación
+
+    - Todas las pantallas (menús, mapas) utilizan una paleta de colores coherente definida en la guía de estilo del juego.
+    - Las animaciones de transición (al cambiar de menú o abrir secciones) se reproducen con fluidez.
+    - Al activar una mecánica importante (combate, construcción o recolección), aparece un efecto visual distintivo alineado con la estética del juego.
+    - El uso de efectos visuales es equilibrado y no afecta negativamente el rendimiento.
 ---
 
 ## 2. Criterios para la Gestión de Riesgos
