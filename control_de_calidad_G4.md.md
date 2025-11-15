@@ -61,14 +61,12 @@ No obstante, el informe presenta varias deficiencias estructurales y el enfoque 
 
 ### 4. Conclusiones y Acciones Recomendadas
 
-Las principales acciones correctivas para el Plan de Gestión de Riesgos se centran en: 
+En conjunto, el plan de riesgos está muy bien encaminado y demuestra un buen entendimiento de la metodología. Las mejoras que proponemos van más en la línea de hacer el documento más útil a nivel práctico y que sirva de guía durante el desarrollo. El resultado es muy bueno y con estos pequeños ajustes quedaría aún más claro y fuerte. 
 
-1. **Priorización Metodológica**: Dejar la Reducción, Supervisión y Gestión (R-S-G) detalladas solo para los riesgos de nivel Intolerable y Alto. Los riesgos de nivel Medio, Bajo y Tolerable deben tener solo acciones de Supervisión (monitoreo) o se acepta una solución genérica de R-S-G breve. Esto alinea el documento con la aplicación eficiente del Modelo Boehm.
+Las recomendaciones principales serían:
 
-2. **Asignar Responsables**: Modificar la matriz de riesgos para incluir la columna "Responsable del Riesgo" y garantizar que cada riesgo tenga un dueño individual responsable de monitorearlo, reportar su estado y coordinar la respuesta.
-
-3. **Vincular a Entregables**: Incluir una relación entre cada riesgo y el Sprint o Entregable que puede afectar.
-
-4. **Hacer los Planes Medibles**: Reformular las acciones de Reducción y Gestión utilizando objetivos SMART (Específicos, Medibles, Alcanzables, Relevantes, con Límite de Tiempo). Por ejemplo, en lugar de "Revisar reglas...", usar "Revisar la cobertura de reglas de finalización de partida en el Sprint 3".
-
-5. **Explicitar Causas**: Añadir una columna de "Causa" a la tabla, lo cual permite que las acciones de Reducción sean más efectivas al atacar el origen del problema y no solo el síntoma.
+1. **Centrar el esfuerzo del análisis R-S-G en los riesgos más críticos.**  
+2. **Añadir responsables por riesgo directamente en la matriz.**  
+3. **Relacionar cada riesgo con un entregable o sprint concreto.**  
+4. **Hacer algunas acciones más medibles (formato SMART).**  
+5. **Explicitar la causa raíz para cada riesgo.**
