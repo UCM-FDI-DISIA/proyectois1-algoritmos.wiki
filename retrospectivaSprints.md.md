@@ -92,26 +92,26 @@ De cara al siguiente Sprint, pretendemos seguir trabajando de la misma manera, c
 En este Sprint, el objetivo principal era implementar las funcionalidades multijugador (simultaneidad y ataque/batalla) y avanzar en el sistema de registro e inicio de sesión. También se dedicó tiempo a pulir tareas pendientes de construcción y mejorar la documentación interna (RTF y Documento Técnico). Aunque se completaron la mayoría de los incrementos planificados, la transcripción del código a GDScript y la integración del multijugador consumieron más tiempo del previsto, dejando el login como deuda técnica. Hubo diferencias de disponibilidad entre semanas debido a los exámenes, lo que provocó una carga de trabajo desigual. A pesar de esto, el equipo mantuvo una actitud resiliente y colaborativa.
 
 1. **Start doing:**
-* Iniciar pruebas de sincronización multijugador más tempranas en el Sprint para evitar detectar errores al final.
-* Comunicar mejor los cambios grandes (como la transcripción de código) para evitar pérdida de funcionalidades durante merges.
+     * Iniciar pruebas de sincronización multijugador más tempranas en el Sprint para evitar detectar errores al final.
+     * Comunicar mejor los cambios grandes (como la transcripción de código) para evitar pérdida de funcionalidades durante merges.
 
 2. **Keep doing:**
-* Vamos a seguir cooperando activamente cuando surjan problemas técnicos complejos.
-* Continuar diseñando escenas y sistemas modulares, lo que ha facilitado las ampliaciones del multijugador.
-* Continuar aislando funcionalidades en escenas separadas para evitar conflictos de merge.
+     * Vamos a seguir cooperando activamente cuando surjan problemas técnicos complejos.
+     * Continuar diseñando escenas y sistemas modulares, lo que ha facilitado las ampliaciones del multijugador.
+     * Continuar aislando funcionalidades en escenas separadas para evitar conflictos de merge.
 
 3. **Stop doing:**
-* Vamos a dejar de planificar objetivos demasiado ambiciosos sin revisar previamente la disponibilidad del equipo.
-* Vamos a dejar de mover tareas en el Kanban sin revisar comentarios, estimate y fechas.
+     * Vamos a dejar de planificar objetivos demasiado ambiciosos sin revisar previamente la disponibilidad del equipo.
+     * Vamos a dejar de mover tareas en el Kanban sin revisar comentarios, estimate y fechas.
 
-More of:
-* Ajustar la planificación del Sprint en función de la disponibilidad real del equipo, especialmente en semanas con alta carga académica.
-* Más pruebas sistemáticas del multijugador y la sincronización entre jugadores.
-* Más comunicación técnica sobre problemas derivados del plugin multijugador.
+4. **More of:**
+     * Ajustar la planificación del Sprint en función de la disponibilidad real del equipo, especialmente en semanas con alta carga académica.
+     * Más pruebas sistemáticas del multijugador y la sincronización entre jugadores.
+     * Más comunicación técnica sobre problemas derivados del plugin multijugador.
 
-Less of:
-* Menos reimplementación duplicada de funcionalidades (como los timers de batalla).
-* Menos trabajo en paralelo en escenas con alta dependencia sin planificación previa.
+5. **Less of:**
+     * Menos reimplementación duplicada de funcionalidades (como los timers de batalla).
+     * Menos trabajo en paralelo en escenas con alta dependencia sin planificación previa.
 ---
 
 ## Sprint 5
