@@ -132,7 +132,38 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 * RTF: Revisar la coherencia, claridad y precisión de todas las historias de usuario.
 * Redactar un Documento Técnico útil para el desarrollo del proyecto, que recoja las herramientas que estamos usando y pensamos usar para el desarrollo de este.
 
+## Sprint 5
+### Tareas para solventar historias de usuario
+
+**Incremento: función multijugador (estabilización y pulido)**
+
+* Corregir desincronizaciones entre jugadores.
+* Optimizar el envío de datos entre usuarios.
+* Gestionar reconexiones o caídas mínimamente (volver al menú si hay error).
+* Asegurar que dos jugadores puedan jugar simultáneamente sin errores críticos en cuadrantes distintos.
+
+**Incremento: inicio de sesión y guardado de usuarios**
+
+* Diseñar la pantalla de registro de usuarios (UI y flujo).
+* Diseñar la pantalla de inicio de sesión y enlace con el menú principal.
+* Investigar y crear un sistema para guardar datos del usuario (local o archivo)
+* Implementar acceso a datos tras iniciar sesión.
+* Añadir validaciones básicas (usuario existente, contraseña correcta).
+
+### Tareas para solventar deuda técnica
+Incremento: corrección del mapa y colisiones
+* Revisar las colisiones de los 4 cuadrantes del mapa.
+* Aplicar la metodología del documento de pruebas unitarias para validar todos los cuadrantes.
+* Documentar errores encontrados y corregidos.
+
+### Tareas de documentación
+**Wiki de Github**
+* Documentar el sistema de login y guardado de usuarios.
+* Documentar el funcionamiento técnico del multijugador.
+* Revisión de coherencia y claridad de historias de usuario relacionadas con multijugador e interacción.
+
+
 ---
-_Última actualización: 03/11/2025._
+_Última actualización: 16/11/2025._
 _En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación._
 
