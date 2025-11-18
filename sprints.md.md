@@ -146,6 +146,39 @@ También, en vista de la Retrospectiva del Sprint 3, nos comprometemos a ser má
 
 # Sprint 5
 
+## Sprint Goal: refinamiento de multijugador, NPCs (recolectores automáticos) y bot para 1 jugador.
+
+* Incremento: refinar y terminar el juego multijugador.
+* Incremento: implementar la recolección automática con NPCs.
+* Incremento: implementar una opción de juego contra la máquina.
+
+**¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?**
+
+El objetivo principal de este Sprint es refinar el funcionamiento del modo multijugador, gestionar las caídas, desconexiones, creación de varios lobbys en red... Este incremento se complementa con otra funcionalidad nueva: crear una opción que permita al jugador jugar una partida contra la máquina, sin el modo multijugador. Ambas cuestiones son una continuación de funcionalidades que ya comenzamos en el Sprint anterior.
+
+Por otro lado, pretendemos implementar desde cero la recolección automática de recursos. Esto implica la construcción de "edificios especializados" (véase el Documento de Especificación) y de NPCs "recolectores". De esta forma, incluimos en nuestro proyecto algoritmos avanzados, cumpliendo todos los requisitos del proyecto planteado en esta asignatura.
+
+* La mecánica de multijugador se hizo funcional en el Sprint pasado y es de gran prioridad que se termine de pulir para que el jugador no tenga problemas para unirse o crear un lobby.
+* La opción de jugar contra la máquina es imprescindible y de máxima prioridad en este Sprint, puesto que permite juegos de 1 jugador y nos facilitará el testeo del programa. 
+* La mecánica de recolección automática es muy importante en este Sprint, y es independiente del resto de incrementos.
+
+En menor orden de prioridad, se vuelve a plantear como objetivo secundario elaborar un sistema de inicio de sesión y registro de nuevos usuarios. De nuevo, esto sólo se hará tras completar el resto de tareas, porque la disponibilidad del equipo en este Sprint es aún más reducida que en el anterior. 
+
+
+**¿Cómo se conseguirá hacer el trabajo necesario para entregar el Incremento?** 
+
+Mantenemos lo dicho en el Sprint 4 y añadimos lo siguiente teniendo en cuenta la retrospectiva de este Sprint y la introducción de Revisiones Técnicas formales (internar y externas) a nuestro proceso Scrum:
+
+* Haremos un esfuerzo por mantener la comunicación de todo el equipo activa.
+* Avanzaremos en los 3 incrementos de forma paralela, por ser independientes.
+* Nos comprometemos a organizar todo el código en carpetas, dependiendo de la funcionalidad, para facilitar la legibilidad. 
+* Comunicaremos al resto del equipo cuándo iniciamos procesos de depuración, puesto que, si dos programadores depuran a la vez, podría darse el caso de que se conectasen al mismo lobby con versiones distintas. Así evitamos problemas de sincronización.
+
+También, en vista de la Retrospectiva del Sprint 4, nos comprometemos a tener más presente la prioridad de tareas en el Kanban. Además, en vista de que quedan 2 Sprints de trabajo, hemos abordado de manera general qué tareas queremos y podemos abordar del producto final de cara a la entrega final. En este Sprint buscamos que el juego sea completamente funcional, pero sin terminar de pulir el aspecto gráfico.
+
+---
+
+
 # Sprint 6
 
 
