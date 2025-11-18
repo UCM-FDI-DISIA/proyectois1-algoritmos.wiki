@@ -142,13 +142,19 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 * Gestionar reconexiones o caídas mínimamente (volver al menú si hay error).
 * Asegurar que dos jugadores puedan jugar simultáneamente sin errores críticos en cuadrantes distintos.
 
-**Incremento: inicio de sesión y guardado de usuarios**
+**Incremento: modos de partida**
+* Cambiar la pantalla de inicio para ofrecer modos.
+* Gestionar partidas con bots
 
-* Diseñar la pantalla de registro de usuarios (UI y flujo).
-* Diseñar la pantalla de inicio de sesión y enlace con el menú principal.
-* Investigar y crear un sistema para guardar datos del usuario (local o archivo)
-* Implementar acceso a datos tras iniciar sesión.
-* Añadir validaciones básicas (usuario existente, contraseña correcta).
+**Incremento: edificios de construcción con NPCs**
+
+* Diseñar las escenas de edificios de construcción.
+* Diseñar los NPCs.
+* Investigar y crear un algoritmo para el movimiento al recurso más cercano.
+* Implementar colisiones.
+* Tests.
+
+**Incremento: construcción de puentes**
 
 ### Tareas para solventar deuda técnica
 Incremento: corrección del mapa y colisiones
@@ -161,6 +167,8 @@ Incremento: corrección del mapa y colisiones
 * Documentar el sistema de login y guardado de usuarios.
 * Documentar el funcionamiento técnico del multijugador.
 * Revisión de coherencia y claridad de historias de usuario relacionadas con multijugador e interacción.
+* Limpieza y organización de la wiki y de las carpetas de código. 
+* Tutorial (manual del usuario)
 
 
 ---
