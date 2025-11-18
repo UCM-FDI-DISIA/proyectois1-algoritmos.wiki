@@ -137,10 +137,10 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 
 **Incremento: función multijugador (estabilización y pulido)**
 
-* Corregir desincronizaciones entre jugadores.
-* Optimizar el envío de datos entre usuarios.
+* Corregir multijugador online.
+* Optimizar la función y corregir warnings.
 * Gestionar reconexiones o caídas mínimamente (volver al menú si hay error).
-* Asegurar que dos jugadores puedan jugar simultáneamente sin errores críticos en cuadrantes distintos.
+* Poder crear servidores distintos
 
 **Incremento: modos de partida**
 * Cambiar la pantalla de inicio para ofrecer modos.
