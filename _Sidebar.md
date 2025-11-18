@@ -45,7 +45,7 @@
     * [Sprint Backlog](backlogSprint.md)
 * [Reuniones del equipo](reuniones.md)
     * [MVP - Producto Mínimo Viable](MVP.md)
-    * [X DoD (Definition of Done)](definitionOfDone.md)
+    * [DoD (Definition of Done)](definitionOfDone.md)
 
 </details>
 
@@ -62,7 +62,7 @@
 * [Metodología de pruebas de Feudalia](pruebas_feudalia.md)
 * [Control de calidad de otros equipos](control_calidad_externo.md)
     * [Feedback para el equipo G2 (Veneris)](control_de_calidad_G2.md)
-    * [X Feedback para el equipo G3 (LogBait)](control_de_calidad_G3.md)
+    * [Feedback para el equipo G3 (LogBait)](control_de_calidad_G3.md)
     * [Feedback para el equipo G4 (Scrabble)](control_de_calidad_G4.md)
 
 </details>
