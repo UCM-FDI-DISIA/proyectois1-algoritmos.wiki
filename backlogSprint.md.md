@@ -149,10 +149,9 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 **Incremento: edificios de construcción con NPCs**
 
 * Diseñar las escenas de edificios de construcción.
-* Diseñar los NPCs.
+* Crear las escenas de los NPCs.
 * Investigar y crear un algoritmo para el movimiento al recurso más cercano.
 * Implementar colisiones.
-* Tests.
 
 **Incremento: construcción de puentes**
 
@@ -164,9 +163,7 @@ Incremento: corrección del mapa y colisiones
 
 ### Tareas de documentación
 **Wiki de Github**
-* Documentar el sistema de login y guardado de usuarios.
-* Documentar el funcionamiento técnico del multijugador.
-* Revisión de coherencia y claridad de historias de usuario relacionadas con multijugador e interacción.
+* Revisión de historias de usuario relacionadas con multijugador e interacción.
 * Limpieza y organización de la wiki y de las carpetas de código. 
 * Tutorial (manual del usuario)
 
