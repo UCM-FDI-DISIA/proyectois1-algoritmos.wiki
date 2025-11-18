@@ -169,6 +169,6 @@ Incremento: corrección del mapa y colisiones
 
 
 ---
-_Última actualización: 16/11/2025._
+_Última actualización: 18/11/2025._
 _En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación._
 
