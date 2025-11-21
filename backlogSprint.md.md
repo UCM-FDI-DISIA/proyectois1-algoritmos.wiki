@@ -155,6 +155,9 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 
 **Incremento: construcción de puentes**
 
+* Poder construir puentes dado un coste de madera.
+* Conseguir que cambien los puentes del mapa dependiendo de si están construidos o no.
+
 ### Tareas para solventar deuda técnica
 Incremento: corrección del mapa y colisiones
 * Revisar las colisiones de los 4 cuadrantes del mapa.
