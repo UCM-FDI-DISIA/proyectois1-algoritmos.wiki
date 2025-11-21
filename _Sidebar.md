@@ -39,7 +39,7 @@
 * [Usuarios de _Feudalia_](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/Historias-de-usuario)
     * [Historias de usuario](historiasusuario.md)
     * [Product Backlog](productBacklog.md)
-* [Planificación de los Sprints](sprints.md)
+* [Planificación de los Sprints](https://github.com/UCM-FDI-DISIA/proyectois1-algoritmos/wiki/sprints.md)
     * [Revisión de los Sprints](revisionSprints.md)
     * [Retrospectiva de los Sprints](retrospectivaSprints.md)
     * [Sprint Backlog](backlogSprint.md)
