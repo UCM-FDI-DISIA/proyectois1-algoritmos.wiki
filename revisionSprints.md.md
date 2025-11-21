@@ -221,6 +221,7 @@ Sobre la Batalla:
 > * Se implementó una lógica de victoria/derrota basada en el cálculo de una media ponderada por jugador tomando el número de soldados y sus respectivos tipos, así como una pantalla win/lose mostrando el resultado final. 
 > * Se añadieron animaciones básicas de ataque de soldados en el centro del campo de batalla, a modo de feedback visual. 
 > * Se probó la escena con múltiples configuraciones de ejército para garantizar estabilidad. 
+> * Se generó una pantalla final capaz de mostrar los resultados de la batalla y la capacidad de cada uno de los ejércitos.
 >
 > Problemas y Soluciones:
 > * Dos miembros del equipo implementaron los timers de batalla con enfoques ligeramente diferentes (uno global, uno de instancia), lo que generó redundancia. → Resuelto: En lugar de eliminar la implementación global, se le dio una nueva utilidad para gestionar los estados del juego (recolección, ataque, resolución), asegurando que el trabajo no se perdiera.
