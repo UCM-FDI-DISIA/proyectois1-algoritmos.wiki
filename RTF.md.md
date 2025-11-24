@@ -2,6 +2,8 @@
 
 ## Feedback de las historias de usuario
 
+---
+
 ## Feedback de la gestión de Riesgos
 
 ### Plan de Acciones Correctivas y Actualización del Registro de Riesgos
@@ -12,7 +14,6 @@
 * **Resultado del RTF:** ✅ Aceptado con modificaciones
 * **Objetivo:** Integrar las 5 Acciones Correctivas recomendadas en el Registro de Riesgos (Modelo R-S-G) para fortalecer la Trazabilidad y el Control, asegurando la calidad del proceso según la metodología Boehm.
 
-***
 
 #### 1. Plan de Acción Inmediato 
 Nuestro equipo debe ejecutar estas tareas de alta prioridad para formalizar la gestión de riesgos:
@@ -46,10 +47,21 @@ Esta sección es crucial para el proceso de Supervisión y Actualización por sp
 
 > **Nota Importante:** El Plan de Riesgos pasa de ser un documento estático a un Registro de Riesgos vivo que se revisa y actualiza obligatoriamente en la reunión de Retrospectiva de cada Sprint.
 
+---
+
 ## Feedback del proceso SCRUM
 
-### Retrospective
+* **Origen:** Informe de Trazabilidad y Retroalimentación (RTF)
+* **Revisor(es):** Equipo de Scrable
+* **Fecha:** 24/11/2025
+* **Resultado del RTF:** Comentario con sugerencias
+* **Objetivo:** Reforzar el funcionamiento de nuestro proceso de gestión Scrum y su respectiva documentación.
 
-### Planning
+El equipo Scrable ha hecho la Revisión técnica formal de este Sprint. De sus comentarios, concluimos que, en general el planteamiento está bastante alineado con los conceptos de Ingeniería del Software.
 
-### Review
+Sin embargo, hay algunos aspectos en los que podemos mejorar como son:
+
+* Mantener un equilibrio entre el alcance del Sprint y la capacidad de desarrollo del equipo, especialmente en Sprints de desarrollo más avanzado.
+* Mantener de manera explícita la prioridad de cada punto que se aborda en el Sprint, para no perder el foco.
+
+Estas cuestiones se abordaron de nuevo en la siguiente reunión de equipo. No obstante, esta vez se abordan desde otra perspectiva, teniendo en cuenta que la sobrecarga de planificación en Sprints de complejidad elevada es algo notorio no sólo a nivel interno, sino también externo. Las conclusiones de dicha reunión se encuentran en los respectivos documentos de "Proceso SCRUM" de nuestra wiki.
