@@ -212,7 +212,10 @@ Sobre la función Multijugador:
 > * Se construyó una estructura modular para futuras ampliaciones del modo online, evitando tener que reescribir el sistema más adelante.
 >
 > Problemas y Soluciones:
-> * Alto coste de transcripción: Para usar el plugin, fue necesario cambiar gran parte del código de C# a GDScript. Esta transcripción fue muy costosa en tiempo y no supuso un avance material directo. Al transcribir, se produjeron errores en funcionalidades que antes sí funcionaban. → Resuelto: el equipo hizo una verificación de funcionalidades post-traducción con objeto de encontrar y refactorizar las funcionalidades rotas, aislando la lógica central en módulos GDScript limpios, recuperando la estabilidad del código base.
+> * Alto coste de transcripción: Para usar el plugin, fue necesario cambiar todo el código de C# a GDScript. Esta transcripción fue muy costosa en tiempo y no supuso un avance material directo, llevando a costar la gran mayoría del trabajo del sprint de dos desarrolladores.
+> * Problemas de exportación: No se puede exportar el codigo desde C# -> Siguiendo el cambio de código, hubo que cambiar también la versión del motor de desarrollo, plantillas de exportación y formatos.
+> * Errores de formato en la versión web: No se podía jugar online -> Solucionado, se estudió la importación HTML del juego y descripción. Tras el fallo de este, se usó la herramienta nativa de la web para convertir en jugable el proyecto. Se tuvo que abandonar la idea de página HTML visualmente atractiva por falta de permisos en la página.
+> * Problemas de transcripción: Al transcribir, se produjeron errores en funcionalidades que antes sí funcionaban. → Resuelto: el equipo hizo una verificación de funcionalidades post-traducción con objeto de encontrar y refactorizar las funcionalidades rotas, aislando la lógica central en módulos GDScript limpios, recuperando la estabilidad del código base.
 > * Se encontraron pequeños lags en la sincronización de acciones complejas (movimiento de la cámara o del personaje principal) al haber dos jugadores. → En progreso. Esto se abordará con un refinamiento del protocolo de comunicación y una mejora de eficiencia del código en el próximo sprint.
 
 Sobre la Batalla:
@@ -228,13 +231,6 @@ Sobre la Batalla:
 > * El botón de batalla no se hacía visible al entrar el personaje en el área de piedra. Esto se debió a un error de herencias y tipos de nodos (Area2D vs Node2D). → Resuelto: Se normalizó la cadena de herencia de los nodos de control y se reconfiguró la señal del Area2D para activar un nodo de tipo CanvasLayer, que garantiza que el botón se muestre correctamente en el viewport.
 > * El personaje podía atravesar el botón de batalla. → Resuelto: Se añadió al botón una colisión de modo que, aunque el botón no pudiera ser atravesado, tampoco bloqueara el paso y el área de detección (trigger de visibilidad) siguiera funcionando correctamente.
 > * Inicialmente, el campo de batalla recibía un número aleatorio de soldados en lugar del número real y el posicionamiento era incorrecto. → Resuelto: Se implementó una función de serialización que garantiza que el SoldierManager pase el recuento real de tropas antes de cargar la escena de batalla. El posicionamiento se corrigió utilizando spawn points predefinidos vinculados al ID del jugador.
-
-Sobre el Registro de Usuarios e Inicio de Sesión:
-> Avances:
-> *  Se ha rediseñado la pantalla de inicio, alineada con la estética del juego.
->
-> Problemas y Soluciones:
-> *  El sistema de inicio de sesión no se pudo implementar, ya que el grueso del tiempo se dedicó a resolver la implementación del multijugador (incluyendo la transcripción de código). → En progreso. Se mantiene como deuda técnica y prioridad alta para el Sprint 5.
 
 Sobre las tareas de pulido del Sprint pasado (Construcción de Casas):
 > Avances: 
