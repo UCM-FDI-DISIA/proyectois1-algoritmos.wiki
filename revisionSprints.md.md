@@ -199,38 +199,40 @@ Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En
 
 # 4. Sprint 4.
 
-El objetivo principal de este sprint era implementar las funcionalidades multijugador (simultaneidad y ataque/batalla) y el sistema de registro e inicio de sesión. Además, se dedicó tiempo considerable a pulir tareas pendientes de construcción y a la documentación interna para la gestión de calidad (RTF y Documento Técnico).
+El objetivo principal de este sprint era implementar las funcionalidades multijugador (simultaneidad y ataque/batalla). Además, se dedicó tiempo considerable a pulir tareas pendientes de construcción y a la documentación interna para la gestión de calidad (RTF y Documento Técnico).
 
-En este Sprint, conseguimos completar la mayoría de los incrementos principales y las tareas de gestión interna. Sin embargo, el esfuerzo de adaptar el código ya existente a la función multijugador fue más costoso de lo esperado, y la implementación del login no se completó en su totalidad.
+En este Sprint, conseguimos completar la mayoría de los incrementos principales y las tareas de gestión interna. Sin embargo, el esfuerzo de adaptar el código ya existente a la función multijugador fue un imprevisto más costoso de lo esperado, y la implementación del login, que se había planteado como tarea secundaria, no se completó en su totalidad.
 
 ### 4.1 Avances y dificultades encontradas
 
-Sobre la función Multijugador:
+Sobre la función Multijugador y versión web:
 > Avances:
-> * Se completó la investigación de las opciones multijugador, decantándose por Itch.io y el plugin específico de Godot para la red.
+> * Se completó la investigación de las opciones multijugador, decantándose por Itch.io y el plugin GDSync de Godot para la red.
 > * Se ha conseguido que dos jugadores se conecten a la misma partida de forma simultánea.
 > * Se construyó una estructura modular para futuras ampliaciones del modo online, evitando tener que reescribir el sistema más adelante.
 >
 > Problemas y Soluciones:
-> * Alto coste de transcripción: Para usar el plugin, fue necesario cambiar todo el código de C# a GDScript. Esta transcripción fue muy costosa en tiempo y no supuso un avance material directo, llevando a costar la gran mayoría del trabajo del sprint de dos desarrolladores.
-> * Problemas de exportación: No se puede exportar el codigo desde C# -> Siguiendo el cambio de código, hubo que cambiar también la versión del motor de desarrollo, plantillas de exportación y formatos.
-> * Errores de formato en la versión web: No se podía jugar online -> Solucionado, se estudió la importación HTML del juego y descripción. Tras el fallo de este, se usó la herramienta nativa de la web para convertir en jugable el proyecto. Se tuvo que abandonar la idea de página HTML visualmente atractiva por falta de permisos en la página.
+> * Alto coste de transcripción: Para usar el plugin, fue necesario cambiar todo el código de C# a GDScript. → Resuelto: Esta transcripción fue muy costosa en tiempo y no supuso un avance material directo, llevando a costar la gran mayoría del trabajo del sprint de dos desarrolladores.
+> * Problemas de exportación: No se puede exportar el codigo desde C# → Siguiendo el cambio de código, hubo que cambiar también la versión del motor de desarrollo, plantillas de exportación y formatos.
+> * Errores de formato en la versión web: No se podía jugar online → Solucionado, se estudió la importación HTML del juego y descripción. Tras el fallo de este, se usó la herramienta nativa de la web para convertir en jugable el proyecto. Se tuvo que abandonar la idea de página HTML visualmente atractiva por falta de permisos en la página.
 > * Problemas de transcripción: Al transcribir, se produjeron errores en funcionalidades que antes sí funcionaban. → Resuelto: el equipo hizo una verificación de funcionalidades post-traducción con objeto de encontrar y refactorizar las funcionalidades rotas, aislando la lógica central en módulos GDScript limpios, recuperando la estabilidad del código base.
 > * Se encontraron pequeños lags en la sincronización de acciones complejas (movimiento de la cámara o del personaje principal) al haber dos jugadores. → En progreso. Esto se abordará con un refinamiento del protocolo de comunicación y una mejora de eficiencia del código en el próximo sprint.
 
 Sobre la Batalla:
 > Avances:
-> * Se diseñó el campo de batalla en una escena separada para mostrar el ejército de ambos jugadores.
+> * Se diseñó el campo de batalla en una escena separada para mostrar el ejército de ambos jugadores. Esto ha sido especialmente útil para poder desarrollar en paralelo, en una escena completamente independiente del nodo main principal.
 > * Se implementó una lógica de victoria/derrota basada en el cálculo de una media ponderada por jugador tomando el número de soldados y sus respectivos tipos, así como una pantalla win/lose mostrando el resultado final. 
 > * Se añadieron animaciones básicas de ataque de soldados en el centro del campo de batalla, a modo de feedback visual. 
 > * Se probó la escena con múltiples configuraciones de ejército para garantizar estabilidad. 
 > * Se generó una pantalla final capaz de mostrar los resultados de la batalla y la capacidad de cada uno de los ejércitos.
+> * Se consiguió coordinar la implementación de la mecánica de batalla con el modo multijugador.
 >
 > Problemas y Soluciones:
 > * Dos miembros del equipo implementaron los timers de batalla con enfoques ligeramente diferentes (uno global, uno de instancia), lo que generó redundancia. → Resuelto: En lugar de eliminar la implementación global, se le dio una nueva utilidad para gestionar los estados del juego (recolección, ataque, resolución), asegurando que el trabajo no se perdiera.
 > * El botón de batalla no se hacía visible al entrar el personaje en el área de piedra. Esto se debió a un error de herencias y tipos de nodos (Area2D vs Node2D). → Resuelto: Se normalizó la cadena de herencia de los nodos de control y se reconfiguró la señal del Area2D para activar un nodo de tipo CanvasLayer, que garantiza que el botón se muestre correctamente en el viewport.
 > * El personaje podía atravesar el botón de batalla. → Resuelto: Se añadió al botón una colisión de modo que, aunque el botón no pudiera ser atravesado, tampoco bloqueara el paso y el área de detección (trigger de visibilidad) siguiera funcionando correctamente.
-> * Inicialmente, el campo de batalla recibía un número aleatorio de soldados en lugar del número real y el posicionamiento era incorrecto. → Resuelto: Se implementó una función de serialización que garantiza que el SoldierManager pase el recuento real de tropas antes de cargar la escena de batalla. El posicionamiento se corrigió utilizando spawn points predefinidos vinculados al ID del jugador.
+> * Inicialmente, el campo de batalla recibía un número aleatorio de soldados en lugar del número real (tanto para el jugador activo como para el enemigo) y el posicionamiento era incorrecto. → Resuelto: Se implementó una función de serialización que garantiza que el SoldierManager pase el recuento real de tropas antes de cargar la escena de batalla. El posicionamiento se corrigió utilizando spawn points predefinidos vinculados al ID del jugador.
+> * Inicialmente, el número de tropas del enemigo era aleatorio, en vez de reflejar el ejército del otro jugador conectado (porque la batalla se implementó antes que el multijugador). → Resuelto: Se abordó el problema desde distintos enfoques, probando varias funciones de GDSync hasta dar con una que no diera problemas de sincronización. La resolución de este problema fue especialmente útil para entender mejor qué archivos eran comunes a ambos jugadores, cuáles no, qué papel tenía el host y para ver que las conexiones funcionan de manera asíncrona.
 
 Sobre las tareas de pulido del Sprint pasado (Construcción de Casas):
 > Avances: 
@@ -248,11 +250,35 @@ Sobre Documentación y Gestión Interna:
 > * Se mejoró la claridad del repositorio GitHub. 
 >
 > Problemas y Soluciones:
-> * La organización de las RTF con los compañeros presentó errores en la distribución de secciones y la comunicación fue tardía. Aún no hemos recibido todos nuestros RTFs ni se han podido celebrar reuniones de feedback.  → Pendiente: Se debe reajustar el protocolo de comunicación y seguimiento de la RTF para el próximo ciclo.
+> * La organización de las RTF con los compañeros presentó errores en la distribución de secciones y la comunicación fue tardía. → Pendiente: Aún no hemos recibido todos nuestros RTFs ni se han podido celebrar reuniones de feedback. Se debe reajustar el protocolo de comunicación y seguimiento de la RTF para el próximo ciclo.
+
 
 **Retroalimentación**
-El equipo está satisfecho por haber superado el gran obstáculo de la transcripción y por establecer las bases multijugador. El Incremento funcional es grande, acercándonos al PMV.
-Sin embargo, la Retrospectiva debe señalar la planificación optimista: el rendimiento se vio afectado severamente por la presión académica (exámenes), resultando en una distribución irregular de la fuerza de trabajo (4 personas la primera semana, 3 la segunda). Esto causó que el Login/BD quedaran como deuda técnica.
+
+Todo el equipo pone en común los avances realizados. En este Sprint la retroalimentación ha sido distinta a los anteriores porque todas las mecánicas nuevas implementadas son esencialmente distintas a nada que hubiéramos programado antes.
+
+Se comenta cómo acceder a la versión web del juego, cómo ver los lobbys creados desde GDSync y cómo ajustar distintos parámetros que afectan al ciclo de juego. Por ejemplo, se explicó cómo cambiar los tiempos de una partida, lo cual es útil para realizar las pruebas unitarias.
+
+Además, en un intento de demostración del funcionamiento del modo multijugador, descubrimos que la conexión entre jugadores funciona mejor entre distintos dispositivos que desde la misma máquina. Y no sólo eso, distintas versiones del proyecto en distintas máquinas también podían conectarse. De esta forma, durante la retroalimentación pudimos entender mejor cómo funciona GDSync: no puede funcionar sin conexión a internet porque los lobbys se crean en la red, no funciona bien desde un mismo dispositivo porque se inicializa GDSync en la misma máquina 2 veces (o no, porque el funcionamiento de esa parte del código es asíncrono), sí funciona bien desde varios dispositivos porque se inicia GDSync una única vez en cada uno...
+
+En definitiva, esta retrospectiva fue una puesta en común tanto de incrementos y funcionalidades como de ideas y suposiciones sobre porqué funcionaba el modo multijugador en algunos escenarios y en otros no.
 
 
-_Última actualización: 15/11/2025._
+### 3.2 Cambios en el Product Backlog a raíz de esta reunión
+
+Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En particular:
+
+* Hemos añadido historias de usuario para incluir sugerencias del profesor (posibilidad de "jugar contra la máquina").
+* Hemos cerrado las historias de usuario que nos llevan al PMV (a falta de refinar el multijugador).
+* Hemos modificado algunos documentos de la Wiki de nuestro proyecto, y en particular algunas historias de usuario, en base a las RTFs recibidas de otros equipos.
+
+
+**Conclusión:** Como se ha mostrado en el Sprint Retrospective, el equipo está satisfecho por haber superado el gran obstáculo de la transcripción y por establecer un modo multijugador funcional y razonablemente estable. El Incremento funcional es grande, llegando a obtener un PMV a falta de pulir el modo multijugador para que funcione correctamente en casos límite (gestión de desconexiones, partidas paralelas en distintos lobbys, exportación a la versión web del modo multijugador...).
+
+Sin embargo, a modo de autocrítica, se debe señalar la planificación optimista: el rendimiento se vio afectado severamente por la presión académica (exámenes), resultando en una distribución irregular de la fuerza de trabajo (4 personas la primera semana, 3 la segunda). Esto causó que las tareas secundarias, como el Login/BD, no se pudieran desempeñar. También quedó pendiente para el siguiente Sprint la configuración de un segundo cuadrante funcional para el otro jugador (añadir botones de ataque, edificio de reclutamiento, recursos...).
+
+---
+
+# 5. Sprint 5.
+
+_Última actualización: 24/11/2025._
