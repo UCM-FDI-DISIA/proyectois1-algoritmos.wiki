@@ -89,7 +89,9 @@ De cara al siguiente Sprint, pretendemos seguir trabajando de la misma manera, c
 
 ## Sprint 4
 
-En este Sprint, el objetivo principal era implementar las funcionalidades multijugador (simultaneidad y ataque/batalla) y avanzar en el sistema de registro e inicio de sesión. También se dedicó tiempo a pulir tareas pendientes de construcción y mejorar la documentación interna (RTF y Documento Técnico). Aunque se completaron la mayoría de los incrementos planificados, la transcripción del código a GDScript y la integración del multijugador consumieron más tiempo del previsto, dejando el login como deuda técnica. Hubo diferencias de disponibilidad entre semanas debido a los exámenes, lo que provocó una carga de trabajo desigual. A pesar de esto, el equipo mantuvo una actitud resiliente y colaborativa.
+En este Sprint, el objetivo principal era implementar las funcionalidades multijugador (simultaneidad y ataque/batalla) y avanzar en el sistema de registro e inicio de sesión. También se dedicó tiempo a pulir tareas pendientes de construcción y mejorar la documentación interna (RTF y Documento Técnico). Aunque se completaron la mayoría de los incrementos planificados, la transcripción del código a GDScript y la integración del multijugador consumieron más tiempo del previsto. 
+
+Además, hubo diferencias de disponibilidad entre semanas debido a los exámenes, lo que provocó una carga de trabajo desigual. A pesar de esto, el equipo mantuvo una actitud resiliente y colaborativa.
 
 1. **Start doing:**
      * Iniciar pruebas de sincronización multijugador más tempranas en el Sprint para evitar detectar errores al final.
