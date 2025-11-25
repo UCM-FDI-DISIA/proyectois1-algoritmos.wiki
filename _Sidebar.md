@@ -13,6 +13,7 @@
     * [Sección 2: Descripción general](IEEE830descrip.md)
     * [Sección 3: Requisitos específicos](IEEE830requis.md)
 * [Documento técnico - TDD](documentoTecnico.md)
+* [Manual del Usuario](manualDelUsuario.md)
 
 </details>
 
