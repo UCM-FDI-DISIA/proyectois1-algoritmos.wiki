@@ -199,7 +199,7 @@ Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En
 
 # 4. Sprint 4.
 
-El objetivo principal de este sprint era implementar las funcionalidades multijugador (simultaneidad y ataque/batalla). Además, se dedicó tiempo considerable a pulir tareas pendientes de construcción y a la documentación interna para la gestión de calidad (RTF y Documento Técnico).
+El objetivo principal de este sprint era implementar las funcionalidades multijugador (simultaneidad y ataque/batalla), exportarlo a web para poder jugar desde cualquier dispositivo y desarrollar el combate. Además, se dedicó tiempo considerable a pulir tareas pendientes de construcción y a la documentación interna para la gestión de calidad (RTF y Documento Técnico).
 
 En este Sprint, conseguimos completar la mayoría de los incrementos principales y las tareas de gestión interna. Sin embargo, el esfuerzo de adaptar el código ya existente a la función multijugador fue un imprevisto más costoso de lo esperado, y la implementación del login, que se había planteado como tarea secundaria, no se completó en su totalidad.
 
@@ -208,6 +208,7 @@ En este Sprint, conseguimos completar la mayoría de los incrementos principales
 Sobre la función Multijugador y versión web:
 > Avances:
 > * Se completó la investigación de las opciones multijugador, decantándose por Itch.io y el plugin GDSync de Godot para la red.
+> * Se consiguió cambiar el código a otro lenguaje útil para web, además de conseguir subirlo todo a web para que se pueda jugar desde cualquier dispositivo.
 > * Se ha conseguido que dos jugadores se conecten a la misma partida de forma simultánea.
 > * Se construyó una estructura modular para futuras ampliaciones del modo online, evitando tener que reescribir el sistema más adelante.
 >
