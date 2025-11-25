@@ -10,7 +10,6 @@
 - [Historia 6: Interacción con recursos mediante animaciones (Laura)](Historia_de_Usuario_5_User_Persona1)
 - [Historia 7: Asignar trabajadores a tareas de recolección (Laura)](historias2_6.md)
 - [Historia 8: Opción de distintas modalidades de juego (Manuel)](Historia_de_Usuario_8_User_Persona1)
-- [Historia 9: Desbloqueo de nuevas zonas del territorio (Laura)](historias2_9.md)
 
 # User Persona 2 (Usuario Ocasional)
 - [Historia 1: Visualización de indicadores de recursos (Samira)](Historia_de_Usuario_1_User_Persona2)
