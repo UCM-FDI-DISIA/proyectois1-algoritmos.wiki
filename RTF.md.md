@@ -2,6 +2,23 @@
 
 ## Feedback de las historias de usuario
 
+* **Origen:** Informe de Trazabilidad y Retroalimentación (RTF)  
+* **Revisor(es):** Grupo G2 — Veneris  
+* **Fecha:** 15/11/2025  
+* **Resultado del RTF:** Comentario con sugerencias  
+* **Objetivo:** Reorganizar la estructura de las Historias de Usuario (HU) y mejorar la trazabilidad, eliminando elementos antiguos y asegurando que las HU visibles sean del desarrollo actual en este y futuros Sprints.
+
+Como parte del análisis externo realizado por el grupo G2 Veneris, se identificó que varias Historias de Usuario provenientes de Sprints anteriores (Sprint 1 e inicios del Sprint 2) permanecían en el documento a pesar de encontrarse en desuso, haber sido reemplazadas o no guardar relación con el estado actual del backlog. Además, eran previas a la creación de pautas y requisitos de las HU, por lo que estaban mal redactadas.
+
+Por este motivo, el equipo ha acordado implementar un proceso de depuración y actualización progresiva de las HU. En concreto:
+
+* Se eliminarán del documento las Historias de Usuario heredadas de Sprints iniciales que ya no estén en uso o que hayan sido descartadas por cambios del desarrollo. 
+* Las HU que se trabajen en cada Sprint serán revisadas en profundidad, mejorando su redacción, su aceptación y su coherencia con el incremento desarrollado.  
+* De forma simultánea, todas las HU ya existentes serán actualizadas progresivamente para asegurar consistencia en la estructura, criterios de aceptación, propósito y alineación con los riesgos y el Sprint Backlog.  
+* Se documentarán claramente las HU activas de cada Sprint.
+
+Este enfoque permitirá mantener un documento limpio, ordenado y trazable, facilitando la comunicación interna, la revisión externa y asegurando que la documentación Scrum refleje de forma fiel el proceso de desarrollo del equipo. Las decisiones tomadas y la justificación de este plan de depuración quedan registradas en la wiki del proyecto dentro del apartado “Proceso SCRUM”.
+
 ---
 
 ## Feedback de la gestión de Riesgos
