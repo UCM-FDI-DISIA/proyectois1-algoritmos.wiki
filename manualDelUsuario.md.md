@@ -6,9 +6,8 @@
 | Versión del Producto   | v6.0 / Sprint 6 (Release)                                       |
 | Fecha de Publicación   | 12 de diciembre de 2025                                         |
 | Elaborado por          | Equipo de Algoritmo                                             |
-| Miembros          |            Pendiente de completar                           |
-| Proyecto Académico     | Ingeniería de Software                                          |
-| Audiencia              | Jugadores, estudiantes, profesorado y desarrolladores           |
+Miembros | Andrés García-Redondo Gallego<br>Míriam Elena Cheikho Ferariu<br>Julia Ceregido Andrade<br>Inés Pérez Herrera<br>Claudia Villodre Pérez<br>David Morales Bravo<br>Carla Tomás Aguilar
+| Audiencia              | Jugadores, estudiantes, profesorado de Ingeniería del Software y desarrolladores           |
 | Contacto y Soporte     | Pendiente de asignar                                            |
 | Aviso Legal            | Todos los derechos reservados. Este documento forma parte del proyecto académico del Equipo de Algoritmo. |
 
@@ -94,10 +93,10 @@ Pendiente de completar.
 
 | Icono | Recurso | Descripción |
 |-------|---------|-------------|
-| 🌳 | Madera (Wood) | Recurso de construcción básico |
-| 🪨 | Piedra (Stone) | Recurso de construcción básico |
-| 💰 | Oro (Gold) | Recurso económico avanzado |
-| 👨‍🌾 | Población (Population) | Capacidad de trabajadores disponibles |
+| 🌳 | Madera | Recurso de construcción básico |
+| 🪨 | Piedra | Recurso de construcción básico |
+| 💰 | Oro | Recurso económico avanzado |
+| 👨‍🌾 | Aldeanos (Población) | Capacidad de trabajadores disponibles |
 
 ---
 
@@ -116,13 +115,12 @@ Pendiente de completar.
 
 - Navegador web moderno (Chrome, Firefox, Safari, Edge)
 - Conexión a Internet estable
-- JavaScript habilitado en el navegador
 
 ### 5.2 Instrucciones de Acceso
 
 1. Abrir un navegador web moderno
 2. Navegar al proyecto en itch.io
-3. Hacer clic en **"Jugar"** o **"Launch"**
+3. Hacer clic en **"Jugar"**
 4. Esperar a que la aplicación se cargue completamente
 5. Comenzar a jugar (no se requiere registro)
 
@@ -132,7 +130,7 @@ Pendiente de completar.
 
 ### 6.1 Primeros 30 Segundos: Plan de Acción
 
-1. **Recolectar recursos iniciales**: Madera y piedra
+1. **Recolectar recursos iniciales**: Madera, piedra y oro
 2. **Construir primera vivienda**: Aumentar capacidad poblacional
 3. **Desplegar población automática**: Optimizar recolección
 4. **Preparar estrategia**: Antes de que se active el sistema de combate
@@ -141,10 +139,10 @@ Pendiente de completar.
 
 | Elemento | Ubicación | Función |
 |----------|-----------|---------|
-| **Barra de Recursos** | Parte superior | Muestra madera, piedra, oro y población |
-| **Panel de Construcción** | Centro-inferior | Accede a menú de estructuras |
-| **Menú de Soldados** | Activable con <kbd>Barra Espaciadora</kbd> | Gestiona unidades militares |
-| **Indicadores de Zona** | Bordes del mapa | Muestra áreas de combate y límites |
+| **Barra de Recursos** | Esquina superior izquierda | Muestra madera, piedra, oro y población |
+| **Panel de Construcción** | Esquina inferior izquierda | Accede a menú de distintas estructuras |
+| **Menú de Soldados** | Activable con <kbd>Barra Espaciadora</kbd> o pulsando el botón encima del castillo de la capital | Gestiona unidades militares |
+| **Indicadores de Zona** | Bordes del mapa | Los muros de roca marcan los límites del territorio del jugador |
 
 ---
 
@@ -154,7 +152,7 @@ Pendiente de completar.
 
 #### Movimiento del Personaje
 
-- Utilizar las **teclas de dirección** (<kbd>↑ ↓ ← →</kbd>) para desplazarse
+- Utilizar las **teclas de dirección** (<kbd>↑ ↓ ← →</kbd>) del teclado del ordenador para desplazarse
 - El personaje se mueve continuamente mientras se mantenga pulsada una tecla
 - El movimiento es libre dentro de los límites del mapa
 
@@ -172,14 +170,14 @@ Pendiente de completar.
 
 1. Acceder al panel de construcción mediante el icono de carrito
 2. Visualizar precios y requisitos al pasar el cursor sobre cada estructura
+3. Desplazar el cursor al mapa para seleccionar dónde construir la casa
 3. Hacer clic para confirmar la construcción
 
 #### Tipos de Estructuras
 
 **Casas Estándar**
 - Aumentan la capacidad poblacional máxima
-- Permiten desplegar nuevos trabajadores
-- Requisito previo para expansión económica
+- Permiten generar nuevos aldeanos que podrán ser convertidos en soldados o recolectores
 
 **Puentes**
 - Permiten acceder a nuevas zonas del mapa
@@ -189,16 +187,16 @@ Pendiente de completar.
 **Casas Especiales**
 - Proporcionan recolección automática de recursos
 - Pueden desplegar hasta 5 NPCs trabajadores por estructura
-- Especializadas en tipos específicos de recursos
+- Especializadas en tipos específicos de recursos (Piedra, Madera y Oro según orden de aparición de izquierda a derecha en el menú de construcción
 
 ### 7.3 Gestión de Población y Casas Especiales
 
 #### Gestión de Población
 
 - La **población** se representa mediante el icono de espantapájaros
-- Determina la cantidad máxima de trabajadores que puede tener el jugador
+- Determina la cantidad máxima de aldeanos que puede tener el jugador
 - Las casas estándar aumentan el límite de población
-- Cada trabajador desplegado consume capacidad poblacional
+- Cada casa aumenta el número de aldeanos de forma lineal
 
 #### Casas de Recolección Automática
 
@@ -233,7 +231,7 @@ Pendiente de completar.
 
 1. Desplazarse con el personaje principal hasta la **muralla del borde del mapa**
 2. Entrar en el cuadrante especial de activación
-3. Confirmar haciendo clic en el botón **"Declarar Batalla"**
+3. Confirmar haciendo clic en el botón **"Declarar Batalla"** ilustrado por dos espadas cruzadas (el botón estará deshabilitado durante los 30 primeros segundos de la partida)
 4. La batalla se inicia automáticamente con todas las unidades militares compradas hasta ese momento
 5. Se aplican las mecánicas de combate del sistema
 
@@ -243,13 +241,13 @@ Pendiente de completar.
 
 - Se abre presionando <kbd>Barra Espaciadora</kbd>
 - Permite adquirir unidades militares
-- Muestra disponibilidad de recursos necesarios
+- Muestra disponibilidad de recursos necesarios (si el botón está en rojo, no tienes suficientes recursos para adquirir ese tipo de soldado)
 - Oculto por defecto; debe desplegarse manualmente
 
 #### Tipos de Unidades
 
-- Según la versión del juego, existen múltiples tipos de soldados
-- Cada unidad posee características únicas de ataque y defensa
+- Existen múltiples tipos de soldados
+- Cada unidad posee características únicas de ataque y defensa que otorgarán al jugador mayor puntaje en la batalla
 - La estrategia militar varía según la composición de fuerzas
 
 #### Batalla Final Obligatoria
@@ -268,7 +266,7 @@ Pendiente de completar.
 | Elemento | Ubicación | Estado | Función |
 |----------|-----------|--------|---------|
 | **Barra de Recursos** | Superior | Siempre visible | Muestra madera, piedra, oro, población |
-| **Panel de Construcción** | Centro-inferior | Desplegable | Acceso a estructuras |
+| **Panel de Construcción** | Inferior | Desplegable | Acceso a estructuras |
 | **Menú de Soldados** | Lateral | Oculto/Desplegable | Compra de unidades militares |
 | **Indicadores de Zona** | Bordes del mapa | Siempre visible | Muestra límites y áreas de combate |
 
@@ -347,7 +345,7 @@ Pendiente de completar.
 | **Sprint** | Iteración de desarrollo de software con duración definida |
 | **UI** | Interfaz de Usuario; elementos visuales de interacción |
 | **Cuadrante** | Sector del mapa que posee propiedades específicas |
-| **Aldeano** | Trabajador automático; unidad de población |
+| **Aldeano** | Unidad de población |
 | **Depósito de Recursos** | Zona del mapa que contiene recursos recolectables |
 
 ---
@@ -368,6 +366,11 @@ Pendiente de completar.
 
 | Versión | Fecha | Cambios |
 |---------|-------|---------|
+| v1.0 | 3/10/2025 | Sprint 1 |
+| v2.0 | 17/10/2025 | Sprint 2 |
+| v3.0 | 31/10/2025 | Sprint 3 |
+| v4.0 | 14/11/2025 | Sprint 4 |
+| v5.0 | 28/11/2025 | Sprint 5 |
 | v6.0 | 12/12/2025 | Release Sprint 6 |
 
 ### 12.3 Contacto y Soporte
