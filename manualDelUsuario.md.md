@@ -6,7 +6,7 @@
 | Versión del Producto   | v6.0 / Sprint 6 (Release)                                       |
 | Fecha de Publicación   | 12 de diciembre de 2025                                         |
 | Elaborado por          | Equipo de Algoritmo                                             |
-Miembros | Andrés García-Redondo Gallego<br>Míriam Elena Cheikho Ferariu<br>Julia Ceregido Andrade<br>Inés Pérez Herrera<br>Claudia Villodre Pérez<br>David Morales Bravo<br>Carla Tomás Aguilar
+Miembros | Andrés García-Redondo Gallego<br>Miriam Elena Cheikho Ferariu<br>Julia Ceregido Andrade<br>Inés Pérez Herrera<br>Claudia Villodre Pérez<br>David Morales Bravo<br>Carla Tomás Aguilar
 | Audiencia              | Jugadores, estudiantes, profesorado de Ingeniería del Software y desarrolladores           |
 | Contacto y Soporte     | Pendiente de asignar                                            |
 | Aviso Legal            | Todos los derechos reservados. Este documento forma parte del proyecto académico del Equipo de Algoritmo. |
