@@ -118,6 +118,34 @@ Además, hubo diferencias de disponibilidad entre semanas debido a los exámenes
 
 ## Sprint 5
 
+El objetivo principal fue consolidar la funcionalidad multijugador (capacidad de múltiples partidas simultáneas y fallback a PvE) e iniciar el desarrollo de estructuras de recolección automatizada con spawneo de NPCs.
+El equipo logró consolidar el núcleo multijugador, permitiendo la simultaneidad de partidas en lobbies separados y completando el ciclo de juego (iniciar y retornar al menú). Implementamos los modos PvE y PvP con lógica de transición/ fallback automática si un jugador abandona o no encuentra oponente. Adicionalmente, se completaron el Manual del Jugador y la funcionalidad de construcción de puentes.
+No obstante, el sprint se vio afectado por: la incompatibilidad del plugin GDSync con la exportación a Itch.io. En el desarrollo de estructuras, tuvimos problemas con las colisiones de los edificios instanciados y con el spawneo de NPCs en terreno inválido (agua/subsuelo). La mayor deuda técnica es el Pathfinding de los leñadores, que actualmente se bloquea al no evitar obstáculos, evidenciando la necesidad de normalizar las capas de colisión del mapa.
+
+1. **Start doing:**
+     * Realizar pruebas unitarias en cada iteración del multijugador para detectar errores lo antes posible, para que no se magnifiquen más adelante.
+     * Al implementar nuevas funcionalidades, no pegar el código completo "corregido" proporcionado por la IA sobre el código ya funcional, porque hay características ya funcionales que se pierden por el camino al ser sobreescritas. 
+     * Diseñar un sistema de “máscara de terreno” que defina áreas transitables (sin agua, y sin obstáculos) antes de continuar con la implementación de código que dependa de él (como la recolección automática de recursos). 
+     * Compartir el estado actual de tus tareas periódicamente, para evitar que el equipo trabaje en solitario y descubra problemas demasiado tarde. 
+
+2. **Keep doing:**
+     * Diseñar sistemas modulares y aislarlos en escenas separadas. Gracias a esto pudimos desarrollar el multijugador sin romper el modo single-player. Así, continuaremos creando una escena para cada subsistema importante. 
+     * Finalizar y actualizar la documentación en paralelo al desarrollo. Por ejemplo, el manual del jugador ya está completo y fue muy útil para las pruebas internas.
+     * Cooperar activamente cuando surge un problema técnico complejo. Cuando el equipo de multijugador tuvo problemas con los lobbies, dos desarrolladores se unieron temporalmente para resolverlo. Seguiremos con esta cultura: si alguien está atascado > 1 día, se asignará esa tarea a otro miembro del equipo que e vea capaz de ayudar. 
+
+3. **Stop doing:**
+     * A partir de ahora, ningún plugin y funcionalidad se integra al proyecto principal sin antes haber sido probado en una build de exportación a todas las plataformas objetivo (Windows, IOS, Linux, Web/Itch.io, Android). Si no pasa la prueba y se encuentran errores de compatibilidad, se busca alternativa antes de continuar.
+     * Instanciar elementos críticos (casas, NPCs, objetos interactuables) fuera de la escena principal. 
+     * No mover tareas en el Kanban sin cumplir los criterios de “Listo para pasar” que se especifican en los comentarios. Muchas veces se cambiaba una tarjeta a “Done” sin que hubiera sido probada al completo.
+     * Si se detecta algún fallo en una tarea terminada, no reabrir directamente la tarea, sino hacer un pull absoluto para comprobar que el error es generalizado y avisar al responsable de la tarea.    
+
+4. **More of:**
+     * Hacer más pruebas de estrés del multijugador. Simular 4 jugadores reales conectándose, iniciando partidas, desconectándose y reconectándose diariamente. Con el objetivo de detectar fugas de memoria, desincronizaciones o caídas del servidor.  
+     * Reuniones de retroalimentación con jugadores de prueba. Invitar a múltiples personas externas al equipo a jugar una build. Recoger feedback y documentar cada observación y convertirla en una tarea si procede. 
+
+5. **Less of:**
+     * Menos tiempo invertido en funcionalidades cosméticas o “nice to have” mientras existan bloqueantes críticos. Por ejemplo, no se deberían añadir efectos de sonido “ambientales” en el menú hasta que no se resuelvan GDSync y el Pathfinding. 
+     * Antes de escribir código nuevo, buscar en el proyecto si ya existe algo similar y reutilizarlo. 
 ---
 
 ## Sprint 6
