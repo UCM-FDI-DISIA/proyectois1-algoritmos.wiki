@@ -119,8 +119,10 @@ Además, hubo diferencias de disponibilidad entre semanas debido a los exámenes
 ## Sprint 5
 
 El objetivo principal fue consolidar la funcionalidad multijugador (capacidad de múltiples partidas simultáneas y fallback a PvE) e iniciar el desarrollo de estructuras de recolección automatizada con spawneo de NPCs.
-El equipo logró consolidar el núcleo multijugador, permitiendo la simultaneidad de partidas en lobbies separados y completando el ciclo de juego (iniciar y retornar al menú). Implementamos los modos PvE y PvP con lógica de transición/ fallback automática si un jugador abandona o no encuentra oponente. Adicionalmente, se completaron el Manual del Jugador y la funcionalidad de construcción de puentes.
-No obstante, el sprint se vio afectado por: la incompatibilidad del plugin GDSync con la exportación a Itch.io. En el desarrollo de estructuras, tuvimos problemas con las colisiones de los edificios instanciados y con el spawneo de NPCs en terreno inválido (agua/subsuelo). La mayor deuda técnica es el Pathfinding de los leñadores, que actualmente se bloquea al no evitar obstáculos, evidenciando la necesidad de normalizar las capas de colisión del mapa.
+
+El equipo logró consolidar el multijugador, permitiendo la simultaneidad de partidas en lobbies separados y completando el ciclo de juego (iniciar y retornar al menú). Implementamos los modos PvE y PvP con lógica de transición/fallback automática si un jugador abandona o no encuentra oponente. Adicionalmente, se completaron el Manual del Jugador y la funcionalidad de construcción de puentes.
+
+No obstante, el sprint se vio afectado por: la incompatibilidad del plugin GDSync con la exportación a Itch.io. En el desarrollo de estructuras, tuvimos problemas con las colisiones de los edificios instanciados y con el spawneo de NPCs en terreno inválido (agua/subsuelo). La mayor deuda técnica es el Pathfinding de los NPCs, que actualmente se bloquea al no evitar obstáculos, evidenciando la necesidad de normalizar las capas de colisión del mapa.
 
 1. **Start doing:**
      * Realizar pruebas unitarias en cada iteración del multijugador para detectar errores lo antes posible, para que no se magnifiquen más adelante.
@@ -141,7 +143,7 @@ No obstante, el sprint se vio afectado por: la incompatibilidad del plugin GDSyn
 
 4. **More of:**
      * Hacer más pruebas de estrés del multijugador. Simular 4 jugadores reales conectándose, iniciando partidas, desconectándose y reconectándose diariamente. Con el objetivo de detectar fugas de memoria, desincronizaciones o caídas del servidor.  
-     * Reuniones de retroalimentación con jugadores de prueba. Invitar a múltiples personas externas al equipo a jugar una build. Recoger feedback y documentar cada observación y convertirla en una tarea si procede. 
+     * Hacer reuniones de retroalimentación con jugadores de prueba. Invitar a múltiples personas externas al equipo a jugar una build. Recoger feedback y documentar cada observación y convertirla en una tarea si procede. 
 
 5. **Less of:**
      * Menos tiempo invertido en funcionalidades cosméticas o “nice to have” mientras existan bloqueantes críticos. Por ejemplo, no se deberían añadir efectos de sonido “ambientales” en el menú hasta que no se resuelvan GDSync y el Pathfinding. 
