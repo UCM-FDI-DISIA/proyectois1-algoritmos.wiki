@@ -282,4 +282,97 @@ Sin embargo, a modo de autocrítica, se debe señalar la planificación optimist
 
 # 5. Sprint 5.
 
-_Última actualización: 24/11/2025._
+
+En este sprint hemos avanzado en cuatro líneas de desarrollo principalmente: implementar las mecánicas de recolección automática (con la construcción de edificios especializados), construir puentes para poder explorar nuevos territorios, perfilar el multijugador y añadir un bot automático. Antes de ello hemos añadido y ajustado nuestras historias de usuario para incluir las sugerencias del profesor y adaptarlas a nuestro producto actual. Una vez teníamos claro el plan de acción se realizó un trabajo de investigación bastante complejo en comparación a Sprints pasados para implmentar cada tarea. Además, hemos decidido que la tarea adicional de inicio de sesión no es imprescindible y hemos preferido dedicarle tiempo a otras funcionalidades.
+
+De forma adicional, fuera de los objetivos que nos habíamos planteado, y aplicando la Ley de Parkinson, se ha adelantado parte del pulido del juego: se han añadido sonidos, transiciones entre escendas y se ha comenzado a utilizar un plugin para poder jugar a Feudalia en dispositivos móviles. 
+
+### 5.1 Avances y dificultades encontradas
+
+Sobre la recolección automática:
+
+> Avances: 
+> * Se implementa la construcción de edificios especializados.
+> * Se implementa la asignación de aldeanos a edificios de recolección especializados.
+> * Se implementa un Navigation Map y un algoritmo A* para el movimiento de los aldeanos, a falta por pulir en el próximo Sprint.
+>
+> Problemas y soluciones:
+> * Los recolectores se chocan con las paredes.
+> * Los recolectores no bordean los objetos del mapa.
+
+Sobre la construcción de puentes:
+
+> Avances: 
+> * Implementamos puentes rotos que pueden construirse por un coste material. Una vez construidos, el personaje puede cruzarlos para llgar a nuevas zonas del mapa. 
+>
+> Problemas y soluciones:
+> * 
+
+Sobre el modo PVE (bot automático) y PVP (modo multijugador):
+
+> Avances:
+> * Se consiguen implementar dos modos de juego independientes: un jugador contra la máquina / dos jugadores que se enfrentan en línea.
+> * Implementamos un ejército aleatorio automático basado en tu ejército actual cuando juegas en PVE.
+> * Se consigue desvincular el PVE de GDSync (al principio, en PVE el jugador estaba sólo en un lobby, por lo que también dependía del plugin).
+> * Se gestiona que pueda haber múltiples partidas independientes (antes sólo podían jugar dos jugadores en el modo multijugador. Ahora, si hay otra pareja interesada, puede unirse a un lobby independiente y jugar).
+> * Se gestionan caídas en el modo multijugador: si tu compañero sale de la partida, tu juego cambia automáticamente a modo PVE para que puedas terminar la partida.
+>
+> Problemas y soluciones.
+> * Dificultades para gestionar PVE-PVP. → Resuelto. En varias ocasiones varios desarrolladores se solaparon en esta tarea con distintas visiones de implementación. Tras comunicar todo esto, se restauró y ajustó una versión funcional del juego. 
+> * Dificultades para gestionar el ejército enemigo en modo PVE. → Resuelto. Identificamos que el problema se daba porque el PVE usaba un lobby para 2 jugadores en el que estaba sólo, así que hacía accesos a null cuando intentaba comprobar la información del adversario. 
+> * Cuando un jugador avandona una partida multijugador, queda un hueco libre en el lobby al que podía unirse un tercero, generando muchos bugs impredecibles. → Resuelto. Se gestiona que, en el cambio a PVE, el jugador activo también abandone el lobby.
+> * Hay veces que, principalmente por problemas de conexión, un jugador le da al botón "PVP" y no consigue conectarse con otro jugador. → Resuelto. Se implementa un temporizador para que, si no puede empezar la partida multijugador en 30 segundos, empiece una en modo PVE.
+
+Sobre el modo PVP (modo multijugador) y la versión web:
+
+> Avances:
+> * Se identifica la causa del problema inicial y se soluciona: los ajustes de exportación a html no eran correctos.
+> * Se identifica la causa del problema derivado. Queda pendiente explorar todas las vías para solucionarlo.
+> 
+> Problemas y soluciones.
+> * No podíamos ver la consola del juego al ejecutar el programa en itch.io, así que no sabíamos qué estaba fallando. → Resuelto. Descubrimos que sí podemos ver la consola de depuración a través de las "Herramientas para desarrolladores" que se ecuentra en un menú desplegable de Chrome.
+> * GDSync no se estaba iniciando en itch.io. → Resuelto. Un mensaje de error indicaba "Build configuration: no GDExtensions support", con lo que supimos que los plugins no se estaban exportando. Cambiamos varias cuestiones en los menús de configuración de exportación en Godot y solventamos el problema.
+> * GDSync se iniciaba en itch.io, pero aún así no se conectaba. → Resuelto. Investigando en la documentación de GDSync encontramos que el plugin aún está en desarrollo y no se puede exportar a html5 de forma nativa. Sin embargo, en la propia documentación, ofrecen una IP que hace el papel de "servidor externo de prueba" con el que sí se puede exportar.
+> * GDSync se conecta, pero itch.io no puede acceder a la IP que nos ofrecen los desarrolladores por un problema de contenido mixto: itch.io funciona en https (seguro) y no puede acceder al ws (no seguro) asociado a la IP. → En progreso. Revisando en foros de GitHub (GDSync es de código abierto, se puede consultar [aquí](https://github.com/GD-Sync/GD-Sync)) encontramos que nuestro problema coincide exactamente con un issue abierto desde hace 3 meses (issue #90) y que los desarrolladores están trabajando en ello. 
+
+En este Sprint no se pudieron hacer más avances en la exportación web del multijugador. Se han sopesado distintas formas de abordar el problema: utilizar un servidor externo alternativo a itch.io, cambiar las configuraciones de Chrome... Pero no está claro si es posible solventar este problema con las herramietas utlizadas. 
+
+En el Sprint siguiente se seguirán investigando posibles soluciones, y los resultados obtenidos se plasmarán en el Review. En caso de sea un problema irresoluble, se marcarán las tareas como completadas y se prescindirá del modo multijugador web. En este caso, los jugadores de _Feudalia_ sólo podrían jugar PVP descargando el fichero ejecutable del juego.
+
+
+**Retroalimentación**
+
+Cada uno explica los avances que ha hecho, qué ha terminado, qué dificultades a encontrado, cómo ha intentado solucionarlas y responde preguntas.
+
+Se ponen en común avances absolutos y avances que tienen que ser pulidos. Debatimos sobre cómo se pueden abordar algunos problemas complejos y qué tipo de cambios se puede hacer para conseguir que la recolección automática funcione y que el modo multijugador exportado en html5 funcione en versión web (como se expuso antes, hay dudas sobre si es posible). 
+
+
+
+### 5.2 Cambios en el Product Backlog a raíz de esta reunión
+
+Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En particular:
+
+* Hemos ajustado las prioridades de algunas tareas. Por ejemplo, hemos decidido que no vamos a implementar un inicio de sesión, ya que no añade funcionalidades y no es una mejora sustacial en términos de calidad para nuestro producto. 
+* Hemos seleccionado qué funcionalidades extra, fuera del PMV, queremos implmentar para el producto final.
+* Reordenamos las prioridades en base a las decisiones tomadas.
+
+**Conclusión:** Como equipo, revisando el proyecto, vemos que hemos tenido muchas dificultades de desarrollo que se han solapado en distintos momentos, dificultando la depuración del proyecto. Así que, de cara al siguiente Sprint, buscamos ser más meticulosos con el testeo del juego y más comunicativos y específicos cuando encontramos un problema (ver Sprint Retrospective). 
+
+
+---
+
+# 6. Sprint 6.
+
+Sobre el modo PVP (modo multijugador) y la versión web:
+
+> Avances:
+> * Se identifica que el problema es más complejo de lo esperado. 
+> 
+> Problemas y soluciones.
+> * Para acotar el problema, hemos utilizado un ordenador como servidor http con la esperanza de que así pudiéramos evitar el error por contenido mixto y asegurarnos de que la versión exportada pudiera ser funcional. → Camino sin salida. No funcionó, y el texto de error sugiere que el servidor debe configurarse para usar https.
+> * Alterativas a itch.io (en ello).
+> * Falta de opciones y otras alternativas plausibles. → Pedimos ayuda. Escribimos en el issue del repositorio GitHub de GDSync preguntando por alternativas, avances o soluciones, para ver si la comunidad había encontrado vías alternativas que no hubiéramos considerado. 
+
+---
+
+_Última actualización: 01/12/2025._
