@@ -146,11 +146,12 @@ También, en vista de la Retrospectiva del Sprint 3, nos comprometemos a ser má
 
 # Sprint 5
 
-## Sprint Goal: refinamiento de multijugador, NPCs (recolectores automáticos) y bot para 1 jugador.
+## Sprint Goal: refinamiento de multijugador, NPCs (recolectores automáticos), bot para 1 jugador y construcción de puentes.
 
 * Incremento: refinar y terminar el juego multijugador.
 * Incremento: implementar la recolección automática con NPCs.
 * Incremento: implementar una opción de juego contra la máquina.
+* Incremento: implmentar la mecánica de exploración en el cuadrante asignado mediante la construcción de puentes. 
 
 **¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?**
 
@@ -161,6 +162,7 @@ Por otro lado, pretendemos implementar desde cero la recolección automática de
 * La mecánica de multijugador se hizo funcional en el Sprint pasado y es de gran prioridad que se termine de pulir para que el jugador no tenga problemas para unirse o crear un lobby.
 * La opción de jugar contra la máquina es imprescindible y de máxima prioridad en este Sprint, puesto que permite juegos de 1 jugador y nos facilitará el testeo del programa. 
 * La mecánica de recolección automática es muy importante en este Sprint, y es independiente del resto de incrementos.
+* La mecánica de construcción de puentes es una mejora potencial del juego significativa, pero tiene menor prioridad que el resto de incrementos por ser una funcionalidad extra.
 
 En menor orden de prioridad, se vuelve a plantear como objetivo secundario elaborar un sistema de inicio de sesión y registro de nuevos usuarios. De nuevo, esto sólo se hará tras completar el resto de tareas, porque la disponibilidad del equipo en este Sprint es aún más reducida que en el anterior. 
 
@@ -180,6 +182,43 @@ También, en vista de la Retrospectiva del Sprint 4, nos comprometemos a tener m
 
 
 # Sprint 6
+
+## Sprint Goal: refinamiento visual del juego y pulido de mecánicas.
+
+* Incremento: refinar el aspecto del juego (añadir pantallas de transición, mensajes para el jugador, efectos audiovisuales...).
+* Incremento: pulir la recolección automática con NPCs.
+* Incremento: pulir la construcción de puentes. 
+
+**¿Qué puede entregarse en el Incremento resultante del Sprint que comienza?**
+
+El objetivo principal de este Sprint es refinar la experiecia de juego en general. Este incremento incluye pulir las mecánicas ya existentes (principalmente cuestiones del modo multijugador y recolección automática). Ambas cuestiones son una continuación de funcionalidades que ya comenzamos en el Sprint anterior y en el caso particular del modo multijugador, debemos valorar si el esfuerzo que implica conseguir que funcione en versión web (si fuera siquiera posible) es asumible.
+
+Por otro lado, pretendemos probar nuestro juego con un público general. Es decir, en cuato el juego funcione y esté libre de bugs, se enviará un fichero exportable a terceros que no estén familiarizados con esta asignatura, para poder testear el juego, identificar posibles bugs y comprobar si el juego es suficientemente intutitivo o si necesita más aclaraciones. De esta forma, incluimos en nuestro proyecto un control de calidad más elaborado que el que podemos conseguir probándolo entre nosotros.
+
+* La mecánica de recolección automática se empezó el Sprint pasado y es de máxima prioridad terminar de depurarlo.
+* La mecánica de construcción de puentes se completó el Sprint pasado, pero es importante reforzarla con animaciones y efectos visuales. 
+* Añadir mensajes informativos para el jugador es imprescindible para que sea consciente del estado de su partida en todo momento.
+* Añadir transiciones y efectos visuales no es imprescindible, pero es muy beneficioso para la experiencia del jugador. No obstante, coincidimos en que algunos añadidos son más prioritarios:
+     * Tener una sala de espera que informe al jugador del estado de su conexión cuando intente unirse a una partida PVP.
+     * Tener un color distinto para cada jugador. 
+* Valorar la factibilidad de tener un modo multijugador en web es imprescindible para lanzar el producto.
+
+Al ser este el Sprint final, el Sprint de pulido, no añadiremos taras extra planificadas. Cada programador incluirá las aportaciones visuales que considere y aplicaremos esta dinámica (manteniendo al equipo informado de cualquier cambio en todo momento) hasta la fecha de entrega del proyecto, aplicando la Ley de Parkinson. 
+
+
+**¿Cómo se conseguirá hacer el trabajo necesario para entregar el Incremento?** 
+
+En vista al Sprint pasado y debido a la complejidad del proyecto identificamos un problema significativo de solapamiento y revisión de errores. Para facilitar el flujo de trabajo nos comprometemos a lo siguiente:
+
+* Realizar pruebas de integración constantemente: antes y después de realizar ningún cambio.
+* Informar de cualquier avance y error encontrado lo antes posible.
+* Solucionar los problemas y errores en el momento en el que se encuentran, para no acumularlos.
+* Informar al programador correspondiente si hay algún aspecto de una funcionalidad que da problemas, en qué modo (PVE, PVP o ambos), cuándo y bajo qué inputs ocurre. 
+
+También, en vista de la Retrospectiva del Sprint 5, nos comprometemos a asegurarnos de que no se sobreescriben funcionalidades al implementar otras, ya que esta cuestión ha sido un problema continuado en el tiempo que no nos ha permitido avanzar de manera lineal, constante y estable.
+
+---
+
 
 
 
