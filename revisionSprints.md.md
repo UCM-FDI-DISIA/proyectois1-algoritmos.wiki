@@ -297,8 +297,9 @@ Sobre la recolección automática:
 > * Se implementa un Navigation Map y un algoritmo A* para el movimiento de los aldeanos, a falta por pulir en el próximo Sprint.
 >
 > Problemas y soluciones:
-> * Los recolectores se chocan con las paredes.
-> * Los recolectores no bordean los objetos del mapa.
+> * Los recolectores se chocan con las paredes y no bordean los objetos del mapa. Como solución se ha ajustado el NavigationMap para tener en cuenta las zonas no transitables. 
+> * En un principio, no interactuaban correctamente los edificios especializados y sus NPCs correspondientes con el personaje. Se solucionó moviendo la instancia de casas a la misma escena que el jugador, y así ya se detectaban las áreas de colisión. 
+> * Se encontraron dificultades en la aparición de NPCs, y en su movimiento hacia los recursos. Lo primero se arregló aplicando la misma lógica que la construcción de casas para detección de terreno válido. Para lo segundo, se necesitó crear un método que instanciara los recursos fuera del tilemap, para su reconocimiento por parte del algoritmo que controla el movimiento de los personajes, para que estos detectaran la ruta como alcanzable. 
 
 Sobre la construcción de puentes:
 
@@ -315,7 +316,8 @@ Sobre el modo PVE (bot automático) y PVP (modo multijugador):
 > * Implementamos un ejército aleatorio automático basado en tu ejército actual cuando juegas en PVE.
 > * Se consigue desvincular el PVE de GDSync (al principio, en PVE el jugador estaba sólo en un lobby, por lo que también dependía del plugin).
 > * Se gestiona que pueda haber múltiples partidas independientes (antes sólo podían jugar dos jugadores en el modo multijugador. Ahora, si hay otra pareja interesada, puede unirse a un lobby independiente y jugar).
-> * Se gestionan caídas en el modo multijugador: si tu compañero sale de la partida, tu juego cambia automáticamente a modo PVE para que puedas terminar la partida.
+> * Se gestionan caídas en el modo multijugador: si tu compañero sale de la partida, tu juego cambia automáticamente a modo PVE para que puedas terminar la partida con normalidad.
+> * Se establece un sistema de fallback a PVE para gestionar cuando no se ha encontrado contrincante en un tiempo determinado.
 >
 > Problemas y soluciones.
 > * Dificultades para gestionar PVE-PVP. → Resuelto. En varias ocasiones varios desarrolladores se solaparon en esta tarea con distintas visiones de implementación. Tras comunicar todo esto, se restauró y ajustó una versión funcional del juego. 
@@ -363,12 +365,13 @@ Todo esto se ha visto reflejado en un mayor refinamiento del Product Backlog. En
 
 # 6. Sprint 6.
 
+
 Sobre el modo PVP (modo multijugador) y la versión web:
 
 > Avances:
 > * Se identifica que el problema es más complejo de lo esperado. 
 > 
-> Problemas y soluciones.
+> Problemas y soluciones:
 > * Para acotar el problema, hemos utilizado un ordenador como servidor http con la esperanza de que así pudiéramos evitar el error por contenido mixto y asegurarnos de que la versión exportada pudiera ser funcional. → Camino sin salida. No funcionó, y el texto de error sugiere que el servidor debe configurarse para usar https.
 > * Alterativas a itch.io (en ello).
 > * Falta de opciones y otras alternativas plausibles. → Pedimos ayuda. Escribimos en el issue del repositorio GitHub de GDSync preguntando por alternativas, avances o soluciones, para ver si la comunidad había encontrado vías alternativas que no hubiéramos considerado. 
