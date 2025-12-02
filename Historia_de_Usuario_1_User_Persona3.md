@@ -1,6 +1,6 @@
 # 1. Progresión visual atractiva (Gabriela)
 
-## Como jugadora interesada en juegos de expansión de imperios, quiero ver claramente cómo mi imperio crece, para sentir que avanzo y personalizo mi espacio.
+## Como jugadora interesada en juegos de expansión de imperios, quiero poder expandir mi territorio de manera clara al ganar una batalla, para sentir que avanzo y personalizo mi espacio.
 
 **Criterios de aceptación**
 
