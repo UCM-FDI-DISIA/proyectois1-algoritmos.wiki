@@ -80,6 +80,7 @@
 * [Reducción, supervisión y gestión del riesgo](gestionRiesgos.md)
 * [Planificación temporal](planificacionRiesgos.md)
 * [Resumen](resumenRiesgos.md)
+* [Issue Tracker](issueTracker.md)
 
 </details>
 
