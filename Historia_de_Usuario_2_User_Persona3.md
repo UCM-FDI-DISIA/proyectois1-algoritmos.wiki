@@ -1,6 +1,6 @@
 # 2. Juego claro y funcional (Gabriela)
 
-## Como jugadora que valora la facilidad de uso, quiero una interfaz sencilla e intuitiva, para concentrarme en las decisiones estratégicas sin perderme en los menús.
+## Como jugadora que valora la facilidad de uso, quiero un mapa y un menú con botones accesibles e intuitivos para concentrarme en las decisiones estratégicas sin perderme en los controles.
 
 **Criterios de aceptación**
 
