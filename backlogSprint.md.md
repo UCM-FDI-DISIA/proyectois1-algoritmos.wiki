@@ -170,7 +170,38 @@ Incremento: corrección del mapa y colisiones
 * Limpieza y organización de la wiki y de las carpetas de código. 
 * Tutorial (manual del usuario)
 
+## Sprint 6
+### Tareas para solventar historias de usuario
 
+**Incremento: asignar aldeanos (NPCs) a tareas de recolección de recursos**
+
+* Corregir movimiento automatizado hacia su recurso correspondiente más cercano. 
+* Optimizar búsqueda de recursos disponibles para recolección.
+* Gestionar el envío de NPCs cada uno a un recurso distinto.
+
+**Incremento: experiencia visual atractiva**
+* Diferenciación de los jugadores de cada cuadrante por colores en PVP. 
+* Añadir información relevante para el jugador en los botones. 
+* Elegir un formato para el texto de labels que mejore la estética del juego. 
+* Pulir el aspecto visual del campo de batalla. 
+* Animación de construcción de puentes para expansión territorial. 
+
+**Incremento: transición de estados**
+* Diseñar una pantalla intermedia a modo de sala de espera previa a la conexión a PVP. 
+* Añadir transiciones y animaciones al cambiar de escena. 
+* Incluir un contador regresivo que alerte de batalla inminente. 
+* Notificaciones de estado de partida (e.g. notificación de ataque, notificación de conexión con lobby, etc.). 
+
+
+### Tareas para solventar deuda técnica
+* Actualización del README.
+* Revisión de colisiones de los cuatro cuadrantes del mapa. 
+* Implementación de jugabilidad móvil. 
+
+### Tareas de documentación
+**Wiki de Github**
+* Revisión de historias de usuario relacionadas con multijugador e interacción.
+* Limpieza y organización de la wiki y de las carpetas de código. 
 ---
 _Última actualización: 18/11/2025._
 _En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación._
