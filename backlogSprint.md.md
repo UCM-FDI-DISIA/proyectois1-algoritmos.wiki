@@ -203,6 +203,6 @@ Incremento: corrección del mapa y colisiones
 * Revisión de historias de usuario relacionadas con multijugador e interacción.
 * Limpieza y organización de la wiki y de las carpetas de código. 
 ---
-_Última actualización: 18/11/2025._
+_Última actualización: 02/12/2025._
 _En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación._
 
