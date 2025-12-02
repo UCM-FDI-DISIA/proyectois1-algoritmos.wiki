@@ -93,12 +93,12 @@
 | **Sprint** | **Fechas** | **Total** | **Cerrados** | **En Progreso** | **Abiertos** |
 |------------|------------|-----------|--------------|-----------------|--------------|
 | Sprint 1   | 19 Sep - 03 Oct | 4 | 4 | 0 | 0 |
-| Sprint 2   | 03 Oct - 17 Oct | 10 | 9 | 0 | 1 |
-| Sprint 3   | 17 Oct - 31 Oct | 11 | 10 | 0 | 1 |
-| Sprint 4   | 31 Oct - 14 Nov | 11 | 8 | 2 | 1 |
-| Sprint 5   | 14 Nov - 28 Nov | 9 | 8 | 0 | 1 |
+| Sprint 2   | 03 Oct - 17 Oct | 10 | 10 | 0 | 0 |
+| Sprint 3   | 17 Oct - 31 Oct | 11 | 11 | 0 | 0 |
+| Sprint 4   | 31 Oct - 14 Nov | 11 | 9 | 2 | 0 |
+| Sprint 5   | 14 Nov - 28 Nov | 17 | 14 | 2 | 1 |
 | Sprint 6   | 29 Nov - 12 Dic | 0 | 0 | 0 | 0 |
-| **TOTAL**  | | **53** | **46** | **3** | **4** |
+| **TOTAL**  | | **53** | **48** | **4** | **1** |
 
 ---
 
