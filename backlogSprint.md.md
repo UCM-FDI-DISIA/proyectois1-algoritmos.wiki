@@ -132,19 +132,22 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 * RTF: Revisar la coherencia, claridad y precisión de todas las historias de usuario.
 * Redactar un Documento Técnico útil para el desarrollo del proyecto, que recoja las herramientas que estamos usando y pensamos usar para el desarrollo de este.
 
+---
+
 ## Sprint 5
+
 ### Tareas para solventar historias de usuario
 
-**Incremento: función multijugador (estabilización y pulido)**
+**Incremento: función multijugador (estabilización, exportación y pulido)**
 
-* Corregir multijugador online.
-* Optimizar la función y corregir warnings.
+* Corregir la exportación del multijugador online.
+* Optimizar las funciones para que tengan menos retardo y corregir warnings.
 * Gestionar reconexiones o caídas mínimamente (volver al menú si hay error).
-* Poder crear servidores distintos
+* Poder crear servidores distintos (partidas paralelas).
 
 **Incremento: modos de partida**
 * Cambiar la pantalla de inicio para ofrecer modos.
-* Gestionar partidas con bots
+* Gestionar partidas con bots.
 
 **Incremento: edificios de construcción con NPCs**
 
@@ -159,18 +162,25 @@ Este Sprint es especial porque aún no está elaborado el Product Backlog y por 
 * Conseguir que cambien los puentes del mapa dependiendo de si están construidos o no.
 
 ### Tareas para solventar deuda técnica
-Incremento: corrección del mapa y colisiones
+
+**Incremento: corrección del mapa y colisiones**
+
 * Revisar las colisiones de los 4 cuadrantes del mapa.
 * Aplicar la metodología del documento de pruebas unitarias para validar todos los cuadrantes.
 * Documentar errores encontrados y corregidos.
 
 ### Tareas de documentación
+
 **Wiki de Github**
+
 * Revisión de historias de usuario relacionadas con multijugador e interacción.
 * Limpieza y organización de la wiki y de las carpetas de código. 
 * Tutorial (manual del usuario)
 
+---
+
 ## Sprint 6
+
 ### Tareas para solventar historias de usuario
 
 **Incremento: asignar aldeanos (NPCs) a tareas de recolección de recursos**
@@ -179,14 +189,16 @@ Incremento: corrección del mapa y colisiones
 * Optimizar búsqueda de recursos disponibles para recolección.
 * Gestionar el envío de NPCs cada uno a un recurso distinto.
 
-**Incremento: experiencia visual atractiva**
+**Incremento (estético no funcional): experiencia visual atractiva**
+
 * Diferenciación de los jugadores de cada cuadrante por colores en PVP. 
 * Añadir información relevante para el jugador en los botones. 
 * Elegir un formato para el texto de labels que mejore la estética del juego. 
 * Pulir el aspecto visual del campo de batalla. 
 * Animación de construcción de puentes para expansión territorial. 
 
-**Incremento: transición de estados**
+**Incremento (estético no funcional): transición de estados**
+
 * Diseñar una pantalla intermedia a modo de sala de espera previa a la conexión a PVP. 
 * Añadir transiciones y animaciones al cambiar de escena. 
 * Incluir un contador regresivo que alerte de batalla inminente. 
@@ -194,14 +206,25 @@ Incremento: corrección del mapa y colisiones
 
 
 ### Tareas para solventar deuda técnica
+
 * Actualización del README.
 * Revisión de colisiones de los cuatro cuadrantes del mapa. 
 * Implementación de jugabilidad móvil. 
 
 ### Tareas de documentación
+
 **Wiki de Github**
+
 * Revisión de historias de usuario relacionadas con multijugador e interacción.
 * Limpieza y organización de la wiki y de las carpetas de código. 
+
+**Documentos de entrega de proyecto**
+
+* Registrar la información pedida para la entrega.
+* Exportar la última versión del juego.
+* Redactar instrucciones de uso para probar el juego.
+
+
 ---
 _Última actualización: 02/12/2025._
 _En cada Sprint distinguimos dos tipos de tareas: las referentes a solventar historias de usuario y las referentes a solventar deuda técnica y posibles retrasos en la planificación._
