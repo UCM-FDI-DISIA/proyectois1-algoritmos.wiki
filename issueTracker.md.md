@@ -85,20 +85,28 @@
 | #051 | Bug IA | Media | Abierto | 21/11/2025 | Recolectores chocan con paredes | Julia & Miriam | Ajuste de NavigationMap | Sprint 5 |
 | #052 | Bug Mecánico | Alta | Cerrado | 22/11/2025 | NPCs y edificios no interactuaban correctamente | Julia & Miriam | Movimiento de instancias a escena del jugador | Sprint 5 |
 | #053 | Bug IA | Alta | Cerrado | 24/11/2025 | NPCs con problemas de aparición y movimiento | Julia & Miriam | Lógica de terreno válido e instanciación fuera del tilemap | Sprint 5 |
-| #054 | Proceso | Alta | Cerrado | 26/11/2025 | Solapamiento en PVE-PVP con visiones distintas | Equipo completo | Restauración versión funcional | Sprint 6 |
-| #055 | Bug Multijugador | Alta | Cerrado | 27/11/2025 | Errores al gestionar ejército enemigo en PVE | Miriam | Corrección de accesos nulos | Sprint 6 |
-| #056 | Bug Multijugador | Alta | Cerrado | 01/12/2025 | Tercer jugador podía unirse al lobby | Inés | Abandono automático al cambiar a PVE | Sprint 6 |
-| #057 | Bug Multijugador | Media | Cerrado | 03/12/2025 | Problemas conexión impedían PVP | Inés & David | Temporizador de 30s para fallback PVE | Sprint 6 |
-| #058 | Bug Exportación | Alta | Cerrado | 04/12/2025 | Consola del juego no visible en itch.io | Andrés & Inés | Uso de herramientas Chrome Dev | Sprint 6 |
-| #059 | Bug Exportación | Alta | Cerrado | 05/12/2025 | GDSync no se iniciaba en itch.io | Inés | Configuración de exportación con GDExtensions | Sprint 6 |
-| #060 | Bug Exportación | Alta | En Progreso | 06/12/2025 | Conexión GDSync fallaba por IP externa | Inés & David | Uso de servidor de prueba documentado | Sprint 6 |
-| #061 | Bug Exportación | Crítica | En Progreso | 08/12/2025 | itch.io no accede a la IP (mixed content) | Inés | Coincide con issue #90 de GDSync en GitHub | Sprint 6 |
+| #054 | Proceso | Alta | Cerrado | 26/11/2025 | Solapamiento en PVE-PVP con visiones distintas | Equipo completo | Restauración versión funcional | Sprint 5 |
+| #055 | Bug Multijugador | Alta | Cerrado | 27/11/2025 | Errores al gestionar ejército enemigo en PVE | Miriam | Corrección de accesos nulos | Sprint 5 |
+| #056 | Bug Multijugador | Alta | Cerrado | 01/12/2025 | Tercer jugador podía unirse al lobby | Inés | Abandono automático al cambiar a PVE | Sprint 5 |
+| #057 | Bug Multijugador | Media | Cerrado | 03/12/2025 | Problemas conexión impedían PVP | Inés & David | Temporizador de 30s para fallback PVE | Sprint 5 |
+| #058 | Bug Exportación | Alta | Cerrado | 04/12/2025 | Consola del juego no visible en itch.io | Andrés & Inés | Uso de herramientas Chrome Dev | Sprint 5 |
+| #059 | Bug Exportación | Alta | Cerrado | 05/12/2025 | GDSync no se iniciaba en itch.io | Inés | Configuración de exportación con GDExtensions | Sprint 5 |
+| #060 | Bug Exportación | Alta | En Progreso | 06/12/2025 | Conexión GDSync fallaba por IP externa | Inés & David | Uso de servidor de prueba documentado | Sprint 5 |
+| #061 | Bug Exportación | Crítica | En Progreso | 08/12/2025 | itch.io no accede a la IP (mixed content) | Inés | Coincide con issue #90 de GDSync en GitHub | Sprint 5 |
 | #062 | Bug Funcionalidad | Alta | Cerrado | 18/11/2025 | Plugin móvil no funciona en versión web | Andrés | Confirmación de limitación del motor; documentación interna | Sprint 5 |
 | #063 | Bug Visual | Alta | Cerrado | 19/11/2025 | Incontables errores visuales en mapa | Andrés & Claudia | Revisión completa de TileSet y sprites | Sprint 5 |
 | #064 | Bug UI | Alta | Cerrado | 20/11/2025 | Incontables errores visuales en el menú | Andrés & Claudia | Corrección integral de menú | Sprint 5 |
 | #065 | Bug Mecánico | Alta | Cerrado | 21/11/2025 | Puentes mal ajustados al TileSet; errores de lógica | Andrés & Claudia | Uso de coordenadas globales y botones independientes | Sprint 5 |
 | #066 | Bug Importación | Media | Cerrado | 22/11/2025 | Errores al importar e implementar VFX | Andrés | Ajuste de importación y configuración de efectos | Sprint 5 |
 | #067 | Proceso | Media | Abierto | 25/11/2025 | Revisión general de organización del proyecto | Equipo completo | Pendiente cierre en Sprint 7 | Sprint 5 |
+
+---
+
+## Sprint 6
+
+| **ID** | **Tipo** | **Prioridad** | **Estado** | **Fecha Registro** | **Descripción** | **Asignado a** | **Solución** | **Sprint** |
+|--------|----------|---------------|------------|--------------------|-----------------|----------------|--------------|------------|
+| #068 | Bug reconocimiento de Joystick | Baja | Cerrado | 1/12/2025 | Error al reconocer dos nodos de joystick | David | Renombrar joystick y cambiar declaración de nodos | Sprint 6 |
 
 ---
 
