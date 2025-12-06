@@ -27,7 +27,7 @@
 | #014 | Funcionalidad | Alta | Cerrado | 09/10/2025 | Funcionamiento complejo de escaleras en mapa | Andrés & Claudia | Ajustes de colisiones y trucos visuales; sesión interna de capacitación | Sprint 2 |
 | #015 | Proceso | Media | Cerrado | 10/10/2025 | Proceso inicial de diseño de mapas no era eficiente | Claudia | Mejor estimación para futuros sprints y creación de copias locales | Sprint 2 |
 | #016 | Bug | Alta | Cerrado | 10/10/2025 | Animación de árbol no funcional y errores de depuración | Inés | Corrección de correspondencia clase-fichero | Sprint 2 |
-| #017 | Bug | Media | Cerrado | 11/10/2025 | El ordenamiento YSort de objetos se desconfiguraba al mover nodos | Inés | Pruebas unitarias añadidas | Sprint 2 |
+| #017 | Bug | Media | Cerrado | 11/10/2025 | El ordenamiento YSort de objetos se desconfiguraba al mover nodos | Inés y David | Pruebas unitarias añadidas | Sprint 2 |
 | #018 | Funcionalidad | Alta | Cerrado | 12/10/2025 | El personaje no interactuaba con recursos | Julia | Alternativas encontradas; pendiente revisión final Sprint 3 | Sprint 2 |
 | #019 | Proceso | Media | Cerrado | 12/10/2025 | Dificultades iniciales usando Godot | Equipo completo | Reunión de puesta en común | Sprint 2 |
 | #020 | Proceso | Alta | Cerrado | 13/10/2025 | Dificultades en diseño del mapa previo: se usó un método antiguo de Godot | Claudia & Andrés | Migración completa a nuevo TileSet; ajustes repetidos hasta estabilizar | Sprint 2 |
@@ -39,7 +39,7 @@
 
 | **ID** | **Tipo** | **Prioridad** | **Estado** | **Fecha Registro** | **Descripción** | **Asignado a** | **Solución** | **Sprint** |
 |--------|----------|---------------|------------|--------------------|-----------------|----------------|--------------|------------|
-| #022 | Comunicación | Media | Cerrado | 18/10/2025 | Discrepancias sobre crecimiento automático de población | Miriam | Reunión de alineamiento | Sprint 3 |
+| #022 | Comunicación | Media | Cerrado | 18/10/2025 | Discrepancias sobre crecimiento automático de población | Miriam y David | Reunión de alineamiento | Sprint 3 |
 | #023 | Bug | Alta | Cerrado | 20/10/2025 | Crecimiento de población entraba en bucle infinito | Inés | Replanteamiento de implementación | Sprint 3 |
 | #024 | Bug Visual | Alta | Cerrado | 22/10/2025 | No se mostraba modo construcción ni casa comprada | Miriam | Revisión de llamadas entre documentos | Sprint 3 |
 | #025 | Bug Mecánico | Media | Cerrado | 24/10/2025 | El entorno vibraba al construir sobre personaje | Miriam | Indicador visual de colisión (casa roja) | Sprint 3 |
@@ -81,12 +81,12 @@
 | #047 | Bug | Media | Cerrado | 15/11/2025 | Dos implementaciones diferentes de timers de batalla | Inés & Julia | Reutilización de implementación global | Sprint 5 |
 | #048 | Bug UI | Alta | Cerrado | 17/11/2025 | Botón de batalla no visible al entrar en área | Julia & Miriam | Reconfiguración de señales y herencia | Sprint 5 |
 | #049 | Bug Mecánico | Media | Cerrado | 19/11/2025 | Personaje podía atravesar el botón de batalla | Miriam & Julia | Añadida colisión sin bloquear detección | Sprint 5 |
-| #050 | Bug Multijugador | Alta | Cerrado | 20/11/2025 | Sincronización incorrecta de tropas (fusión #040+#041) | Inés & Julia | Serialización y GDSync corregido | Sprint 5 |
+| #050 | Bug Multijugador | Alta | Cerrado | 20/11/2025 | Sincronización incorrecta de tropas (fusión #040+#041) | Inés, David & Julia | Serialización y GDSync corregido | Sprint 5 |
 | #051 | Bug IA | Media | Abierto | 21/11/2025 | Recolectores chocan con paredes | Julia & Miriam | Ajuste de NavigationMap | Sprint 5 |
 | #052 | Bug Mecánico | Alta | Cerrado | 22/11/2025 | NPCs y edificios no interactuaban correctamente | Julia & Miriam | Movimiento de instancias a escena del jugador | Sprint 5 |
 | #053 | Bug IA | Alta | Cerrado | 24/11/2025 | NPCs con problemas de aparición y movimiento | Julia & Miriam | Lógica de terreno válido e instanciación fuera del tilemap | Sprint 5 |
 | #054 | Proceso | Alta | Cerrado | 26/11/2025 | Solapamiento en PVE-PVP con visiones distintas | Equipo completo | Restauración versión funcional | Sprint 5 |
-| #055 | Bug Multijugador | Alta | Cerrado | 27/11/2025 | Errores al gestionar ejército enemigo en PVE | Miriam | Corrección de accesos nulos | Sprint 5 |
+| #055 | Bug Multijugador | Alta | Cerrado | 27/11/2025 | Errores al gestionar ejército enemigo en PVE | Miriam y David | Corrección de accesos nulos | Sprint 5 |
 | #056 | Bug Multijugador | Alta | Cerrado | 01/12/2025 | Tercer jugador podía unirse al lobby | Inés | Abandono automático al cambiar a PVE | Sprint 5 |
 | #057 | Bug Multijugador | Media | Cerrado | 03/12/2025 | Problemas conexión impedían PVP | Inés & David | Temporizador de 30s para fallback PVE | Sprint 5 |
 | #058 | Bug Exportación | Alta | Cerrado | 04/12/2025 | Consola del juego no visible en itch.io | Andrés & Inés | Uso de herramientas Chrome Dev | Sprint 5 |
@@ -107,7 +107,7 @@
 | **ID** | **Tipo** | **Prioridad** | **Estado** | **Fecha Registro** | **Descripción** | **Asignado a** | **Solución** | **Sprint** |
 |--------|----------|---------------|------------|--------------------|-----------------|----------------|--------------|------------|
 | #068 | Bug reconocimiento de Joystick | Baja | Cerrado | 1/12/2025 | Error al reconocer dos nodos de joystick | David | Renombrar joystick y cambiar declaración de nodos | Sprint 6 |
-
+| 069 | Bug reconocimiento acciones | Media | Cerrado | 1/12/2025 | No se instancia ninguna casa cuando se construye correctamente | David | Retocar parte de código | Sprint 6 |
 ---
 
 ## Resumen de Issues por Sprint
