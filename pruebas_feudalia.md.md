@@ -75,11 +75,9 @@ Estas pruebas se realizan para validar el comportamiento general del sistema des
 
 * **Prueba de recuperación:** forzamos el el fallo del Software de distintas formas y comprobamos que la recuperación de datos se realiza correctamente sin fallos críticos.
 
-    - Probamos a salir del juego forzosamente, sin cerrar sesión.
+    - Probamos a salir del juego forzosamente.
 
-* **Pruebas de seguridad:** comprobamos que no se transfiere información confidencial en abierto. 
-    - Los datos de login y las contraseñas son privadas, únicas e intransferibles.
-    - El programa no tiene acceso a datos sensibles (número de teléfono, ubicación, información financiera...).
+* **Pruebas de seguridad:** comprobamos que no se transfiere información confidencial en abierto..
 
 * **Pruebas de resistencia:** ejecutamos el sistema en distintos dispositivos con distintas características técnicas para asegurar que _Feudalia_ es un juego que no requiere de demasiados recursos del ordenador en el que se ejecute. 
     - En vista de que _Feudalia_ se expanda, el número de usuarios simultáneos se limitaría cuando sea pertinente.
