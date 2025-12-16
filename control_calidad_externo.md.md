@@ -48,17 +48,17 @@ Ejemplo:
 
 ### 1.4. Ejemplo completo
 
-    3. Experiencia visual atractiva (Mateo)
-    Como usuario interesado en el diseño gráfico,
-    quiero que el juego tenga una estética visual cuidada,
-    para disfrutarlo como una experiencia audiovisual armoniosa.
+    3. Declaración de combate (Samira)
+    Como jugadora casual, 
+    quiero poder declarar combate a mis enemigos,
+    para aumentar mi territorio y ganar la partida.
 
     Criterios de aceptación
 
-    - Todas las pantallas (menús, mapas) utilizan una paleta de colores coherente definida en la guía de estilo del juego.
-    - Las animaciones de transición (al cambiar de menú o abrir secciones) se reproducen con fluidez.
-    - Al activar una mecánica importante (combate, construcción o recolección), aparece un efecto visual distintivo alineado con la estética del juego.
-    - El uso de efectos visuales es equilibrado y no afecta negativamente el rendimiento.
+    - El jugador puede declarar combate seleccionando a un enemigo en el mapa y presionando un botón específico.
+    - El enemigo debe saber que le están atacando, mediante una notificación visual.
+    - En el momento de declaración, comienza el ataque.
+    - No hay conflicto en caso de que dos enemigos se declaren combate a la vez.
 ---
 
 ## 2. Criterios para la Gestión de Riesgos
