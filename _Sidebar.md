@@ -1,7 +1,7 @@
 # Wiki
 
 * [JUGAR](https://andy-uno.itch.io/feudalia)
-* DESCARGAR
+* [DESCARGAR](https://drive.google.com/drive/folders/1DYNtzKMr08CXdJkbesmMYb0KZ08xU9VM?usp=drive_link)
 
 ---
 
