@@ -1,6 +1,6 @@
 # 5. Obtención de territorio al ganar combate (Enrique)
 
-## Como jugador casual, quiero obtener el territorio de el enemigo al que he derrotado en combate, para expandir el mío y acercarme a la victoria.
+## Como jugador casual, quiero obtener el territorio del enemigo al que he derrotado en combate, para expandir el mío y acercarme a la victoria.
 
 **Criterios de aceptación**
 
