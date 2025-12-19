@@ -4,40 +4,43 @@
 
 Un juego de estrategia, expansión y gestión de recursos en el que te enfrentas a tus adversarios para aumentar tu territorio.
 
-## Índice de contenidos
+<img width="1141" height="645" alt="Captura de Pantalla 2025-11-30 a las 14 28 13" src="https://github.com/user-attachments/assets/69da9bf0-dab5-4557-b28c-9bdac0e0235e" />
 
-## 1. Documentación: 
-
-En esta sección se definen y explican todas las características funcionales y no funcionales del proyecto. 
-
-* Documento de Especificación de Requisitos: Contiene la información esencial de requisitos, funciones y mecánicas del juego.
-* Documento técnico: Contiene todo lo referente a las herramientas utilizadas para el desarrollo del proyecto.
-
-## 2. Diseño gráfico
-
-En esta sección se incluye el proceso de diseño gráfico del proyecto.
-
-* Interfaz: Especificación de los elementos de la interfaz de usuario y sus funciones.
-* Diseño de personajes.
-* Diseño de recursos.
-
-## 3. Objetivos y planificación
-
-En esta sección se define la metodología de trabajo.
-
-Además, también quedan registrados todos los objetivos, planes y avances del proyecto.  
-
-* Historias de usuario: Son la base de la creación de tareas del proyecto.
-* Planificación de sprints: Organización, objetivos y tareas pendientes de cada Sprint.
-    * Backlog de los sprints: Desglose de tareas por sprint organizadas en un Kanvan.
-    * Revisión de los sprints: ¿Qué hemos conseguido en cada sprint?
-    * Retrospectiva de los sprints: Comentarios y propuestas de mejora en cada sprint.
-* Reuniones del equipo: Registro de las reuniones de equipo que hemos hecho.
-
-##  4. Anexo
-
-Ideas iniciales del proyecto.
+<img width="1141" height="645" alt="Captura de Pantalla 2025-11-30 a las 14 28 42" src="https://github.com/user-attachments/assets/f4e7161e-3e87-4e89-8809-32b7e2dd1908" />
 
 
 ---
-_Última actualización 30/09/2025._
+
+## Índice de contenidos
+
+📘 **Documentación**
+
+> Especificación de _Feudalia_, incluyendo un documento técnico y manual de usuario.
+
+🎨 **Diseño gráfico**
+
+> Diseño gráfico de _Feudalia_, sus interfaces y su estética. 
+
+🧩 **Proceso Scrum**
+
+> Documentación Scrum (Reviews, Retrospectives, Plannings...).
+
+🧪 **Control de calidad**
+
+> Revisiones técnicas formales, proceso de testeo del juego...
+
+⚠️ **Gestión de riesgos**
+
+> Identificación y plan de gestión de riesgos.
+
+📎 **Anexo**
+
+> Trabajo previo al primer Sprint y referencias.
+
+🛠️ **Ayudas**
+
+> Ayudas para el equipo.
+
+
+---
+_Última actualización 19/12/2025._
