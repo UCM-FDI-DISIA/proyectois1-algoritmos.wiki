@@ -1,6 +1,6 @@
 # 2. Entrada al juego con login (Samira)
 
-## Como jugadora casual, quiero poder entrar al juego mediante un sistema de login para poder jugar una partida.
+## Como jugadora casual, quiero poder entrar al juego mediante un sistema de login para poder jugar una partida con mi usuario.
 
 **Criterios de aceptación**
 
