@@ -11,4 +11,11 @@ Finalmente, el jugador cuenta con un minimapa en la parte superior derecha, dond
 <img width="411" height="265" alt="Captura de pantalla 2025-09-27 192642" src="https://github.com/user-attachments/assets/1eef0faf-3afc-462b-a77f-9575438f816a" />
 
 ---
+Actualmente, a fecha de 19/12/2025 el jugador dispone de:
+
+- Personaje centrado en la pantalla.
+- Recursos a su alrededor.
+- Visualización del menú de recursos.
+- Visualización del menú de reclutamiento cuando se despliega.
+
 
