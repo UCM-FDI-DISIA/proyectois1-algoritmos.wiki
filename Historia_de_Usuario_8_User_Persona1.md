@@ -1,6 +1,6 @@
-# Opción de distintas modalidades de juego
+# 8. Opción de distintas modalidades de juego
 
-## Como jugador intensivo, quiero poder elegir al principio del juego si quiero jugar con otro jugador o con un bot automático.
+## Como jugador intensivo, quiero poder elegir al principio del juego si quiero jugar con otro jugador o con un bot automático, para poder jugar sólo y contra otros jugadores.
 
 **Criterios de aceptación**
 * Crear una pantalla de inicio con dos botones, para ofrecer la opción multijugador o la opción con un bot.
