@@ -1,5 +1,5 @@
 # 8. Ordenar una expansión territorial
-## Como jugador, quiero enviar una orden para expandir mi territorio tomando tierras adyacentes, para aumentar mis recursos y tropas junto con mi dominio.
+## Como jugador, quiero enviar una orden (construir un puente) para expandir mi territorio tomando tierras adyacentes, para aumentar mis recursos y tropas junto con mi dominio.
 **Criterios de aceptación:**
 * El jugador puede seleccionar un puente que conecte con un territorio inaccesible.
 * Al ser seleccionado aparecerá una confirmación con el coste del puente.
